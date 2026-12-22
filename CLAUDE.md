@@ -6,7 +6,7 @@ This repo makes finished 3D animated YouTube episodes for the channel **Oops, Th
 
 ## Start of every session
 
-1. Run `python studio.py check episodes/01-dad-tests/00-hook`. If Python packages, Node modules or the browser are missing, run `python studio.py setup`.
+1. Run `python studio.py stills episodes/01-dad-tests/00-hook --shots 1` and look at the image. If Python packages, Node modules or the browser are missing, run `python studio.py setup`.
 2. Check the voice key with `python studio.py setup` output. If none is saved, ask the user to run `python studio.py key` **in their own terminal** and type it there. Never ask for the key in chat, never type it yourself, never write it to a file. If they paste it in chat, do not use it; ask them to replace it.
 3. If the user has not given a topic, ask one question: **"Topic kya hai?"** Nothing else.
 
