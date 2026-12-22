@@ -1,0 +1,1 @@
+Old work, kept for reference. `camel-test/` is the first 3D test and is not wired to `studio.py`. Its sound files were left out because their source was not recorded. The fridge-house story was rejected.

@@ -1,0 +1,7 @@
+playwright
+numpy
+scipy
+requests
+Pillow
+keyring
+faster-whisper

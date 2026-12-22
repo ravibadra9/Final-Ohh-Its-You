@@ -1,0 +1,190 @@
+#!/usr/bin/env python3
+"""Oops, That's You! studio. One tool, from voice to finished MP4.
+
+  python studio.py setup                      install everything (once per PC)
+  python studio.py key                        save the ElevenChime key in this PC's own credential store (you type it)
+  python studio.py episode "my topic"         start a new episode folder
+  python studio.py part <episode> <name>      add a part (one scene, 30-90 s)
+  python studio.py voice <part> [--scratch]   make the voice files, then timing.json
+  python studio.py stills <part> [--at .3,.8] [--shots 0,4,7] [--width 960]
+  python studio.py draft <part>               fast 480p film with sound + contact sheet
+  python studio.py render <part>              final 1080p
+  python studio.py check <part>               length, loudness, movement, missing lines
+  python studio.py join <episode>             all rendered parts into one video
+"""
+import argparse,functools,getpass,glob,http.server,json,math,os,platform,re,shutil,subprocess,sys,threading,time
+from concurrent.futures import ThreadPoolExecutor
+ROOT=os.path.dirname(os.path.abspath(__file__));ENG=os.path.join(ROOT,'engine');WIN=platform.system()=='Windows'
+for s in(sys.stdout,sys.stderr):
+    try:s.reconfigure(encoding='utf8')
+    except Exception:pass
+P=lambda *a:os.path.join(*a)
+def rd(p):return json.load(open(p,encoding='utf8'))
+def sh(*c,**k):return subprocess.run(list(map(str,c)),check=True,**k)
+def part(p):
+    p=os.path.abspath(p)
+    if not os.path.exists(P(p,'shots.js')):sys.exit(f'Not a part folder (no shots.js): {p}')
+    return p
+# ---------- setup
+def setup(a):
+    sh(sys.executable,'-m','pip','install','-q','-r',P(ROOT,'requirements.txt'))
+    npm=shutil.which('npm') or sys.exit('Install Node.js first: https://nodejs.org')
+    sh(npm,'ci','--silent',cwd=ENG);sh(sys.executable,'-m','playwright','install','chromium')
+    print('ffmpeg:', 'ok' if shutil.which('ffmpeg') and shutil.which('ffprobe') else 'MISSING, install it and put it on PATH (https://ffmpeg.org/download.html)')
+    print('voice key:', 'saved' if getkey() else 'not saved yet, run: python studio.py key')
+def getkey():
+    if os.environ.get('ELEVENCHIME_KEY'):return os.environ['ELEVENCHIME_KEY'].strip()
+    try:
+        import keyring;return keyring.get_password('oops-thats-you','elevenchime')
+    except Exception:return None
+def key(a):
+    import keyring
+    if not sys.stdin.isatty():sys.exit('Run this yourself in a terminal. The key is typed by a person, never by an assistant.')
+    k=getpass.getpass('ElevenChime key (hidden), then Enter: ').strip()
+    if not k:sys.exit('Empty, nothing saved.')
+    keyring.set_password('oops-thats-you','elevenchime',k);print('Saved in this PC\'s credential store. It is not in the repo.')
+# ---------- folders
+def episode(a):
+    slug=re.sub(r'[^a-z0-9]+','-',a.topic.lower()).strip('-')[:40];n=len(glob.glob(P(ROOT,'episodes','[0-9]*')))+1;d=P(ROOT,'episodes',f'{n:02d}-{slug}');os.makedirs(d)
+    open(P(d,'SCRIPT.md'),'w',encoding='utf8').write(f'# {a.topic}\n\nFollow docs/script-rules.md. Look at episodes/01-dad-tests/SCRIPT.md for the format.\n');print(os.path.relpath(d,ROOT))
+def newpart(a):
+    e=os.path.abspath(a.episode);n=len([x for x in glob.glob(P(e,'[0-9]*')) if os.path.isdir(x)]);d=P(e,f'{n:02d}-'+re.sub(r'[^a-z0-9]+','-',a.name.lower()).strip('-'));shutil.copytree(P(ROOT,'template'),d,ignore=shutil.ignore_patterns('voice','scratch','frames','stills*','*.mp4','*.png','mix.wav','timing.json','shots.json'));print(os.path.relpath(d,ROOT))
+# ---------- voice
+def scratch(line,out):
+    """Free robot voice from the operating system, for timing only."""
+    t,who=line[1],line[3] if len(line)>3 else 'narrator'
+    if WIN:
+        ps="Add-Type -AssemblyName System.Speech;$s=New-Object System.Speech.Synthesis.SpeechSynthesizer;$s.Rate=1;if($env:OW -eq 'mom'){try{$s.SelectVoiceByHints('Female')}catch{}};$s.SetOutputToWaveFile($env:OO);$s.Speak($env:OT);$s.Dispose()"
+        sh('powershell','-NoProfile','-Command',ps,env={**os.environ,'OT':t,'OO':out,'OW':who})
+    elif platform.system()=='Darwin':sh('say','-o',out,'--data-format=LEI16@48000',t)
+    else:sh('espeak-ng','-w',out,t)
+def voice(a):
+    p=part(a.part);L=rd(P(p,'lines.json'));V=rd(P(ROOT,'config','voices.json'));os.makedirs(P(p,'voice'),exist_ok=True);os.makedirs(P(p,'scratch'),exist_ok=True);k=None if a.scratch else getkey()
+    if not a.scratch and not k:print('No voice key on this PC. Using the robot voice for now. To fix: python studio.py key')
+    def one(l):
+        who=l[3] if len(l)>3 else 'narrator';v=V['voices'].get(who);out=P(p,'voice',l[0]+'.wav')
+        if os.path.exists(out) and os.path.getsize(out)>3000:return l[0],'have it'
+        why='robot voice'
+        if k and v:
+            import requests
+            slow=v['provider'].endswith('v4')
+            for i in range(9 if slow else 5):
+                try:
+                    r=requests.post(V['base']+'/api/tts',headers={'x-api-key':k},json=dict(provider=v['provider'],voice_id=v['voice_id'],model_id=v['model_id'],text=l[1],speed=1.0,stability=.5,similarity_boost=.75,style=0.0,speaker_boost=True),timeout=110)
+                    if r.status_code in(401,403):return l[0],'KEY REFUSED'
+                    u=r.json().get('audio_url') if r.ok else None
+                    if u and u.startswith('https://'):
+                        b=requests.get(u,timeout=90);b.raise_for_status()
+                        if len(b.content)>3000:open(out,'wb').write(b.content);return l[0],'ok'
+                    why=f'HTTP {r.status_code}, no audio'
+                except Exception as e:why=type(e).__name__
+                time.sleep(14 if slow else 3+3*i)
+        elif k:why=f'no voice chosen for "{who}" in config/voices.json'
+        s=P(p,'scratch',l[0]+'.wav')
+        if not os.path.exists(s):scratch(l,s)
+        return l[0],'ROBOT ('+why+')'
+    with ThreadPoolExecutor(2) as ex:
+        for i,r in ex.map(one,L):print(f'{i:>5}  {r}',flush=True)
+    timing(p)
+def vfile(p,i):
+    a=P(p,'voice',i+'.wav');return a if os.path.exists(a) else P(p,'scratch',i+'.wav')
+def pcm(f):
+    import numpy as np
+    return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','1','-ar','48000','-f','f32le','-'],capture_output=True).stdout,np.float32)
+def timing(p):
+    import numpy as np
+    t=0;o={};real=1
+    for k,x,gap,*w in rd(P(p,'lines.json')):
+        f=vfile(p,k)
+        if not os.path.exists(f):sys.exit(f'No audio for line {k}. Run: python studio.py voice {p}')
+        real&=os.sep+'voice'+os.sep in f;a=pcm(f);v=np.where(abs(a)>.024*max(1e-6,abs(a).max()))[0];i,j=v[0]/48000,v[-1]/48000
+        t+=gap;e=[float(np.sqrt((a[int(q*1600)+int(i*48000):][:1600]**2).mean())) for q in range(int((j-i)*30)+1)];m=max(e) or 1
+        o[k]=dict(env=[round(z/m,2) for z in e],s=round(t,3),e=round(t+j-i,3),a=round(i,3),b=round(j,3),f=os.path.relpath(f,p).replace(os.sep,'/'));t+=j-i
+    json.dump(dict(L=o,dur=round(t+2.2,2)),open(P(p,'timing.json'),'w'));print(f'length {t+2.2:.1f} s, voice: '+('real' if real else 'some lines are still the robot voice'))
+# ---------- pictures
+class H(http.server.SimpleHTTPRequestHandler):
+    part='';extensions_map={**http.server.SimpleHTTPRequestHandler.extensions_map,'.js':'text/javascript'}
+    def log_message(s,*a):pass
+    def translate_path(s,path):  # a file in the part folder wins over the same file in engine/
+        r=path.split('?')[0].lstrip('/') or 'index.html'
+        for d in(s.part,ENG):
+            q=os.path.realpath(P(d,*r.split('/')))
+            if q.startswith(os.path.realpath(d)+os.sep) and os.path.isfile(q):return q
+        return P(ENG,'missing')
+GRAB="([t,q])=>{renderAt(t);return document.getElementById('c').toDataURL('image/jpeg',q).split(',')[1]}"
+def browser(pw):
+    # Playwright's own browser first, then any other version of it on this PC, then installed Chrome or Edge
+    ar=['--enable-gpu','--ignore-gpu-blocklist']+(['--use-angle=d3d11'] if WIN else [])
+    base=os.path.expandvars(r'%LOCALAPPDATA%\ms-playwright') if WIN else os.path.expanduser('~/Library/Caches/ms-playwright' if platform.system()=='Darwin' else '~/.cache/ms-playwright')
+    have=[x for n in('chrome.exe','chrome','Chromium','Google Chrome for Testing') for x in sorted(glob.glob(P(base,'chromium-*','**',n),recursive=True),reverse=True) if os.path.isfile(x)]
+    for o in [dict(channel='chromium')]+[dict(executable_path=x,args=['--headless=new']) for x in have]+[dict(channel='chrome'),dict(channel='msedge')]:
+        x=o.pop('args',[])
+        try:return pw.chromium.launch(headless=True,args=ar+x,**o)
+        except Exception as e:last=e
+    sys.exit('No browser found. Run: python studio.py setup')
+def page(p,w,job):
+    import base64
+    from playwright.sync_api import sync_playwright
+    h=type('HH',(H,),{'part':p});srv=http.server.ThreadingHTTPServer(('127.0.0.1',0),h);threading.Thread(target=srv.serve_forever,daemon=True).start();errs=[]
+    with sync_playwright() as pw:
+        b=browser(pw);g=b.new_page()
+        g.on('pageerror',lambda e:errs.append(str(e)[:900]));g.on('console',lambda m:errs.append(m.text[:300]) if m.type=='error' and 'favicon' not in m.text and '404' not in m.text else None)
+        g.goto(f'http://127.0.0.1:{srv.server_port}/index.html?w={w}')
+        try:g.wait_for_function('window.READY===true',timeout=90000)
+        except Exception:b.close();sys.exit('The scene did not load:\n'+'\n'.join(errs or ['no error text']))
+        r=job(g,lambda t,q=.95:base64.b64decode(g.evaluate(GRAB,[t,q])));b.close()
+    if errs:print('PAGE ERRORS:\n'+'\n'.join(dict.fromkeys(errs)))
+    return r
+def sheet(files,out,cols,w):
+    from PIL import Image,ImageDraw
+    h=w*9//16;im=Image.new('RGB',(cols*w,-(-len(files)//cols)*h))
+    for i,(n,f) in enumerate(files):
+        x=Image.open(f).resize((w,h));ImageDraw.Draw(x).text((5,4),n,fill=(255,255,0),stroke_width=2,stroke_fill=(0,0,0));im.paste(x,(i%cols*w,i//cols*h))
+    im.save(out,quality=88)
+def shots(p,g):S=g.evaluate('SHOTS');json.dump(S,open(P(p,'shots.json'),'w'));return S,g.evaluate('DUR')
+def stills(a):
+    p=part(a.part);d=P(p,'stills');shutil.rmtree(d,ignore_errors=True);os.makedirs(d);only=set(map(int,a.shots.split(','))) if a.shots else None
+    def job(g,grab):
+        S,dur=shots(p,g);o=[]
+        for i,(t,n) in enumerate(S):
+            if only and i not in only:continue
+            z=S[i+1][0] if i+1<len(S) else dur
+            for f in map(float,a.at.split(',')):q=P(d,f'{i:02d}_{int(f*100):02d}.jpg');open(q,'wb').write(grab(t+(z-t)*f,.9));o.append((f'{i} {n[:22]} {f}',q))
+        return o
+    o=page(p,a.width,job);sheet(o,P(p,'stills.jpg'),a.cols,1950//a.cols);print(f'{len(o)} stills ->',os.path.relpath(P(p,'stills.jpg'),ROOT))
+def film(p,w,crf,out,q=.95):
+    fr=P(p,'frames');shutil.rmtree(fr,ignore_errors=True);os.makedirs(fr);page(p,320,lambda g,k:shots(p,g));n=int(rd(P(p,'timing.json'))['dur']*30);J=3;t0=time.time()
+    ps=[subprocess.Popen([sys.executable,P(ROOT,'studio.py'),'_frames',p,str(w),str(n*i//J),str(n*(i+1)//J)]) for i in range(J)];sh(sys.executable,P(ROOT,'tools','mix.py'),p)
+    if any(x.wait() for x in ps) or len(os.listdir(fr))!=n:sys.exit('Some frames failed.')
+    sh('ffmpeg','-v','error','-y','-framerate','30','-i',P(fr,'%05d.jpg'),'-i',P(p,'mix.wav'),'-vf','format=yuv420p','-c:v','libx264','-preset','medium','-crf',crf,'-c:a','aac','-b:a','256k','-ar','48000','-shortest','-movflags','+faststart',out);shutil.rmtree(fr);print(f'{os.path.relpath(out,ROOT)}  ({n} frames, {time.time()-t0:.0f} s)')
+def _frames(a):
+    def job(g,grab):
+        for i in range(a.a,a.b):open(P(a.part,'frames',f'{i:05d}.jpg'),'wb').write(grab((i+.001)/30))
+    page(a.part,a.w,job)
+def draft(a):
+    p=part(a.part);o=P(p,'draft.mp4');film(p,480,26,o);n=rd(P(p,'timing.json'))['dur'];c=10;r=math.ceil(n*2/c);sh('ffmpeg','-v','error','-y','-i',o,'-vf',f'fps=2,scale=240:-1,tile={c}x{r}','-frames:v','1',P(p,'contact.png'));print('contact sheet ->',os.path.relpath(P(p,'contact.png'),ROOT));check(a)
+def render(a):p=part(a.part);film(p,1920,16,P(p,'final.mp4'));check(a)
+def check(a):
+    import numpy as np
+    p=part(a.part);f=next((P(p,x) for x in('final.mp4','draft.mp4') if os.path.exists(P(p,x))),None) or sys.exit('Nothing rendered yet.')
+    x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-vf','scale=96:54,format=gray','-f','rawvideo','-'],capture_output=True).stdout,np.uint8).reshape(-1,54,96).astype(float);d=abs(np.diff(x,axis=0)).mean((1,2))
+    l=subprocess.run(['ffmpeg','-hide_banner','-i',f,'-af','ebur128=peak=true','-vn','-f','null','-'],capture_output=True,text=True,encoding='utf8',errors='ignore').stderr;L=rd(P(p,'lines.json'));miss=[k[0] for k in L if not os.path.exists(P(p,'voice',k[0]+'.wav'))]
+    loud=re.findall(r'I: +(-?[0-9.]+)',l)[-1]
+    print(os.path.basename(f),f'{len(x)/30:.1f} s | nearly frozen frames {(d<.35).mean()*100:.0f}% (aim under 15) | loudness {loud} LUFS (aim -14 to -15) | robot lines: {", ".join(miss) or "none"}')
+    S=rd(P(p,'shots.json'));e=[s[0] for s in S[1:]]+[len(x)/30];q=[f'{i} {s[1]}' for i,(s,z) in enumerate(zip(S,e)) if z-s[0]>.8 and np.median(d[int(s[0]*30)+2:int(z*30)-2])<.3]
+    if q:print('  too still:',', '.join(q))
+def join(a):
+    e=os.path.abspath(a.episode);v=[P(x,'final.mp4') for x in sorted(glob.glob(P(e,'[0-9]*'))) if os.path.isdir(x)];m=[x for x in v if not os.path.exists(x)]
+    if m or not v:sys.exit('Not rendered yet: '+', '.join(os.path.relpath(x,ROOT) for x in m))
+    t=P(e,'join.txt');open(t,'w',encoding='utf8').write(''.join("file '"+x.replace(os.sep,'/').replace("'","'\\''")+"'\n" for x in v));o=P(e,'EPISODE.mp4');sh('ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',t,'-c','copy','-movflags','+faststart',o);os.remove(t);print(os.path.relpath(o,ROOT))
+if __name__=='__main__':
+    ap=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter);s=ap.add_subparsers(dest='c',required=True)
+    s.add_parser('setup').set_defaults(f=setup);s.add_parser('key').set_defaults(f=key)
+    x=s.add_parser('episode');x.add_argument('topic');x.set_defaults(f=episode)
+    x=s.add_parser('part');x.add_argument('episode');x.add_argument('name');x.set_defaults(f=newpart)
+    x=s.add_parser('voice');x.add_argument('part');x.add_argument('--scratch',action='store_true');x.set_defaults(f=voice)
+    x=s.add_parser('stills');x.add_argument('part');x.add_argument('--at',default='.55');x.add_argument('--shots');x.add_argument('--width',type=int,default=960);x.add_argument('--cols',type=int,default=5);x.set_defaults(f=stills)
+    for n,f in(('draft',draft),('render',render),('check',check)):x=s.add_parser(n);x.add_argument('part');x.set_defaults(f=f)
+    x=s.add_parser('join');x.add_argument('episode');x.set_defaults(f=join)
+    x=s.add_parser('_frames');x.add_argument('part');x.add_argument('w',type=int);x.add_argument('a',type=int);x.add_argument('b',type=int);x.set_defaults(f=_frames)
+    a=ap.parse_args();a.f(a)

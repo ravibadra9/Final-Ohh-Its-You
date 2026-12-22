@@ -1,0 +1,14 @@
+node_modules/
+__pycache__/
+frames/
+stills/
+stills.jpg
+contact.png
+scratch/
+draft.mp4
+final.mp4
+EPISODE.mp4
+mix.wav
+shots.json
+.env
+*.key

@@ -1,0 +1,514 @@
+[
+  {
+    "id": "C01",
+    "name": "Pip",
+    "c": "#2673fa",
+    "h": "tuft",
+    "s": "hoodie",
+    "size": 100
+  },
+  {
+    "id": "C02",
+    "name": "Dash",
+    "c": "#f28326",
+    "h": "crop",
+    "s": "varsity",
+    "size": 103
+  },
+  {
+    "id": "C03",
+    "name": "Mimi",
+    "c": "#46cba4",
+    "h": "bunch",
+    "s": "bib",
+    "size": 70
+  },
+  {
+    "id": "C04",
+    "name": "Bea",
+    "c": "#ffc43e",
+    "h": "helmet",
+    "s": "flower",
+    "size": 76
+  },
+  {
+    "id": "C05",
+    "name": "Gran",
+    "c": "#91469e",
+    "h": "bun",
+    "s": "glasses",
+    "size": 108
+  },
+  {
+    "id": "C06",
+    "name": "Finn",
+    "c": "#22a875",
+    "h": "spike",
+    "s": "zip",
+    "size": 104
+  },
+  {
+    "id": "C07",
+    "name": "Nico",
+    "c": "#b43850",
+    "h": "curls",
+    "s": "note",
+    "size": 99
+  },
+  {
+    "id": "C08",
+    "name": "Captain",
+    "c": "#254777",
+    "h": "police",
+    "s": "badge",
+    "size": 123
+  },
+  {
+    "id": "C09",
+    "name": "Officer",
+    "c": "#536885",
+    "h": "cap",
+    "s": "glasses",
+    "size": 119
+  },
+  {
+    "id": "C10",
+    "name": "Professor",
+    "c": "#d59a31",
+    "h": "bald",
+    "s": "tie",
+    "size": 128
+  },
+  {
+    "id": "C11",
+    "name": "Gramps",
+    "c": "#449597",
+    "h": "bald",
+    "s": "check",
+    "size": 115
+  },
+  {
+    "id": "C12",
+    "name": "Mum",
+    "c": "#139f9d",
+    "h": "bob",
+    "s": "glasses",
+    "size": 118
+  },
+  {
+    "id": "C13",
+    "name": "Dad",
+    "c": "#d19a62",
+    "h": "crop",
+    "s": "strap",
+    "size": 126
+  },
+  {
+    "id": "C14",
+    "name": "Nana",
+    "c": "#ffdda7",
+    "h": "bun",
+    "s": "scarf",
+    "size": 109
+  },
+  {
+    "id": "C15",
+    "name": "Coach",
+    "c": "#ed4944",
+    "h": "spike",
+    "s": "whistle",
+    "size": 127
+  },
+  {
+    "id": "C16",
+    "name": "Mayor",
+    "c": "#7842bf",
+    "h": "side",
+    "s": "tie",
+    "size": 121
+  },
+  {
+    "id": "C17",
+    "name": "Deputy",
+    "c": "#355587",
+    "h": "police",
+    "s": "shades",
+    "size": 126
+  },
+  {
+    "id": "C18",
+    "name": "Uncle",
+    "c": "#8a9a3d",
+    "h": "curls",
+    "s": "apron",
+    "size": 117
+  },
+  {
+    "id": "C19",
+    "name": "Historian",
+    "c": "#273e78",
+    "h": "puff",
+    "s": "book",
+    "size": 120
+  },
+  {
+    "id": "C20",
+    "name": "Clerk",
+    "c": "#f18194",
+    "h": "bob",
+    "s": "card",
+    "size": 114
+  },
+  {
+    "id": "C21",
+    "name": "Director",
+    "c": "#38496c",
+    "h": "side",
+    "s": "tie",
+    "size": 124
+  },
+  {
+    "id": "C22",
+    "name": "Neighbour",
+    "c": "#b8ce31",
+    "h": "hood",
+    "s": "zip",
+    "size": 116
+  },
+  {
+    "id": "C23",
+    "name": "Librarian",
+    "c": "#834ba7",
+    "h": "bun",
+    "s": "glasses",
+    "size": 119
+  },
+  {
+    "id": "C24",
+    "name": "Inspector",
+    "c": "#177055",
+    "h": "cap",
+    "s": "strap",
+    "size": 120
+  },
+  {
+    "id": "C25",
+    "name": "Barber",
+    "c": "#ed6455",
+    "h": "side",
+    "s": "stripe",
+    "size": 114
+  },
+  {
+    "id": "C26",
+    "name": "Champ",
+    "c": "#1c98b6",
+    "h": "band",
+    "s": "star",
+    "size": 133
+  },
+  {
+    "id": "C27",
+    "name": "Driver",
+    "c": "#387ec3",
+    "h": "cap",
+    "s": "vest",
+    "size": 121
+  },
+  {
+    "id": "C28",
+    "name": "Cloud",
+    "c": "#fffcf4",
+    "h": "sheep",
+    "s": "wool",
+    "size": 55
+  },
+  {
+    "id": "C29",
+    "name": "Waiter",
+    "c": "#f6f8ff",
+    "h": "crop",
+    "s": "bow",
+    "size": 115
+  },
+  {
+    "id": "C30",
+    "name": "Temp",
+    "c": "#9ab6d9",
+    "h": "tuft",
+    "s": "tie",
+    "size": 111
+  },
+  {
+    "id": "C31",
+    "name": "GuardA",
+    "c": "#445474",
+    "h": "cap",
+    "s": "strap",
+    "size": 125
+  },
+  {
+    "id": "C32",
+    "name": "GuardB",
+    "c": "#445474",
+    "h": "bald",
+    "s": "strap",
+    "size": 114
+  },
+  {
+    "id": "C33",
+    "name": "Biscuit",
+    "c": "#e7a459",
+    "h": "dog",
+    "s": "pet",
+    "size": 45
+  },
+  {
+    "id": "C34",
+    "name": "Baker",
+    "c": "#f5eada",
+    "h": "chef",
+    "s": "apron",
+    "size": 118
+  },
+  {
+    "id": "C35",
+    "name": "Shopkeeper",
+    "c": "#fd863c",
+    "h": "bob",
+    "s": "apron",
+    "size": 117
+  },
+  {
+    "id": "C36",
+    "name": "StudentA",
+    "c": "#934bec",
+    "h": "curls",
+    "s": "varsity",
+    "size": 94
+  },
+  {
+    "id": "C37",
+    "name": "StudentB",
+    "c": "#f45689",
+    "h": "bunch",
+    "s": "flower",
+    "size": 98
+  },
+  {
+    "id": "C38",
+    "name": "Medic",
+    "c": "#36bfae",
+    "h": "side",
+    "s": "cross",
+    "size": 120
+  },
+  {
+    "id": "C39",
+    "name": "Firefighter",
+    "c": "#ed5942",
+    "h": "helmet",
+    "s": "stripe",
+    "size": 124
+  },
+  {
+    "id": "C40",
+    "name": "Runner",
+    "c": "#fc7b35",
+    "h": "band",
+    "s": "vest",
+    "size": 102
+  },
+  {
+    "id": "C41",
+    "name": "Musician",
+    "c": "#3d57a8",
+    "h": "spike",
+    "s": "note",
+    "size": 117
+  },
+  {
+    "id": "C42",
+    "name": "Postie",
+    "c": "#3683cc",
+    "h": "cap",
+    "s": "strap",
+    "size": 114
+  },
+  {
+    "id": "C43",
+    "name": "Baby",
+    "c": "#77baff",
+    "h": "tuft",
+    "s": "bib",
+    "size": 48
+  },
+  {
+    "id": "C44",
+    "name": "Junior",
+    "c": "#2673fa",
+    "h": "tuft",
+    "s": "hoodie",
+    "size": 75
+  },
+  {
+    "id": "C45",
+    "name": "YoungMayor",
+    "c": "#7842bf",
+    "h": "side",
+    "s": "tie",
+    "size": 72
+  },
+  {
+    "id": "C46",
+    "name": "Ginger",
+    "c": "#f49540",
+    "h": "cat",
+    "s": "pet",
+    "size": 51
+  },
+  {
+    "id": "C47",
+    "name": "Daisy",
+    "c": "#fdf9ed",
+    "h": "cow",
+    "s": "wool",
+    "size": 75
+  },
+  {
+    "id": "C48",
+    "name": "Rex",
+    "c": "#72ce7c",
+    "h": "dino",
+    "s": "pet",
+    "size": 78
+  },
+  {
+    "id": "C49",
+    "name": "Keeper",
+    "c": "#f6aa24",
+    "h": "sailor",
+    "s": "anchor",
+    "size": 119
+  },
+  {
+    "id": "C50",
+    "name": "Commuter",
+    "c": "#577299",
+    "h": "crop",
+    "s": "tie",
+    "size": 117
+  },
+  {
+    "id": "C51",
+    "name": "Spectator",
+    "c": "#33b8af",
+    "h": "bunch",
+    "s": "star",
+    "size": 96
+  },
+  {
+    "id": "C52",
+    "name": "Passenger",
+    "c": "#a881cb",
+    "h": "bob",
+    "s": "strap",
+    "size": 108
+  },
+  {
+    "id": "C53",
+    "name": "Sleeper",
+    "c": "#908ce5",
+    "h": "tuft",
+    "s": "check",
+    "size": 116
+  },
+  {
+    "id": "C54",
+    "name": "Reader",
+    "c": "#3e8d78",
+    "h": "side",
+    "s": "book",
+    "size": 111
+  },
+  {
+    "id": "C55",
+    "name": "TennisCoach",
+    "c": "#68aa4a",
+    "h": "band",
+    "s": "whistle",
+    "size": 122
+  },
+  {
+    "id": "C56",
+    "name": "Prisoner",
+    "c": "#999fb4",
+    "h": "bald",
+    "s": "stripe",
+    "size": 116
+  },
+  {
+    "id": "C57",
+    "name": "Challenger",
+    "c": "#be4569",
+    "h": "spike",
+    "s": "varsity",
+    "size": 105
+  },
+  {
+    "id": "C58",
+    "name": "Shopper",
+    "c": "#ca627a",
+    "h": "puff",
+    "s": "scarf",
+    "size": 113
+  },
+  {
+    "id": "C59",
+    "name": "Villager",
+    "c": "#64aba3",
+    "h": "bun",
+    "s": "vest",
+    "size": 110
+  },
+  {
+    "id": "C60",
+    "name": "RetiredMayor",
+    "c": "#6a677d",
+    "h": "bald",
+    "s": "bow",
+    "size": 117
+  },
+  {
+    "id": "C61",
+    "name": "Tourist",
+    "c": "#48acb2",
+    "h": "cap",
+    "s": "flower",
+    "size": 123
+  },
+  {
+    "id": "C62",
+    "name": "Conductor",
+    "c": "#374273",
+    "h": "curls",
+    "s": "bow",
+    "size": 118
+  },
+  {
+    "id": "C63",
+    "name": "Courier",
+    "c": "#f68545",
+    "h": "helmet",
+    "s": "strap",
+    "size": 116
+  },
+  {
+    "id": "C64",
+    "name": "Rescuer",
+    "c": "#ff6843",
+    "h": "cap",
+    "s": "cross",
+    "size": 117
+  }
+]

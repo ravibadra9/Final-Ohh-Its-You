@@ -1,0 +1,65 @@
+﻿ID,Design,Reference role,Scene,Observation,Design suggestion,Colour,Height,Head,Costume,Model
+C01,Pip,C01 · Lead / You,S 0:00 G 0:00 N 0:00,"Viewer lives the rule. Athlete, older sibling or unsuspecting trainee. Baby, child and teen versions share brow shape.","Cobalt zip hoodie, charcoal trousers, split white brow stripe, white sneakers. Freeze mid-action then blink.",#2673fa,100,tuft,hoodie,Cast/C01-Pip/MODEL.png
+C02,Dash,C02 · Lucas,S 0:00 N 0:15,Overconfident race rival and classroom accomplice. Let him ask the obvious follow-up.,"Tangerine varsity jacket, short square fringe, wide stance. Grin collapses.",#f28326,103,crop,varsity,Cast/C02-Dash/MODEL.png
+C03,Mimi,C03 · Romy,N 2:06,Little sister. Her toy boat and promise give the flood a personal cost.,"Mint overalls, coral clips, 70% lead height. Holds handmade ticket with both hands.",#46cba4,70,bunch,bib,Cast/C03-Mimi/MODEL.png
+C04,Bea,C04 · Zoé,S 0:48,Sister learning to cycle. Wants the hero to stay beside her.,"Lilac helmet, sunflower tee, small bike. Looks back over shoulder.",#ffc43e,76,helmet,flower,Cast/C04-Bea/MODEL.png
+C05,Gran,C05 · Jeanne,G 0:00,Grandmother quietly turns chores into training. Times the baby’s grip.,"Plum cardigan, silver bun, oval glasses, brass watch. Tiny nod instead of surprise.",#91469e,108,bun,glasses,Cast/C05-Gran/MODEL.png
+C06,Finn,C06 · Matis,G 6:38,Best friend who records evidence of impossible strength.,"Green windbreaker, narrow chin, red phone. Lowers phone in disbelief.",#22a875,104,spike,zip,Cast/C06-Finn/MODEL.png
+C07,Nico,C07 · Nassim,S 6:06,Friend in pizza and concert sequences.,"Burgundy tee, round curls, music folder. Pauses before responding.",#b43850,99,curls,note,Cast/C07-Nico/MODEL.png
+C08,Captain,C08 · Morel,N 1:50,Female sleep police captain. Explains danger and eventually authorizes sleep.,"Navy coat, teal epaulettes, peaked cap, radio. Checks watch before speaking.",#254777,123,police,badge,Cast/C08-Captain/MODEL.png
+C09,Officer,C09 · Gérard,N 10:07 S 2:06,Police officer with radar evidence or a vanishing sheep. Shared name across episodes.,"Stocky, slate uniform, square glasses. Holds empty leash or photo in stunned silence.",#536885,119,cap,glasses,Cast/C09-Officer/MODEL.png
+C10,Professor,C10 · Perrin / Perin,N 0:15,"Math teacher. Gives away answer 36, returns the joke at the end. Caption spelling varies.","Tall, mustard vest, red pen, drooping eyelids. Leans into frame.",#d59a31,128,bald,tie,Cast/C10-Professor/MODEL.png
+C11,Gramps,C11 · Grandpa,S 2:22 G 19:48,Speed watch punchline in S. Offscreen strength reveal in G. Same casting optional.,"Checked robe, slippers, bushy brows, baguette. Underplay every impossible feat.",#449597,115,bald,check,Cast/C11-Gramps/MODEL.png
+C12,Mum,C12 · Mum,S 0:48 G 0:00,Records a newborn moment or checks evidence at home.,"Teal top, oval spectacles, short bob, phone. Double take.",#139f9d,118,bob,glasses,Cast/C12-Mum/MODEL.png
+C13,Dad,C13 · Dad,S 2:55 N 11:11,Train passenger needing help or parent facing consequences of dreams.,"Sand jacket, rolled sleeves, blue satchel. Squints at phone.",#d19a62,126,crop,strap,Cast/C13-Dad/MODEL.png
+C14,Nana,C14 · Grandma / speed,S 1:51,Family bench scene. Identity with Jeanne unconfirmed.,"Rose scarf, cream coat, small handbag.",#ffdda7,109,bun,scarf,Cast/C14-Nana/MODEL.png
+C15,Coach,C15 · PE teacher,S 0:00 G 7:10,Race timing and school strength demonstrations. Reusable role.,"Red tracksuit, whistle, stopwatch. Looks from prop to student.",#ed4944,127,spike,whistle,Cast/C15-Coach/MODEL.png
+C16,Mayor,C16 · Mayor,N 15:13,Current mayor with childhood backstory. Secret sleep endangers town.,"Violet suit, gold pin, matching child version. Hides behind paperwork.",#7842bf,121,side,tie,Cast/C16-Mayor/MODEL.png
+C17,Deputy,C17 · Police partner,S 2:06,Moustached officer puzzled by radar.,"Thin build, aviators, dark moustache. Cleans lenses twice.",#355587,126,police,shades,Cast/C17-Deputy/MODEL.png
+C18,Uncle,C18 · Uncle and waiter,S 6:22,Restaurant terrace becomes a speed obstacle.,"Uncle in olive apron, waiter in white with tray.",#8a9a3d,117,curls,apron,Cast/C18-Uncle/MODEL.png
+C19,Historian,C19 · History teacher,S 6:06,Hair affected by speed gag.,"Copper bouffant, navy blazer, textbook.",#273e78,120,puff,book,Cast/C19-Historian/MODEL.png
+C20,Clerk,C20 · Clerk and sleepy employee,N 3:59,Broken recharge desk and queue gag.,"Clerk with pink lanyard and ticket roll, employee in loose tie on folding chair.",#f18194,114,bob,card,Cast/C20-Clerk/MODEL.png
+C21,Director,C21 · Director and museum guards,N 8:13,Signature delay and protected bed.,"Director with fountain pen, two guards with crossed belts.",#38496c,124,side,tie,Cast/C21-Director/MODEL.png
+C22,Neighbour,C22 · Neighbour and dog,N 3:11,Pet walk becomes a wake-up gag.,"Lime raincoat, small tan dog with trumpet collar.",#b8ce31,116,hood,zip,Cast/C22-Neighbour/MODEL.png
+C23,Librarian,C23 · Librarian,N 5:33,Enforces noise in reading room.,"Purple frames, high collar, raised finger.",#834ba7,119,bun,glasses,Cast/C23-Librarian/MODEL.png
+C24,Inspector,C24 · Metro inspector,N 3:28,Rapid maths instead of ordinary ticket check.,"Forest cap, ticket punch, clipped movements.",#177055,120,cap,strap,Cast/C24-Inspector/MODEL.png
+C25,Barber,C25 · Barber,N 4:31,Cold air gag.,"Striped apron, giant dryer.",#ed6455,114,side,stripe,Cast/C25-Barber/MODEL.png
+C26,Champ,C26 · Arm wrestling champion,G 14:12,Tests hero in village contest.,"Wide shoulders, orange headband, chalky palms.",#1c98b6,133,band,star,Cast/C26-Champ/MODEL.png
+C27,Driver,C27 · Bus driver,G 8:42,Witness to unexpected strength.,"Blue vest, curved cap, keys.",#387ec3,121,cap,vest,Cast/C27-Driver/MODEL.png
+C28,Cloud,C28 · Sheep,N 9:02,Math problem turns into a physical herd.,"Cloud silhouette, charcoal hooves, paper chewing loop.",#fffcf4,55,sheep,wool,Cast/C28-Cloud/MODEL.png
+C29,Waiter,C18 · Uncle and waiter,S 6:22,Restaurant terrace becomes a speed obstacle.,"Uncle in olive apron, waiter in white with tray.",#f6f8ff,115,crop,bow,Cast/C29-Waiter/MODEL.png
+C30,Temp,C20 · Clerk and sleepy employee,N 3:59,Broken recharge desk and queue gag.,"Clerk with pink lanyard and ticket roll, employee in loose tie on folding chair.",#9ab6d9,111,tuft,tie,Cast/C30-Temp/MODEL.png
+C31,GuardA,C21 · Director and museum guards,N 8:13,Signature delay and protected bed.,"Director with fountain pen, two guards with crossed belts.",#445474,125,cap,strap,Cast/C31-GuardA/MODEL.png
+C32,GuardB,C21 · Director and museum guards,N 8:13,Signature delay and protected bed.,"Director with fountain pen, two guards with crossed belts.",#445474,114,bald,strap,Cast/C32-GuardB/MODEL.png
+C33,Biscuit,C22 · Neighbour and dog,N 3:11,Pet walk becomes a wake-up gag.,"Lime raincoat, small tan dog with trumpet collar.",#e7a459,45,dog,pet,Cast/C33-Biscuit/MODEL.png
+C34,Baker,Supporting cast,,,,#f5eada,118,chef,apron,Cast/C34-Baker/MODEL.png
+C35,Shopkeeper,Supporting cast,,,,#fd863c,117,bob,apron,Cast/C35-Shopkeeper/MODEL.png
+C36,StudentA,Supporting cast,,,,#934bec,94,curls,varsity,Cast/C36-StudentA/MODEL.png
+C37,StudentB,Supporting cast,,,,#f45689,98,bunch,flower,Cast/C37-StudentB/MODEL.png
+C38,Medic,Supporting cast,,,,#36bfae,120,side,cross,Cast/C38-Medic/MODEL.png
+C39,Firefighter,Supporting cast,,,,#ed5942,124,helmet,stripe,Cast/C39-Firefighter/MODEL.png
+C40,Runner,Supporting cast,,,,#fc7b35,102,band,vest,Cast/C40-Runner/MODEL.png
+C41,Musician,Supporting cast,,,,#3d57a8,117,spike,note,Cast/C41-Musician/MODEL.png
+C42,Postie,Supporting cast,,,,#3683cc,114,cap,strap,Cast/C42-Postie/MODEL.png
+C43,Baby,C01 · Lead / You,S 0:00 G 0:00 N 0:00,"Viewer lives the rule. Athlete, older sibling or unsuspecting trainee. Baby, child and teen versions share brow shape.","Cobalt zip hoodie, charcoal trousers, split white brow stripe, white sneakers. Freeze mid-action then blink.",#77baff,48,tuft,bib,Cast/C43-Baby/MODEL.png
+C44,Junior,C01 · Lead / You,S 0:00 G 0:00 N 0:00,"Viewer lives the rule. Athlete, older sibling or unsuspecting trainee. Baby, child and teen versions share brow shape.","Cobalt zip hoodie, charcoal trousers, split white brow stripe, white sneakers. Freeze mid-action then blink.",#2673fa,75,tuft,hoodie,Cast/C44-Junior/MODEL.png
+C45,YoungMayor,C16 · Mayor,N 15:13,Current mayor with childhood backstory. Secret sleep endangers town.,"Violet suit, gold pin, matching child version. Hides behind paperwork.",#7842bf,72,side,tie,Cast/C45-YoungMayor/MODEL.png
+C46,Ginger,Supporting cast,,,,#f49540,51,cat,pet,Cast/C46-Ginger/MODEL.png
+C47,Daisy,Supporting cast,,,,#fdf9ed,75,cow,wool,Cast/C47-Daisy/MODEL.png
+C48,Rex,Supporting cast,,,,#72ce7c,78,dino,pet,Cast/C48-Rex/MODEL.png
+C49,Keeper,Supporting cast,,,,#f6aa24,119,sailor,anchor,Cast/C49-Keeper/MODEL.png
+C50,Commuter,Supporting cast,,,,#577299,117,crop,tie,Cast/C50-Commuter/MODEL.png
+C51,Spectator,Supporting cast,,,,#33b8af,96,bunch,star,Cast/C51-Spectator/MODEL.png
+C52,Passenger,Supporting cast,,,,#a881cb,108,bob,strap,Cast/C52-Passenger/MODEL.png
+C53,Sleeper,Supporting cast,,,,#908ce5,116,tuft,check,Cast/C53-Sleeper/MODEL.png
+C54,Reader,Supporting cast,,,,#3e8d78,111,side,book,Cast/C54-Reader/MODEL.png
+C55,TennisCoach,Supporting cast,,,,#68aa4a,122,band,whistle,Cast/C55-TennisCoach/MODEL.png
+C56,Prisoner,Supporting cast,,,,#999fb4,116,bald,stripe,Cast/C56-Prisoner/MODEL.png
+C57,Challenger,Supporting cast,,,,#be4569,105,spike,varsity,Cast/C57-Challenger/MODEL.png
+C58,Shopper,Supporting cast,,,,#ca627a,113,puff,scarf,Cast/C58-Shopper/MODEL.png
+C59,Villager,Supporting cast,,,,#64aba3,110,bun,vest,Cast/C59-Villager/MODEL.png
+C60,RetiredMayor,C16 · Mayor,N 15:13,Current mayor with childhood backstory. Secret sleep endangers town.,"Violet suit, gold pin, matching child version. Hides behind paperwork.",#6a677d,117,bald,bow,Cast/C60-RetiredMayor/MODEL.png
+C61,Tourist,Supporting cast,,,,#48acb2,123,cap,flower,Cast/C61-Tourist/MODEL.png
+C62,Conductor,Supporting cast,,,,#374273,118,curls,bow,Cast/C62-Conductor/MODEL.png
+C63,Courier,Supporting cast,,,,#f68545,116,helmet,strap,Cast/C63-Courier/MODEL.png
+C64,Rescuer,Supporting cast,,,,#ff6843,117,cap,cross,Cast/C64-Rescuer/MODEL.png
