@@ -35,6 +35,8 @@ No empty walls. Every prop should hint at the family: height chart, drawings wit
 
 - Units are metres. Rooms sit at `RX[0]` nursery, `RX[1]` kitchen, `RX[2]` breakfast room, garden at `GX`. Camera looks from +z.
 - Cast: `dad mum y3 y7 y11 y15 baby`. Make new people with `person({top,hair,k,...})`, exposed as `c.person`.
+- New people for a part: `c.addPerson({...}, handSize)`. They get breathing, blinks and feet like the rest. Hats, moustaches and glasses are meshes added to `p.head.children[0]`. Examples in episode 02.
+- New sets: build them in a file inside the part, far away on x (episode 02 uses 100, 170, 230), and show one at a time.
 - Face: `open lid lx ly bh ba bl br mouth('flat','smile','frown','wavy','tiny','open') mo mw white sweat`.
 - `look(px,py,pz, tx,ty,tz, fov, roll, focusDistance)`; `light(KIT(K,{ap,mx}))` where `ap` is blur strength.
 - `setMB(4)` turns on shutter blur for that shot. `fin.uniforms.bars.value=.105` gives cinema bars.

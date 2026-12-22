@@ -6,6 +6,7 @@
   python studio.py episode "my topic"         start a new episode folder
   python studio.py part <episode> <name>      add a part (one scene, 30-90 s)
   python studio.py voice <part> [--scratch]   make the voice files, then timing.json
+  python studio.py voices "warm woman"        search the voice library for config/voices.json
   python studio.py stills <part> [--at .3,.8] [--shots 0,4,7] [--width 960]
   python studio.py draft <part>               fast 480p film with sound + contact sheet
   python studio.py render <part>              final 1080p
@@ -86,6 +87,11 @@ def voice(a):
     with ThreadPoolExecutor(2) as ex:
         for i,r in ex.map(one,L):print(f'{i:>5}  {r}',flush=True)
     timing(p)
+def voices(a):
+    import requests
+    k=getkey() or sys.exit('No key saved. Run: python studio.py key');b=rd(P(ROOT,'config','voices.json'))['base']
+    r=requests.get(b+'/api/elevenlabs-v4-library',headers={'x-api-key':k},params=dict(search=a.search,page=1,size=a.n),timeout=40);r.raise_for_status();d=r.json().get('data') or {}
+    for v in d.get('list',[]):print(' | '.join(f'{x}: {str(y)[:110]}' for x,y in v.items() if y and x not in('created_at','updated_at')))
 def vfile(p,i):
     a=P(p,'voice',i+'.wav');return a if os.path.exists(a) else P(p,'scratch',i+'.wav')
 def pcm(f):
@@ -183,6 +189,7 @@ if __name__=='__main__':
     x=s.add_parser('episode');x.add_argument('topic');x.set_defaults(f=episode)
     x=s.add_parser('part');x.add_argument('episode');x.add_argument('name');x.set_defaults(f=newpart)
     x=s.add_parser('voice');x.add_argument('part');x.add_argument('--scratch',action='store_true');x.set_defaults(f=voice)
+    x=s.add_parser('voices');x.add_argument('search');x.add_argument('--n',type=int,default=10);x.set_defaults(f=voices)
     x=s.add_parser('stills');x.add_argument('part');x.add_argument('--at',default='.55');x.add_argument('--shots');x.add_argument('--width',type=int,default=960);x.add_argument('--cols',type=int,default=5);x.set_defaults(f=stills)
     for n,f in(('draft',draft),('render',render),('check',check)):x=s.add_parser(n);x.add_argument('part');x.set_defaults(f=f)
     x=s.add_parser('join');x.add_argument('episode');x.set_defaults(f=join)

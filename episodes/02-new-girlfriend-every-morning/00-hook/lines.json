@@ -1,0 +1,22 @@
+[
+ ["1", "What if you woke up with a new girlfriend every morning?", 0.95],
+ ["2", "It's seven o'clock, it's Monday, and there's a woman in a red coat at your front door.", 0.35],
+ ["r1", "Morning, babe.", 0.45, "rosa"],
+ ["3a", "You've never seen her before in your life.", 0.75],
+ ["3b", "She kisses your cheek, she walks past you, and she knows where the cups are.", 0.35],
+ ["3c", "There's a photo of you two on your fridge.", 0.3],
+ ["3d", "There's a photo of you two on a mountain.", 0.25],
+ ["3e", "You've never been on a mountain.", 0.35],
+ ["3f", "Your phone rings.", 0.4],
+ ["m1", "Did Rosa like the soup?", 0.5, "mom"],
+ ["y1", "Who's Rosa?", 0.6, "you"],
+ ["4a", "Rosa takes off her sunglasses. She's listening to something.", 0.75],
+ ["4b", "Three floors down, seven car doors close, one after another.", 0.4],
+ ["r2", "Okay. Don't panic. Which one of your windows opens?", 1.0, "rosa"],
+ ["y2", "Why?", 0.35, "you"],
+ ["r3", "My father's here to meet you.", 0.4, "rosa"],
+ ["5a", "Don Carmine owns the harbour, the fish market, and most of the police.", 0.75],
+ ["5b", "He's brought his six sons. They're all called Tony.", 0.35],
+ ["d1", "Five years you're with my daughter. Five years. No ring.", 0.8, "don"],
+ ["5c", "You've been with his daughter for nine minutes.", 0.75]
+]
