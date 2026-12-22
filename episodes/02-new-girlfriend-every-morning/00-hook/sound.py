@@ -8,7 +8,8 @@ def ring(t0,t1,g=.20,muffle=0):
         put(fx,x,t,g*R.uniform(.85,1),.05);t+=.101
 s1=sh('he shuffles');ring(.02,s1,.21);ring(s1,L['1']['s']-.05,.12,1)
 def step(t,g=.12,p=0):put(fx,thump(.13,165),t,g,p)
-for i in range(4):step(s1+.25+i*.42,.07,.3)
+for i in range(4):
+    if s1+.25+i*.42<sh('door opens')-.05:step(s1+.25+i*.42,.07,.3)
 d=sh('door opens');put(fx,tock(340,.12),d+.10,.30);put(fx,sweep(.45,300,1100),d+.12,.12);chime(d+.30,(69,76,81),.07,.08)
 k=sh('kiss');n=sh('walks in');x=tt(.11);kiss=np.sin(2*np.pi*(700*x+7000*x*x))*np.exp(-x*34)*np.clip(x*300,0,1);put(fx,kiss,k+(n-k)*.50,.34,-.1)
 for i in range(4):step(n+.12+i*.38,.13,-.1-.12*i)

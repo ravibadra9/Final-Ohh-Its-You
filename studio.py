@@ -87,11 +87,26 @@ def voice(a):
     with ThreadPoolExecutor(2) as ex:
         for i,r in ex.map(one,L):print(f'{i:>5}  {r}',flush=True)
     timing(p)
+LIBS=(('/api/elevenlabs-library','elevenlabs','eleven_v3'),('/api/elevenlabs-v4-library','elevenlabs_v4','eleven_v4'))  # the server ignores its search word, and the v4 list can be empty
+SAME=dict(old='elderly',elder='elderly',man='male',boy='male',woman='female',lady='female',girl='female',calm='sedate',confident='bold',italian='english-italian')
 def voices(a):
+    """Reads both libraries completely and filters here. Best match first."""
     import requests
-    k=getkey() or sys.exit('No key saved. Run: python studio.py key');b=rd(P(ROOT,'config','voices.json'))['base']
-    r=requests.get(b+'/api/elevenlabs-v4-library',headers={'x-api-key':k},params=dict(search=a.search,page=1,size=a.n),timeout=40);r.raise_for_status();d=r.json().get('data') or {}
-    for v in d.get('list',[]):print(' | '.join(f'{x}: {str(y)[:110]}' for x,y in v.items() if y and x not in('created_at','updated_at')))
+    k=getkey() or sys.exit('No key saved. Run: python studio.py key');b=rd(P(ROOT,'config','voices.json'))['base'];found=[]
+    for path,prov,model in LIBS:
+        n=0
+        for page in range(1,41):
+            r=requests.get(b+path,headers={'x-api-key':k},params=dict(page=page,size=30),timeout=40);r.raise_for_status();d=r.json().get('data') or {};l=d.get('list') or []
+            n+=len(l);found+=[(v,prov,model) for v in l]
+            if not l or not d.get('has_more'):break
+        print(f'{path}: {n} voices')
+    q=a.search.lower().split()
+    def score(v):
+        w=re.findall(r'[a-z0-9]+(?:-[a-z]+)*',' '.join(str(v.get(x) or '') for x in('name','gender','age','category','accent','language','locale','description')).lower())
+        return sum(any(z.startswith(t) for z in w for t in(x,SAME.get(x,x))) for x in q)
+    hit=sorted((x for x in((score(v),v,p,m) for v,p,m in found) if x[0] or not q),key=lambda x:-x[0])
+    if not hit:return print(f'No voice matches "{a.search}". Try words such as: male female young middle elderly american british calm. Use "" for the whole list.')
+    for s,v,p,m in hit[:a.n]:print(f'{s}/{len(q)} | '+' | '.join(str(v.get(x) or '-') for x in('name','gender','age','category','accent','locale'))+f' | provider: {p} | model_id: {m} | voice_id: {v.get("voice_id")}')
 def vfile(p,i):
     a=P(p,'voice',i+'.wav');return a if os.path.exists(a) else P(p,'scratch',i+'.wav')
 def pcm(f):
@@ -172,7 +187,7 @@ def draft(a):
 def render(a):p=part(a.part);film(p,1920,16,P(p,'final.mp4'));check(a)
 def check(a):
     import numpy as np
-    p=part(a.part);f=next((P(p,x) for x in('final.mp4','draft.mp4') if os.path.exists(P(p,x))),None) or sys.exit('Nothing rendered yet.')
+    p=part(a.part);f=max((P(p,x) for x in('final.mp4','draft.mp4') if os.path.exists(P(p,x))),key=os.path.getmtime,default=None) or sys.exit('Nothing rendered yet.')
     x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-vf','scale=96:54,format=gray','-f','rawvideo','-'],capture_output=True).stdout,np.uint8).reshape(-1,54,96).astype(float);d=abs(np.diff(x,axis=0)).mean((1,2))
     l=subprocess.run(['ffmpeg','-hide_banner','-i',f,'-af','ebur128=peak=true','-vn','-f','null','-'],capture_output=True,text=True,encoding='utf8',errors='ignore').stderr;L=rd(P(p,'lines.json'));miss=[k[0] for k in L if not os.path.exists(P(p,'voice',k[0]+'.wav'))]
     loud=re.findall(r'I: +(-?[0-9.]+)',l)[-1]

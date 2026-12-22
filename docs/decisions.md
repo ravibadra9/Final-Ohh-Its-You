@@ -11,5 +11,6 @@
 ## Where work stands (23 Dec 2026)
 
 - Episode 02 hook: 16 of 20 lines have the real voice (Gentle Boy, Sarah). `r1 r2 r3` (Rosa) and `d1` (Don) still need a voice in `config/voices.json`.
-- The voice key is saved on the user's Windows PC. `python studio.py voices "..."` ran without an error but printed nothing for four searches ("mafia", "italian old man", "female low", "sultry confident woman"). Find out why: maybe it only matches names ("Sarah" worked in an older script), or the answer has another shape.
+- Voice search is fixed. Cause: `/api/elevenlabs-v4-library` answers 200 with an empty list for every search. `/api/elevenlabs-library` has 48 voices but ignores the search word. `python studio.py voices "..."` now reads both and filters on this PC (names, gender, age, accent only, so "mafia" finds nothing).
+- Samples for Rosa and Don were sent to the user, who picks one letter each. Rosa: A Elegant Lady, B Bold Lady, C Sedate Lady. Don: A Weathered Uncle, B Warm Uncle, C Veteran Uncle.
 - Next: choose Rosa and Don, make their lines, check words with faster-whisper, render the hook, send it. Then parts 01 to 11 of the script.
