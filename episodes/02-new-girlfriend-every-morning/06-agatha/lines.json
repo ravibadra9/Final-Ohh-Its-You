@@ -1,0 +1,13 @@
+[
+ ["a1", "Good morning, dearest. Don't get up. I've been dead since nineteen oh two.", 0.9, "agatha"],
+ ["1a", "Agatha's the easiest day of the week. She doesn't need a chair. She doesn't want lunch.", 0.5],
+ ["1b", "Her ex-husband, Reginald, comes too, and he takes one look at you, and moves into your fridge.", 0.4],
+ ["e1", "You call this cheese?", 0.5, "reginald"],
+ ["2", "That night, she stops in your doorway. She's looking at your doorbell the way you'd look at an old photograph.", 0.8],
+ ["a2", "That's mine. My father made it. It's a very obedient bell. It brings whoever you ask for. What did you ask it, dear?", 0.5, "agatha"],
+ ["y1", "I didn't ask it anything.", 0.6, "you"],
+ ["a3", "Everybody says that. And who was with you?", 0.5, "agatha"],
+ ["3a", "You open your mouth to say \"nobody.\"", 0.7],
+ ["3b", "Then it's midnight, and there's only the hallway, and two empty coffee cups.", 0.7],
+ ["k1", "Five. I liked that one. Quiet.", 0.8, "kowalski"]
+]

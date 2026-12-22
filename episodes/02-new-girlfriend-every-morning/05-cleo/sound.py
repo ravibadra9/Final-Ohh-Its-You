@@ -1,0 +1,11 @@
+click(sh('lamp on')+.02,.24,900);note(sh('embarrassing')+.02,52,.12,1.8)
+steps(sh('best thief')+.1,3,.5,.05);chime(sh('steals back')+.1,(83,88,95),.07,.08)
+put(fx,bell(2400,.5),sh('the sugar bowl')+.62,.16);cloth(sh('a hairpin')+.2,.08);doorshut(sh('shut in')+.68,.32);click(sh('shut in')+1.0,.16,1200)
+click(sh('listen for the click')+.42,.24,1700)
+for i in range(4):click(sh('four hours')+i*(L['2a']['e']+.3-sh('four hours'))/4+.02,.10,860)
+a=sh('pin by pin');d=sh('proud')-a
+for i in range(5):click(a+d*(.10+.13*i),.16,1500+120*i)
+put(fx,tock(420,.14,34),a+d*.78,.34);dooropen(sh('proud')+.12,.2);chime(sh('proud')+.45,(72,76,79,84),.07,.09)
+note(sh('and forty')+.05,45,.16,1.8);crowd(sh('and forty')+.1,10,.8,.06)
+put(fx,bell(2400,.6),sh('very large diamond')+.25,.12);note(sh('you look')+.25,58,.10)
+cloth(sh('she waves')+.1,.07);chain(sh('four and forty')+.05,.05)

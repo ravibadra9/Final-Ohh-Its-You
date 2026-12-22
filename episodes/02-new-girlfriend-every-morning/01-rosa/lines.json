@@ -1,0 +1,18 @@
+[
+ ["1", "Rosa gets you out through the window, along the ledge, and straight back in through the front of the building, right past two of the Tonys.", 0.35],
+ ["r1", "Never run. Walk like you own the building. Nobody stops the owner.", 0.45, "rosa"],
+ ["2a", "Nobody stops you.", 0.5],
+ ["2b", "In the lobby, there's a girl in a yellow apron, holding two coffees.", 0.4],
+ ["2c", "That's Nina. She lives across the hall from you, and she's about to open her own café.", 0.3],
+ ["n1", "Rough morning?", 0.45, "nina"],
+ ["y1", "Who's the other coffee for?", 0.5, "you"],
+ ["n2", "Nobody. I always make too many.", 0.55, "nina"],
+ ["3a", "Above you, a door opens as far as its chain.", 0.6],
+ ["3b", "It's Mrs. Kowalski. She's eighty-two, and she's been watching this staircase since before it had stairs.", 0.3],
+ ["k1", "That's one.", 0.45, "kowalski"],
+ ["4a", "You spend the day hiding in fish crates with the most interesting person you've ever met.", 0.6],
+ ["4b", "Just before midnight, she looks at you.", 0.5],
+ ["r2", "You know you didn't ask me one question all day?", 0.5, "rosa"],
+ ["5a", "The clock strikes twelve.", 0.9],
+ ["5b", "And there's nobody standing there.", 1.0]
+]

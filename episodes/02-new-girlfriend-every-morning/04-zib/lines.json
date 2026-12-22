@@ -1,0 +1,16 @@
+[
+ ["z1", "Morning, babe! I parked on the roof!", 1.0, "zib"],
+ ["1a", "Zib's a pilot. She isn't from here, and by here, she means this galaxy.", 0.4],
+ ["1b", "She lets you drive.", 0.4],
+ ["z2", "Green is go. Red is also go. Never, ever touch yellow.", 0.5, "zib"],
+ ["y1", "What does yellow do?", 0.4, "you"],
+ ["z3", "Nobody's ever said.", 0.5, "zib"],
+ ["2a", "You're back on the roof by five, a little green yourself.", 1.5],
+ ["2b", "And that's when her mother lands. She's got three eyes, and all three have already decided about you.", 0.35],
+ ["m1", "So this is it. This is what you left the dentist for.", 0.5, "zibmother"],
+ ["3", "Mrs. Kowalski's on the roof with her washing.", 0.55],
+ ["k1", "That's three. I don't count the mother.", 0.4, "kowalski"],
+ ["4", "On the stairs, Nina hands you a coffee, and a piece of paper with a drawing of a cup on it.", 0.6],
+ ["n1", "I'm opening on Saturday. Six o'clock. You'll come?", 0.4, "nina"],
+ ["y2", "I wouldn't miss it.", 0.5, "you"]
+]

@@ -1,0 +1,20 @@
+[
+ ["1a", "Sunday, seven o'clock.", 0.5],
+ ["1b", "You're behind the door, in a helmet, a life jacket, and one oven glove.", 0.3],
+ ["1c", "And the doorbell doesn't ring.", 0.5],
+ ["2a", "You wait. Seven oh one. Seven oh five. You open the door.", 3.2],
+ ["2b", "The wire's been cut, and tied in a bow, and there's a note.", 0.5],
+ ["2c", "\"You can sleep now. N.\"", 0.4],
+ ["3a", "It's strange, how loud a quiet hallway is.", 1.0],
+ ["3b", "You sit down on the stairs. And you do the thing you haven't done all week. You think about Nina.", 0.4],
+ ["4a", "\"What happened to the last one?\"", 0.7],
+ ["4b", "\"I liked her boots.\"", 0.4],
+ ["4c", "Your mom forgot them. The photos forgot them. The whole world forgot them, every night, at midnight.", 0.6],
+ ["4d", "Nina asked about them every morning.", 0.6],
+ ["y1", "She remembers.", 0.9, "you"],
+ ["k1", "Oh, he's awake.", 0.8, "kowalski"],
+ ["y2", "Wait. YOU remember them too?", 0.4, "you"],
+ ["k2", "I write everything down.", 0.4, "kowalski"],
+ ["5a", "You run.", 0.6],
+ ["5b", "You're halfway down the stairs when you remember who's parked outside.", 0.5]
+]

@@ -1,0 +1,8 @@
+import kit from './kit.js';
+export default c=>{const {V,clamp,lerp,ss,eo,back,C,ST,F,S,T,L,face,put,reach,prop,carry,grip,blade,A,sit,tint,on,two,cm,shot,blink,night,dusk,skyc,P,momCall,door,ringing,kow,kowCam,oneCount,cops,horse,ride,fall,cafeAt,orig,headPos,DX,post,fin,setMB,D,W,G,box,cyl,ball,tube}=kit(c);
+const gone=()=>{F.mphoto.visible=F.fphoto.visible=false};
+// The thumbnail is a still of this scene: python studio.py stills <this folder> --width 1920
+const {you,rosa,isolde,zib}=C;const tag=G(box(.62,.30,.012,0xfffaf0,0,0,0,3,.004),(()=>{const p=new c.THREE.Mesh(new c.THREE.PlaneGeometry(.60,.28),c.toon(0xffffff,{map:(()=>{const q=document.createElement('canvas');q.width=600;q.height=280;const x=q.getContext('2d');x.fillStyle='#fffaf0';x.fillRect(0,0,600,280);x.fillStyle='#e0394f';x.font='bold 98px Arial';x.textAlign='center';x.fillText('TUESDAY',300,182);const t=new c.THREE.CanvasTexture(q);t.colorSpace=c.THREE.SRGBColorSpace;return t})()}));p.position.z=.008;return p})());
+shot(0,'thumbnail','flat',(t,u)=>{gone();door(1.02);put(you,-.62,0,-.75,.22,{lid:.48,bh:-.05,mouth:'flat'});tag.visible=true;tag.position.set(100-.52,.98,-.34);tag.rotation.set(-.06,.18,-.05);tag.scale.setScalar(1.35);reach(you,0,-.13,.90,-.44,{c:.9,tc:.1});reach(you,1,-.90,.95,-.30,{c:.9,tc:.1});
+ put(rosa,.36,0,-2.05,-.12,{lid:.15,bh:.2,mouth:'smile',lx:-.2});rosa.glasses(0);put(zib,1.42,0,-1.72,-.35,{open:1.1,lid:.02,bh:.4,mouth:'smile',lx:-.2});A.wave(zib,0,.4);put(isolde,.90,0,-1.95,-.2,{lid:.08,bh:.3,mouth:'smile',lx:-.2});horse(.75,.42,-3.0,-.12,{t,lid:.55,lx:-.3,yaw:-.1});cm(.36,1.52,2.22,.36,1.42,-1.4,36);post.uniforms.fo.value=3.6},{ap:.006,sat:1.25,still:1});
+return S};

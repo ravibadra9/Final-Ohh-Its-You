@@ -1,0 +1,11 @@
+[
+ ["1a", "Wednesday, six fifty-nine.", 0.4],
+ ["1b", "You're standing behind your door in a helmet.", 0.3],
+ ["1c", "Nina's in the hallway with two coffees.", 0.3],
+ ["n1", "What happened to the last one?", 0.5, "nina"],
+ ["y1", "She went back to fourteen twenty-three.", 0.6, "you"],
+ ["n2", "Shame. I liked her boots.", 0.5, "nina"],
+ ["2a", "Your own mother doesn't remember Isolde.", 1.1],
+ ["2b", "You should've noticed that.", 0.3],
+ ["2c", "But the doorbell rings.", 0.4]
+]

@@ -1,0 +1,16 @@
+[
+ ["x1", "MORNING, BABE! CAN YOU SWIM?", 0.6, "max"],
+ ["1a", "Max jumps off things for a living. She's broken every bone she owns, and two that she borrowed.", 0.4],
+ ["1b", "By noon, you've fallen off a car, a bridge, and a slightly bigger bridge.", 0.35],
+ ["x2", "CHIN IN! ARMS OUT! LOOK LIKE YOU MEANT IT!", 0.45, "max"],
+ ["2a", "You've never felt so alive.", 0.5],
+ ["2b", "Then her eleven ex-boyfriends turn up. They've got name tags. They've got a circle of chairs.", 0.35],
+ ["v1", "Hi. I'm Kevin. We're not angry. We're hurt. Would you like a hug? It's a group hug. It isn't optional.", 0.5, "kevin"],
+ ["3a", "You get home at ten past nine, with sand in your ears, and you're laughing.", 0.9],
+ ["3b", "There's a paper cup on the floor outside your door. It's cold.", 0.6],
+ ["3c", "There's a drawing of a cup on it, and a time. Six o'clock.", 0.5],
+ ["4a", "You knock on Nina's door. There's a light under it.", 0.9],
+ ["4b", "The light goes out.", 0.8],
+ ["k1", "That's six.", 1.2, "kowalski"],
+ ["5", "She doesn't sound like she's counting girlfriends.", 0.7]
+]

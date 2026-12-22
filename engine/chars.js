@@ -20,7 +20,7 @@ if(o.age>1){c.strokeStyle='rgba(70,45,90,.42)';c.lineWidth=8;for(const s of[-1,1
 if(o.bandage){c.save();c.translate(835,640);c.rotate(-.42);c.fillStyle='#e9a763';c.strokeStyle=ink;c.lineWidth=9;c.beginPath();c.roundRect(-66,-23,132,46,22);c.fill();c.stroke();c.fillStyle='#f6cf9c';c.fillRect(-23,-19,46,38);c.fillStyle='#b9703a';for(const[x,y]of[[-10,-8],[10,-8],[-10,8],[10,8]]){c.beginPath();c.arc(x,y,3.6,0,7);c.fill()}c.restore()}
 if(f.sweat){c.fillStyle='#8fd4ff';c.strokeStyle=ink;c.lineWidth=8;c.beginPath();c.moveTo(905,250+f.sweat*60);c.quadraticCurveTo(950,320+f.sweat*60,905,335+f.sweat*60);c.quadraticCurveTo(860,320+f.sweat*60,905,250+f.sweat*60);c.fill();c.stroke()}}
 export const face0=()=>({open:1,lx:0,ly:0,bh:0,ba:0,lid:0,mouth:'flat',mo:0});
-export function person(o){const g=new THREE.Group(),body=new THREE.Group(),skin=toon(0xfbf8ff),top=toon(o.top),k=o.k||1;g.add(body);
+export function person(o){const g=new THREE.Group(),body=new THREE.Group(),skin=toon(o.skin||0xfbf8ff),top=toon(o.top),k=o.k||1;g.add(body);
 const pr=[[0,0],[.20,0],[.225,.02],[.225,.06],[.205,.085],[.22,.13],[.222,.24],[.205,.36],[.17,.46],[.12,.525],[.06,.55],[0,.55]].map(p=>new THREE.Vector2(...p)),lg=new THREE.LatheGeometry(new THREE.SplineCurve(pr).getPoints(48),44);lg.scale(1,1,.86);
 const torso=mesh(lg,top);torso.position.y=.44;body.add(torso);
 if(o.hood){const hd=mesh(new THREE.TorusGeometry(.148,.055,18,40),top);hd.rotation.x=Math.PI/2-.12;at(hd,0,.965,-.012);hd.scale.set(1.12,1,1.1);body.add(hd);const bh=mesh(nets(sd.ell([0,0,0],[.17,.12,.09]),[-.2,-.15,-.12],[.2,.15,.12],.016),top);at(bh,0,.9,-.19);bh.rotation.x=.35;body.add(bh);

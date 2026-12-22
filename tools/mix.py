@@ -1,5 +1,5 @@
 # python tools/mix.py <part folder>   (called by studio.py). The part's sound.py runs inside this file.
-import json,sys,subprocess,numpy as np
+import json,os,sys,subprocess,numpy as np
 from scipy.signal import butter,sosfilt
 SR=48000;PART=sys.argv[1];J=json.load(open(f'{PART}/timing.json'));L=J['L'];D=J['dur'];N=int(SR*D);SH={n:a for a,n in json.load(open(f'{PART}/shots.json'))};R=np.random.default_rng(4)
 def ld(p):return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',p,'-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True).stdout,np.float32).copy()
@@ -49,6 +49,8 @@ def chime(t,notes,gap=.09,g=.10):
 def travel(a,b,n):put(fx,sweep(min(1.5,b-a),260,1500,.75,.52),a+.12,.26,-.3);chime(a+(b-a)*.50,n,.10,.10)
 def whistle(f0,f1,d,g=.16):
     t=tt(d);f=f0+(f1-f0)*np.clip(t/.09,0,1);f=f*(1+.010*np.sin(2*np.pi*5.4*t)*np.clip((t-.15)*5,0,1));x=np.sin(2*np.pi*np.cumsum(f)/SR)+.08*np.sin(4*np.pi*np.cumsum(f)/SR);return fade(x,.03,.10)*g
+SFX=os.path.join(os.path.dirname(os.path.abspath(PART)),'shared','sfx.py')  # sounds shared by the episode
+if os.path.exists(SFX):exec(compile(open(SFX,encoding='utf8').read(),'sfx.py','exec'))
 exec(compile(open(f'{PART}/sound.py',encoding='utf8').read(),'sound.py','exec'))
 hp=butter(2,85,'high',fs=SR,output='sos');fx=np.array([sosfilt(hp,q) for q in fx]);lp=butter(2,7500,'low',fs=SR,output='sos');fx=np.array([sosfilt(lp,q) for q in fx])
 def room(b,w):

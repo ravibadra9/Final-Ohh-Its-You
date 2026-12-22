@@ -13,4 +13,8 @@
 - Episode 02 hook is finished: 53.4 s, all 20 lines have a real voice, words checked with faster-whisper, rendered in Full HD and sent to the user as `../09-Girlfriend-Hook-3D-v2.mp4`.
 - Voice search is fixed. Cause: `/api/elevenlabs-v4-library` answers 200 with an empty list for every search. `/api/elevenlabs-library` has 48 voices but ignores the search word. `python studio.py voices "..."` now reads both and filters on this PC (names, gender, age, accent only, so "mafia" finds nothing).
 - Rosa = Elegant Lady, Don = Weathered Uncle. The user said "pick whatever seems right", so these were picked by measured pitch (lowest of three each), not by ear. The user may still ask to change them after listening.
-- Next: ask the user about building parts 01 to 11 of the script. Do not start before the yes.
+- Episode 02 is finished (user said "Haan, shuru karo"): 12 parts joined, 11:28, Full HD, `../11-Girlfriend-EPISODE-Full-HD.mp4`. All 203 lines real voices, words checked, three wrong takes re-recorded. Not yet heard by the user.
+- All other voices were picked by age, accent and pitch because the user said "random voices khud choose kr lena". The library has only 48 voices, listed by `python studio.py voices ""`.
+- Shared sets, cast, shot helpers and sounds of episode 02 are in its `shared/` folder. Files there are found after the part folder and before `engine/`.
+- Publish pack with vidIQ search data and the TOI comparison: `episodes/02-new-girlfriend-every-morning/PUBLISH.md`. Nothing has been uploaded.
+- Next: the user listens and lists changes, then uploads. Dad Tests is still paused.

@@ -1,0 +1,12 @@
+[
+ ["c1", "Your lock's embarrassing. Morning, babe.", 1.6, "cleo"],
+ ["1a", "Cleo's the best thief in the world. She steals back things that rich people stole first.", 0.5],
+ ["1b", "She gives you a hairpin, and she shuts you in the bathroom.", 0.35],
+ ["c2", "Don't push. Listen for the click.", 0.5, "cleo"],
+ ["2a", "It takes you four hours.", 0.6],
+ ["2b", "You've never been so proud of leaving a bathroom.", 1.3],
+ ["2c", "And on the other side of the door, there's a man in a raincoat, and forty police officers.", 0.4],
+ ["b1", "Sir. There's a very large diamond in your sugar bowl.", 0.5, "blunt"],
+ ["3", "Cleo's already on the next roof. She waves.", 0.7],
+ ["k1", "Four. And forty.", 0.6, "kowalski"]
+]

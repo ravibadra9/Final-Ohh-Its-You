@@ -1,0 +1,22 @@
+click(sh('a hook')+.10,.14,700);cloth(sh('it was the fish')+.35)
+click(sh('seven oclock')+.75,.14,900)
+a=L['1c']['e']+.12;ring(a,a+.62,.19)
+dooropen(sh('muddy boots')-.02);put(fx,thump(.16,140),sh('muddy boots')+.22,.24)
+steps(sh('princess isolde')+.1,4,.42,.10);put(fx,bell(1500,.25),sh('fourteen twenty-three')+.4,.10,.4);put(fx,bell(1500,.25),sh('fourteen twenty-three')+1.25,.10,.4)
+b=sh('baguette school')
+for i in range(3):put(fx,tock(480+40*(i%2),.09,55),b+.24+i*.48,.20)
+w=L['3b'];e=(w['e']-w['s'])/6
+for i in range(6):whoosh(w['s']+i*e-.02,.16,600,1500,.10,(-.3,.3)[i%2])
+for i in range(3):put(fx,tock(560-60*i,.07,60),sh('lost the baguette')+.05+i*.12,.16)
+g=sh('going down');hum(g,sh('full armour'),165,.05);ding(sh('full armour')-.10,.14,1480);hoof(sh('full armour')+.75)
+put(fx,bp(nz(.35),300,1100)*np.exp(-tt(.35)*7),sh('brian')+.35,.12)
+z=sh('the button');clang(z+.62,.15,700);put(fx,tock(900,.06),z+.75,.12);doorshut(z+1.25,.18)
+chain(sh('thats two')+.42,.07)
+strike(sh('isolde is gone')+.05,.16)
+neigh(sh('a horse')+.52,.14,.3);note(sh('grudges dont')+.25,45,.16,2);note(sh('grudges dont')+2.4,52,.12,2)
+for i in range(3):hoof(sh('grudges dont')+1.0+i*.9,.06,-.2)
+click(L['y2']['s']-.36,.24,520);ding(L['y2']['s']-.30,.12)
+for i in range(1,9):
+    t=sh('guest %d'%i) if i<9 else 0
+    click(t,.20,520);ding(t+.05,.09,1180+40*i);dooropen(t+.10,.12,.3)
+note(sh('why is he back')+.1,60,.10);chain(sh('and you')+.05,.06);click(L['k2']['e']+.15,.10,800);click(L['k2']['e']+.32,.10,800)

@@ -1,0 +1,8 @@
+ring(.02,.68,.20);dooropen(sh('zib')+.0,.28);chime(sh('zib')+.30,(76,81,88),.07,.09)
+hum(sh('she is a pilot')+.1,sh('she is a pilot')+1.4,190,.035,4);chime(sh('this galaxy')+.45,(88,83),.12,.06)
+click(sh('green is go')+.52,.22,620);click(sh('red is also go')+.52,.22,560);note(sh('never yellow')+.25,45,.16,1.8)
+cloth(sh('nobodys ever said')+.25);whoosh(sh('upside down'),1.1,300,1700,.20);whoosh(sh('upside down')+.45,.9,1500,400,.13,.3)
+note(sh('a little green')+.2,50,.10);a=sh('mother lands');hum(a,a+2.2,150,.07,3);put(fx,thump(.4,120),a+2.15,.26)
+for i,n in enumerate((60,57,53)):note(sh('three eyes')+.45+i*.42,n,.11)
+cloth(sh('her washing')+.1);cloth(sh('her washing')+1.0,.08,.3);click(sh('thats three')+.05,.12,700)
+cup(sh('a coffee')+1.0,.11);cloth(sh('a drawing of a cup')+.05);chime(sh('wouldnt miss it')+.3,(72,79),.12,.08)

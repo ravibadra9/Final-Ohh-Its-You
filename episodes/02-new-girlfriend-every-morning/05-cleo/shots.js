@@ -1,0 +1,37 @@
+import kit from './kit.js';
+export default c=>{const {V,clamp,lerp,ss,eo,back,C,ST,F,S,T,L,face,put,reach,prop,carry,grip,blade,A,sit,tint,on,two,cm,shot,blink,night,dusk,skyc,P,momCall,door,ringing,kow,kowCam,oneCount,cops,horse,ride,fall,cafeAt,orig,headPos,DX,post,fin,setMB,D,W,G,box,cyl,ball,tube}=kit(c);
+const gone=()=>{F.mphoto.visible=F.fphoto.visible=false};
+const {you,cleo,blunt}=C;const dim=(o={})=>({k:'flat',h:.70,s:.9,sc:0xffc890,hc:0xb8c0f0,r:.8,vg:.5,...o});
+const lampOn=(o={})=>({k:'flat',h:1.0,s:1.6,sc:0xffd9a0,hc:0xd0d0f8,vg:.42,...o});
+const morn=()=>{gone();skyc(0x6a7ac0,0xffc090)};
+shot(0,'it does not ring','flat',(t,u)=>{morn();F.time(7,0);you.helmet.visible=true;put(you,.95,0,-1.7,-.1,{lid:.3,lx:lerp(.3,.5,u),ly:-.5,bh:.3});you.head.rotation.x=-.12;blade(P.umbrella,you,1,[0,1,.2],1,.42);cm(.9,1.5,1.0-.3*u,.95,1.5,-2,36)},dim());
+shot(1.02,'lamp on','flat',(t,u)=>{morn();put(cleo,2.45,-.03,-1.35,-.1,{lid:.42,lx:-.3,mouth:'flat'});sit(cleo);reach(cleo,0,lerp(3.30,3.0,ss(.3,.7,u)),lerp(1.42,.8,ss(.3,.7,u)),lerp(-1.95,-1.2,ss(.3,.7,u)),{c:.4});cm(2.2,1.35,2.0-.2*u,2.5,1.0,-1.4,33)},lampOn({ap:.016}));
+shot(T('c1')-.10,'embarrassing','flat',(t,u)=>{morn();put(cleo,2.45,-.03,-1.35,-.1,{lid:.38,lx:-.25,mouth:'flat'});sit(cleo);A.cross(cleo);on(cleo,{d:1.75,a:-.08,push:.2},u)},lampOn({ap:.03,mx:.012}));
+shot(T('c1',.62),'morning babe','flat',(t,u)=>{morn();you.helmet.visible=true;const k=ss(.1,.35,u);put(you,.95,0,-1.6,lerp(-2.9,-5.1,k));face(you,{open:1.15,lid:.05,bh:.6,lx:.5,mouth:'flat'});put(cleo,2.45,-.03,-1.35,-.4,{lid:.4,lx:-.5,mouth:'smile'});sit(cleo);A.cross(cleo);cm(1.7,1.45,2.2,1.7,1.12,-1.4,35)},lampOn());
+// ---- thief
+const tip=(t,x,z,r)=>{put(cleo,x,0,z,r,{lid:.3,lx:.5*Math.sin(t*2)});cleo.walk(t*5.5,.20,.12);cleo.body.rotation.x=.16;for(const i of[0,1]){const s=i?-1:1;cleo.arm(i,s*.24,.86+.07*Math.sin(t*5.5+i*3),.30,.9,0,0,.5)}};
+shot(T('1a')-.15,'best thief','roof',(t,u)=>{night();ST.roof.tower.time(2,10);tip(t,lerp(-2.6,1.2,u),-1.4,Math.PI/2-.25);cm(-.6+.5*u,1.3,4.6,-.5+.7*u,1.35,-1.6,38)},{k:'night'});
+shot(T('1a',.36),'steals back','roof',(t,u)=>{night();const d=P.diamond;prop(d,0,1.35+.02*Math.sin(t*3),0,.15,t*2.2,.1,1.25);cleo.head.rotation.x=.1;put(cleo,.0,0,-.62,0,{lid:.25,ly:.1,mouth:'smile'});cm(.05,1.42,1.45-.2*u,0,1.40,-.1,33);post.uniforms.fo.value=1.42},{k:'night',ap:.022});
+shot(T('1a',.66),'the sugar bowl','flat',(t,u)=>{gone();const k=ss(.15,.55,u);prop(P.bowl,-2.2,.93,-1.98);prop(P.diamond,-2.2,lerp(1.55,1.06,k),-1.98,0,.6+t,0,.8);const h=c.kh;put(cleo,-2.1,0,-2.0+.75,Math.PI);cleo.g.visible=false;put(cleo,-2.85,0,-1.35,Math.PI-.75,{});reach(cleo,1,-2.2+.02,lerp(1.72,1.42,ss(.1,.55,u)),-1.96,{c:.3});cm(-1.75,1.55,-.75-.1*u,-2.25,1.12,-2.0,33)},dim({h:1.1,s:1.4,ap:.014}));
+shot(T('1b')-.10,'a hairpin','flat',(t,u)=>{gone();put(cleo,-.30,0,-.9,.45,{lid:.38,lx:.4});put(you,.75,0,-.9,-.5,{lid:.2,lx:-.4,ly:.5,bh:.3});reach(cleo,0,.18,1.16,-.55,{c:.75,tc:.5});prop(P.pin,.20,1.25,-.50,0,.4,1.2,1.8);cm(.22,1.45,1.2-.35*u,.22,1.28,-.7,32);post.uniforms.fo.value=1.65-.3*u},{ap:.018});
+shot(T('1b',.52),'shut in','bath',(t,u,d)=>{const g=ST.bath;const o=1-ss(.30,.52,u);g.door.rotation.y=-1.25*o;put(you,.35,0,lerp(-1.5,-.7,ss(0,.35,u)),lerp(0,Math.PI*.9,ss(.45,.8,u)),{open:1.1,lid:.1,bh:.5,mouth:'tiny'});if(o>.05){put(cleo,.95,0,-2.55,0,{lid:.4,mouth:'smile'});A.wave(cleo,1,t)}cm(-.1,1.5,3.1-.2*u,.3,1.25,-1.4,37)});
+shot(T('c2')-.18,'dont push','flat',(t,u)=>{gone();door(0);put(cleo,.35,0,-1.95,Math.PI-1.2,{lid:.45,lx:-.4,mouth:'flat'});cleo.head.rotation.set(0,.1,-.12);reach(cleo,1,.30,1.25,-2.30,{c:.05});on(cleo,{d:1.65,w:1.35,push:.1},u)},{ap:.03,mx:.012});
+const lockAt=(t,n,lift)=>{const g=ST.lock;g.pins.forEach((p,i)=>{p.position.y=i<n?.165:i===n?lerp(0,.165,lift)+.008*Math.sin(t*20):.012*Math.sin(t*3+i)});g.pin.position.x=-1.4+Math.min(n,4)*.68;g.pin.position.y=-.42+.12*lift};
+shot(T('c2',.45),'listen for the click','lock',(t,u)=>{lockAt(t,0,ss(.35,.75,u));cm(-1.5+.2*u,.35,2.6-.2*u,-1.15,.12,.3,36);post.uniforms.fo.value=2.2},{ap:.045,mx:.014,s:2.2});
+// ---- four hours
+const pose=[()=>{put(you,.95,0,-1.15,Math.PI-.1);reach(you,0,1.18,1.0,-1.7,{c:.8});reach(you,1,1.10,1.02,-1.7,{c:.8})},()=>{put(you,.75,-.36,-1.35,2.3);sit(you,{dy:.32});face(you,{lid:.4})},()=>{put(you,-1.45,.26,-1.05,.3,{lid:.55,mouth:'flat'});sit(you)},()=>{put(you,.85,0,-1.35,Math.PI-.9);you.head.rotation.z=.25;reach(you,0,1.18,1.0,-1.72,{c:.8})}];
+const tones=[[0xbfe6ff,1.6,2.4],[0xfff0b0,1.6,2.5],[0xffb070,1.3,2.4],[0x7a70c0,1.0,1.3]];
+shot(T('2a')-.25,'four hours','bath',(t,u)=>{const i=Math.min(3,Math.floor(u*4)),g=ST.bath;g.door.rotation.y=0;g.win.color.set(tones[i][0]);pose[i]();cm(-.2,1.5,3.0,.2,1.1,-1.2,38);return{h:tones[i][1],s:tones[i][2],dir:[-4+2.5*i,5,5]}});
+shot(T('2a',1)+.05,'pin by pin','lock',(t,u)=>{const q=Math.min(4.999,ss(0,.72,u)*5),n=Math.floor(q);if(u>.74)ST.lock.pins.forEach(p=>p.position.y=.165);else lockAt(t,n,q-n);const x=lerp(-1.2,1.36,ss(0,.7,u));cm(x-.15,.32,2.3,x,.12,.3,38);post.uniforms.fo.value=1.95;ST.lock.line.material.color.set(u>.78?0xffffff:0x6fff9a)},{ap:.045,mx:.014,s:2.2});
+shot(T('2b')-.35,'proud','bath',(t,u)=>{const g=ST.bath;g.win.color.set(0xffb070);g.door.rotation.y=-1.3*back(.02,.25,u);const k=ss(.18,.4,u);put(you,.55,0,-.95,lerp(Math.PI,.1,k),{open:1.05,lid:.1,bh:.6,mouth:'open',mo:.5,mw:.9});if(k>.6)you.f.mouth='smile';for(const i of[0,1])you.arm(i,(i?-1:1)*.36,lerp(.6,1.38,ss(.35,.55,u)),.05,0,0,0,.95);grip(P.pin,you,0,0,0,1.5);cm(.2,1.45,2.6-.3*u,.55,1.32,-1,34)},{h:1.4,s:2.4,sc:0xffd0a0});
+const squad=(o={})=>{gone();cops(o.n||40,i=>[-3.2+(i%9)*.80+.2*(Math.floor(i/9)%2),0,-.95-Math.floor(i/9)*.42,0])};
+shot(T('2c')-.10,'other side','flat',(t,u)=>{gone();put(you,1.0,0,.7,Math.PI+.25,{});for(const i of[0,1])you.arm(i,(i?-1:1)*.36,lerp(1.38,.6,ss(.55,.8,u)),.05,0,0,0,.95);put(blunt,.35,0,-.45,.05,{lid:.5,ba:-.2});blunt.g.visible=true;cm(1.45,1.7,2.7,.45,1.35,-.5,35);post.uniforms.fo.value=lerp(1.8,3.0,ss(.2,.45,u))},{ap:.026});
+shot(T('2c',.60),'and forty','flat',(t,u)=>{squad();put(blunt,.35,0,-.25,.05,{lid:.5,ba:-.2});put(you,1.35,0,1.0,Math.PI+.25);const k=eo(0,.9,u);cm(lerp(.5,1.0,k),lerp(1.6,2.35,k),lerp(2.7,4.7,k),.25,lerp(1.35,1.0,k),-.6,lerp(33,42,k));setMB(2)},{ap:.006,S:7});
+shot(T('b1')-.14,'sir','flat',(t,u)=>{squad({n:18});put(blunt,.35,0,-.25,.08,{lid:.5,lx:.1,ba:-.25});A.hang(blunt,0);on(blunt,{d:1.85,a:.06,push:.15},u)},{ap:.022});
+shot(T('b1',.34),'very large diamond','flat',(t,u)=>{gone();prop(P.bowl,-2.2,.93,-1.98);prop(P.diamond,-2.2,1.08,-1.98,.12,.5+t*.8,.1,.85);cm(-2.05+.1*u,1.32,-1.0-.12*u,-2.2,1.06,-2,32)},{ap:.02});
+shot(T('b1',.76),'you look','flat',(t,u)=>{gone();const k=ss(.2,.5,u);put(you,.45,0,.4,.05,{open:1.1,lid:.12,lx:lerp(0,-.9,k),bh:.5*k,mouth:'tiny'});on(you,{d:1.8,push:.15},u)},{ap:.03,mx:.012});
+const next=(t,wv=1)=>{skyc(0x6a80d0,0xffc090);put(cleo,1.5,-.28,-11.6,.0,{lid:.35,mouth:'smile'});if(wv)A.wave(cleo,1,t*.8)};
+shot(T('3')-.12,'next roof','roof',(t,u)=>{next(t,u>.4);put(you,-.75,0,-3.6,Math.PI-.2);cm(.3,1.9,.8-.5*u,1.0,1.1,-7,34);post.uniforms.fo.value=lerp(4.5,12,ss(.1,.4,u))},{k:'warm',ap:.02});
+shot(T('3',.55),'she waves','roof',(t,u)=>{next(t);on(cleo,{d:2.6,push:.2,y:-.18},u)},{k:'warm',ap:.012,t:[361.5,0,-11.6]});
+shot(T('k1')-.35,'four and forty','hall',(t,u)=>{const k=ss(.48,.56,u);kow(t,{f:{lid:.45,lx:lerp(.1,.8,k),ly:.3*k}});kowCam(u,{d:1.8})},{ap:.03,mx:.011});
+return S};

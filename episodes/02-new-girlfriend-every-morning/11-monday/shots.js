@@ -1,0 +1,32 @@
+import kit from './kit.js';
+export default c=>{const {V,clamp,lerp,ss,eo,back,C,ST,F,S,T,L,face,put,reach,prop,carry,grip,blade,A,sit,tint,on,two,cm,shot,blink,night,dusk,skyc,P,momCall,door,ringing,kow,kowCam,oneCount,cops,horse,ride,fall,cafeAt,orig,headPos,DX,post,fin,setMB,D,W,G,box,cyl,ball,tube}=kit(c);
+const gone=()=>{F.mphoto.visible=F.fphoto.visible=false};
+const {you,nina,kowalski,gerald,brian}=C;const cut=()=>{F.bellbox.visible=false;F.bow.visible=false;F.wire.visible=false};
+const lay=()=>{gone();cut()};const cups=(p)=>{A.cup(p,0);A.cup(p,1);carry(P.cupA,p,0,-.02,.3);carry(P.cupB,p,1,-.02,-.3)};
+shot(0,'same door','flat',(t,u)=>{lay();F.time(6,59);cm(.5,1.52,1.5-.35*u,.5,1.40,-2.5,34)});
+shot(T('1a',.55),'seven oclock','flat',(t,u)=>{lay();F.time(7,0);put(you,.95,0,-1.5,-.1,{lid:.35,lx:.2,ly:-.3,bh:.1});on(you,{d:2.0,push:.1},u)},{ap:.024});
+shot(T('1b')-.95,'knuckles','hallback',(t,u,d)=>{F.button.visible=false;const k=Math.max(0,Math.sin((d-.10)*15))*(d>.1&&d<.95?1:0);const h=c.kh;put(nina,.30,0,-3.05,.10);nina.g.visible=true;reach(nina,0,.52,1.42,-2.66+.07*k,{c:.95});P.cupB.visible=false;cm(1.35,1.55,-3.55,.50,1.40,-2.55,32)},{ap:.022});
+shot(T('n1')-.55,'morning','flat',(t,u)=>{lay();door(1.02*back(0,.30,u));put(nina,.5,0,-2.72,0,{lid:.12,bh:.2,mouth:'smile'});cups(nina);cm(.5,1.52,.05-.15*u,.5,1.36,-2.6,33)},{ap:.018});
+shot(T('2a')-.12,'one is hers','flat',(t,u)=>{lay();door(1.02);const k=ss(.55,.8,u);put(nina,.35,0,-2.0,.45,{lid:.12,lx:.35,mouth:'smile'});put(you,1.35,0,-1.45,-.85,{lid:.2,lx:-.4,mouth:'smile'});A.cup(nina,1);carry(P.cupB,nina,1,-.02,-.3);reach(nina,0,lerp(.62,.80,ss(.1,.4,u)),1.05,-1.72,{c:.7});reach(you,1,lerp(1.15,.98,ss(.15,.45,u)),1.0,-1.60,{c:.6});if(u<.5)carry(P.cupA,nina,0,-.02,.3);else carry(P.cupA,you,1,-.02,.3);two(nina,you,{d:3.0,push:.15,y:-.22})},{ap:.014});
+shot(T('2b')-.14,'not yet','flat',(t,u)=>{lay();cm(-1.02+.2-.1*u,1.2,-.35-.25*u,-1.02,1.09,-1.67,31)},{ap:.024});
+shot(T('2b',.74),'you both look','flat',(t,u)=>{lay();door(1.02);const k=ss(.3,.55,u);put(nina,.30,0,-1.55,.0,{lid:.15,lx:lerp(-.8,.6,k),mouth:'smile'});put(you,1.05,0,-1.45,-.0,{lid:.2,lx:lerp(-.8,-.6,k),mouth:'smile'});A.cup(nina,1);carry(P.cupB,nina,1,-.02);A.cup(you,0);carry(P.cupA,you,0,-.02);two(nina,you,{d:2.7,y:-.18})},{ap:.018});
+shot(T('y1')-.16,'my doorbell','hall',(t,u)=>{cut();F.button.visible=false;door(0);put(you,.30,0,-3.25,-1.75,{lid:.2,bh:.4,ba:.2,lx:-.2});A.cup(you,0);carry(P.cupA,you,0,-.02);put(nina,.75,0,-4.15,-1.55,{lid:.2,lx:-.4,mouth:'smile'});A.cup(nina,0);carry(P.cupB,nina,0,-.02);cm(-2.0,1.5,-3.6,.5,1.25,-3.7,33)},{ap:.012});
+// ---- pink wool
+const wool=()=>{cut();F.button.visible=false;F.wool.visible=true;F.chain.visible=false};
+const flowers=P.flowers;const suitor=(t,o={})=>{put(gerald,-3.10,.54,-4.42,-Math.PI/2,{lid:.2,bh:.3,ba:-.4,...o});gerald.visor(0);gerald.arm(0,.20,.60,.36,0,-1.1,0,.85);carry(flowers,gerald,0,.14,0)};
+const bri=(t,o={})=>horse(-1.0,0,-3.75,-Math.PI/2-.12,{t,lid:.6,...o});
+shot(T('y1',1)+.35,'crooked wiring','hall',(t,u)=>{wool();F.wbell.rotation.x=0;const k=ss(.05,.95,u);cm(lerp(-1.6,-2.5,k),lerp(1.9,2.35,k),lerp(-3.0,-4.1,k),-4.5,lerp(2.2,2.35,k),lerp(-4.9,-4.05,k),lerp(38,33,k))},{ap:.012});
+const r0=L.g1.s-3.25;
+shot(r0,'BRRING','hall',(t,u)=>{wool();F.wbell.position.z=F.kz+.72+.012*Math.sin(t*150);F.wbell.position.y=1.72+.010*Math.sin(t*170);cm(-3.0-.15*u,1.95,-3.85,-4.5,1.90,-3.95,33,.02*Math.sin(t*60)*(u<.9?1:0))},{ap:.022});
+const kDoor=(t,o,f={})=>{wool();F.kd(o);const k=put(kowalski,-4.92,.92,-4.42,Math.PI/2,{lid:.35,...f});kowalski.lipstick.visible=true;k.arm(0,.22,.60,.16,0,0,0,.4);k.arm(1,-.22,.60,.16,0,0,0,.4);return k};
+shot(L.g1.s-1.35,'no chain','hall',(t,u)=>{kDoor(t,1.5*back(.05,.5,u),{open:1.05,lid:.25,bh:.2});cm(-2.75-.15*u,2.0,-4.35,-4.7,1.92,-4.42,33)},{ap:.02});
+shot(T('g1')-.22,'good morrow babe','hallopen',(t,u)=>{wool();F.kd(1.5);kowalski.g.visible=false;suitor(t,{lx:0});cm(-4.80,2.05,-4.34,-3.1,1.92,-4.42,46,0)},{ap:.012,dir:[-3,4,2],h:1.8});
+shot(T('g1',1)+.10,'up down horse','hall',(t,u)=>{const a=ss(.02,.10,u)*(1-ss(.26,.34,u)),b=ss(.26,.34,u)*(1-ss(.56,.64,u)),d=ss(.60,.68,u);kDoor(t,1.5,{lid:.35,ly:lerp(lerp(0,-.8,a),.9,b)*(1-d),lx:.75*d,bh:.1+.2*d,mouth:u>.93?'smile':'flat'});kowalski.head.rotation.x=-.14*a+.18*b;kowalski.head.rotation.y=.25*d;cm(-3.35,1.98,-4.36,-4.9,1.90,-4.42,35)},{ap:.024});
+shot(T('g1',1)+2.0,'brian waits','hallopen',(t,u)=>{wool();F.kd(1.5);bri(t,{lx:.3,yaw:.35});cm(-3.5,1.75,-1.3,-1.55,1.45,-3.8,38)},{ap:.014});
+shot(T('k1')-.35,'thats ONE','hall',(t,u)=>{const s=ss(.85,1,u);kDoor(t,1.5,{lid:.35,bh:.25,mouth:'smile'});cm(-3.2-.1*u,1.98,-4.36,-4.9,1.92,-4.42,34)},{ap:.026,mx:.011});
+shot(T('k1',1)+.30,'door shuts','hall',(t,u)=>{wool();F.kd(1.5*(1-ss(.0,.16,u)));horse(-1.35,0,-3.85,Math.PI/2,{t,lx:-.3,lid:.55});put(you,.10,0,-3.0,-1.0,{lid:.2,lx:-.2,bh:.3});put(nina,.10,0,-4.72,-1.9,{lid:.15,lx:-.2,bh:.25,mouth:'smile'});A.cup(you,0);carry(P.cupA,you,0,-.02);const k=ss(.45,.65,u);if(k<=0){A.cup(nina,0)}else reach(nina,0,lerp(0,-.22,k),lerp(1.0,1.18,k),-4.45,{c:.7});carry(P.cupB,nina,0,-.02);cm(3.3-.2*u,1.85,-3.8,-1.2,1.25,-3.85,38)},{ap:.008});
+shot(T('k1',1)+1.95,'brian takes it','hallopen',(t,u)=>{wool();F.kd(0);put(nina,.06,0,-4.4,-1.35,{lid:.12,lx:-.4,bh:.3,mouth:'smile'});horse(-1.95,0,-4.0,Math.PI/2+.15,{t,lid:.55,lx:.2,down:.10*ss(.1,.4,u),chew:u>.5?1:0});reach(nina,0,-.36,1.30,-4.20,{c:.7});const h=brian.jaw.getWorldPosition(V(0,0,0));if(u<.5)carry(P.cupB,nina,0,-.02);else{P.cupB.visible=true;P.cupB.position.set(h.x+.30,h.y-.10+.05*ss(.5,.8,u),h.z+.02);P.cupB.rotation.set(0,0,-.5*ss(.55,.8,u))}cm(-.75,1.6,-.7+.1*u,-.80,1.35,-4.2,36)},{ap:.010});
+// ---- end card: Mrs. Kowalski's door, wired to Subscribe
+const btn=(()=>{const b=ST.joke.B.clone();c.sc.add(b);b.visible=false;c.props.push(b);return b})();const cardW=G(tube([[0,0,0],[0,.30,.05],[0,.38,.30],[0,.2,.55],[0,.1,.62]],.013,0xff8fc0,1.8,40));
+shot(T('3a')-.25,'end card','hall',(t,u,d)=>{wool();kow(t,{open:1.2*ss(.0,.12,u),nochain:1,f:{lid:.4,lx:.3+.3*Math.sin(t),mouth:'smile'}});kowalski.lipstick.visible=true;const z=Math.max(0,Math.sin(d*2.6))**24;prop(btn,-4.42,1.95,-3.30,0,Math.PI/2,0,.62);btn.scale.setScalar(.62*(1-.05*z));put(you,-1.35,0,-3.05,Math.PI+1.25,{});prop(cardW,-4.44,2.16,-3.55,0,0,0);you.g.visible=false;cm(-1.55-.12*u,1.95,-3.85,-4.5,1.90,-3.92,40)},{ap:.004});
+return S};

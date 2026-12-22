@@ -1,0 +1,21 @@
+[
+ ["1a", "By morning, the photos are gone.", 0.4],
+ ["1b", "Your mom's never heard of any Rosa. You've decided it was the fish.", 0.3],
+ ["1c", "And at seven o'clock, the doorbell rings.", 0.35],
+ ["i1", "Good morrow, babe.", 1.1, "isolde"],
+ ["2", "Her name's Princess Isolde, she's from the year fourteen twenty-three, and your mom thinks she's got lovely manners.", 0.45],
+ ["i2", "We must hurry. Sir Gerald has challenged thee to single combat.", 0.4, "isolde"],
+ ["y1", "Why?", 0.35, "you"],
+ ["i3", "I was betrothed to him. Then I met thee.", 0.3, "isolde"],
+ ["3a", "She teaches you to fight with a baguette.", 0.5],
+ ["3b", "Elbow, wrist, turn. Elbow, wrist, turn.", 0.3],
+ ["3c", "By lunch, you've lost the baguette, but you haven't lost an ear.", 0.4],
+ ["4", "Sir Gerald arrives at three. He's in full armour, he's on a horse, and the lift holds four people.", 0.5],
+ ["g1", "Coward! Come down and... Brian, press the button. Brian. The BUTTON.", 0.45, "gerald"],
+ ["k1", "That's two.", 0.7, "kowalski"],
+ ["5a", "At midnight, Isolde's gone. You close your eyes. It's over.", 0.7],
+ ["5b", "And then, outside your window, you hear a horse.", 0.8],
+ ["6", "Love gets erased at midnight. Grudges don't.", 1.2],
+ ["y2", "Every time somebody subscribes, it does WHAT? No. No, stop. Who are you? Who are YOU? Why is he back?", 1.1, "you"],
+ ["k2", "And you. What country are you ringing from? Put it in the comments. I'm keeping a list.", 0.5, "kowalski"]
+]

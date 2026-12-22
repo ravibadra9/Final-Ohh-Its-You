@@ -126,9 +126,9 @@ def timing(p):
 class H(http.server.SimpleHTTPRequestHandler):
     part='';extensions_map={**http.server.SimpleHTTPRequestHandler.extensions_map,'.js':'text/javascript'}
     def log_message(s,*a):pass
-    def translate_path(s,path):  # a file in the part folder wins over the same file in engine/
+    def translate_path(s,path):  # part folder first, then the episode's shared/ folder, then engine/
         r=path.split('?')[0].lstrip('/') or 'index.html'
-        for d in(s.part,ENG):
+        for d in(s.part,P(os.path.dirname(s.part),'shared'),ENG):
             q=os.path.realpath(P(d,*r.split('/')))
             if q.startswith(os.path.realpath(d)+os.sep) and os.path.isfile(q):return q
         return P(ENG,'missing')
