@@ -4,6 +4,8 @@ This repo makes finished 3D animated YouTube episodes for the channel **Oops, Th
 
 **The deal:** the user gives a topic. You deliver a finished MP4. Talk to the user in simple Hinglish. Write scripts, titles and all on-screen words in English.
 
+**Read `HANDOFF.md` first, all of it.** It is newer than this file and wins where they differ: setup on Linux (`bash setup.sh`, then `.venv/bin/python studio.py ...`), the current picture and voice style, known traps, and where things stand.
+
 ## Start of every session
 
 1. Run `python studio.py stills episodes/01-dad-tests/00-hook --shots 1` and look at the image. If Python packages, Node modules or the browser are missing, run `python studio.py setup`.
