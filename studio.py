@@ -15,7 +15,7 @@
 """
 import argparse,functools,getpass,glob,http.server,json,math,os,platform,re,shutil,subprocess,sys,threading,time
 from concurrent.futures import ThreadPoolExecutor
-ROOT=os.path.dirname(os.path.abspath(__file__));ENG=os.path.join(ROOT,'engine');WIN=platform.system()=='Windows'
+ROOT=os.path.dirname(os.path.abspath(__file__));ENG=os.path.join(ROOT,'engine');WIN=platform.system()=='Windows';LINUX=platform.system()=='Linux'
 for s in(sys.stdout,sys.stderr):
     try:s.reconfigure(encoding='utf8')
     except Exception:pass
@@ -31,19 +31,31 @@ def setup(a):
     sh(sys.executable,'-m','pip','install','-q','-r',P(ROOT,'requirements.txt'))
     npm=shutil.which('npm') or sys.exit('Install Node.js first: https://nodejs.org')
     sh(npm,'ci','--silent',cwd=ENG);sh(sys.executable,'-m','playwright','install','chromium')
+    if LINUX:  # the browser needs a few system libraries; only an administrator can add them
+        r=subprocess.run([sys.executable,'-m','playwright','install-deps','chromium'] if os.geteuid()==0 else ['sudo','-n',sys.executable,'-m','playwright','install-deps','chromium'],capture_output=True,text=True) if os.geteuid()==0 or shutil.which('sudo') else None
+        if not r or r.returncode:print('browser libraries: not added. If the test picture fails, run: sudo '+sys.executable+' -m playwright install-deps chromium')
     print('ffmpeg:', 'ok' if shutil.which('ffmpeg') and shutil.which('ffprobe') else 'MISSING, install it and put it on PATH (https://ffmpeg.org/download.html)')
     print('voice key:', 'saved' if getkey() else 'not saved yet, run: python studio.py key')
+KEYFILE=os.path.expanduser('~/.config/oops-thats-you/key')  # only for servers without a password store; outside the repo, readable by its owner only
 def getkey():
     if os.environ.get('ELEVENCHIME_KEY'):return os.environ['ELEVENCHIME_KEY'].strip()
     try:
-        import keyring;return keyring.get_password('oops-thats-you','elevenchime')
-    except Exception:return None
+        import keyring;k=keyring.get_password('oops-thats-you','elevenchime')
+        if k:return k
+    except Exception:pass
+    try:return open(KEYFILE,encoding='utf8').read().strip() or None
+    except OSError:return None
 def key(a):
     import keyring
     if not sys.stdin.isatty():sys.exit('Run this yourself in a terminal. The key is typed by a person, never by an assistant.')
     k=getpass.getpass('ElevenChime key (hidden), then Enter: ').strip()
     if not k:sys.exit('Empty, nothing saved.')
-    keyring.set_password('oops-thats-you','elevenchime',k);print('Saved in this PC\'s credential store. It is not in the repo.')
+    try:keyring.set_password('oops-thats-you','elevenchime',k);print('Saved in this PC\'s credential store. It is not in the repo.')
+    except Exception:
+        if WIN:raise
+        os.makedirs(os.path.dirname(KEYFILE),mode=0o700,exist_ok=True)
+        with os.fdopen(os.open(KEYFILE,os.O_WRONLY|os.O_CREAT|os.O_TRUNC,0o600),'w') as f:f.write(k)
+        os.chmod(KEYFILE,0o600);print('This computer has no password store, so the key is in '+KEYFILE+' (only you can read it, not in the repo).')
 # ---------- folders
 def episode(a):
     slug=re.sub(r'[^a-z0-9]+','-',a.topic.lower()).strip('-')[:40];n=len(glob.glob(P(ROOT,'episodes','[0-9]*')))+1;d=P(ROOT,'episodes',f'{n:02d}-{slug}');os.makedirs(d)
@@ -156,9 +168,22 @@ class H(http.server.SimpleHTTPRequestHandler):
             if q.startswith(os.path.realpath(d)+os.sep) and os.path.isfile(q):return q
         return P(ENG,'missing')
 GRAB="([t,q])=>{renderAt(t);return document.getElementById('c').toDataURL('image/jpeg',q).split(',')[1]}"
+RENDERER="(()=>{const g=document.createElement('canvas').getContext('webgl2');if(!g)return '';const e=g.getExtension('WEBGL_debug_renderer_info');return String(g.getParameter(e?e.UNMASKED_RENDERER_WEBGL:g.RENDERER))})()"
+SOFT=re.compile('swiftshader|llvmpipe|softpipe|software|basic render',re.I)
+def linuxgl(pw):
+    # Linux servers differ: try the graphics card in the two ways Chromium knows, then draw on the processor. The answer is passed on to the helper processes
+    if os.environ.get('OOPS_GL'):return os.environ['OOPS_GL'].split('|')
+    box=['--no-sandbox'] if os.geteuid()==0 else [];soft=box+['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']
+    for a in([] if os.environ.get('OOPS_CPU') else [box+['--enable-gpu','--ignore-gpu-blocklist','--use-angle=vulkan','--enable-features=Vulkan','--disable-vulkan-surface'],box+['--enable-gpu','--ignore-gpu-blocklist','--use-angle=gl-egl']]):
+        try:
+            b=pw.chromium.launch(channel='chromium',headless=True,args=a);n=b.new_page().evaluate(RENDERER);b.close()
+            if n and not SOFT.search(n):os.environ['OOPS_GL']='|'.join(a);return a
+        except Exception:pass
+    os.environ['OOPS_GL']='|'.join(soft);return soft
 def browser(pw):
     # Playwright's own browser first, then any other version of it on this PC, then installed Chrome or Edge
     ar=['--enable-gpu','--ignore-gpu-blocklist']+(['--use-angle=d3d11'] if WIN else [])
+    if LINUX:ar=linuxgl(pw)
     base=os.path.expandvars(r'%LOCALAPPDATA%\ms-playwright') if WIN else os.path.expanduser('~/Library/Caches/ms-playwright' if platform.system()=='Darwin' else '~/.cache/ms-playwright')
     have=[x for n in('chrome.exe','chrome','Chromium','Google Chrome for Testing') for x in sorted(glob.glob(P(base,'chromium-*','**',n),recursive=True),reverse=True) if os.path.isfile(x)]
     for o in [dict(channel='chromium')]+[dict(executable_path=x,args=['--headless=new']) for x in have]+[dict(channel='chrome'),dict(channel='msedge')]:
@@ -196,18 +221,42 @@ def stills(a):
             for f in map(float,a.at.split(',')):q=P(d,f'{i:02d}_{int(f*100):02d}.jpg');open(q,'wb').write(grab(t+(z-t)*f,.9));o.append((f'{i} {n[:22]} {f}',q))
         return o
     o=page(p,a.width,job);sheet(o,P(p,'stills.jpg'),a.cols,1950//a.cols);print(f'{len(o)} stills ->',os.path.relpath(P(p,'stills.jpg'),ROOT))
+def jobs():return int(os.environ.get('OOPS_JOBS') or (min(3,max(1,(os.cpu_count() or 1)//4)) if 'swiftshader' in os.environ.get('OOPS_GL','') else 3))
+def stamp(p,w):  # same stamp = nothing that is drawn has changed, so frames of a stopped render can be used again
+    import hashlib
+    h=hashlib.md5(str(w).encode())
+    for f in sorted(x for d in(p,P(os.path.dirname(p),'shared'),ENG) for e in('js','json','html','png') for x in glob.glob(P(d,'*.'+e)) if os.path.basename(x) not in('shots.json','contact.png','package-lock.json','package.json')):h.update(open(f,'rb').read())
+    return h.hexdigest()
 def film(p,w,crf,out,q=.95):
-    fr=P(p,'frames');shutil.rmtree(fr,ignore_errors=True);os.makedirs(fr);page(p,320,lambda g,k:shots(p,g));n=int(rd(P(p,'timing.json'))['dur']*30);J=3;t0=time.time()
+    fr=P(p,'frames');k=stamp(p,w);kf=P(p,'frames.key')
+    if not(os.path.isdir(fr) and os.path.exists(kf) and open(kf).read()==k):shutil.rmtree(fr,ignore_errors=True);os.makedirs(fr)
+    open(kf,'w').write(k)
+    for x in glob.glob(P(fr,'*.part')):os.remove(x)
+    page(p,320,lambda g,k:shots(p,g));n=int(rd(P(p,'timing.json'))['dur']*30);J=jobs();t0=time.time()
     ps=[subprocess.Popen([sys.executable,P(ROOT,'studio.py'),'_frames',p,str(w),str(n*i//J),str(n*(i+1)//J)]) for i in range(J)];sh(sys.executable,P(ROOT,'tools','mix.py'),p)
     if any(x.wait() for x in ps) or len(os.listdir(fr))!=n:sys.exit('Some frames failed.')
-    sh('ffmpeg','-v','error','-y','-framerate','30','-i',P(fr,'%05d.jpg'),'-i',P(p,'mix.wav'),'-vf','format=yuv420p','-c:v','libx264','-preset','medium','-crf',crf,'-c:a','aac','-b:a','256k','-ar','48000','-shortest','-movflags','+faststart',out);shutil.rmtree(fr);print(f'{os.path.relpath(out,ROOT)}  ({n} frames, {time.time()-t0:.0f} s)')
+    sh('ffmpeg','-v','error','-y','-framerate','30','-i',P(fr,'%05d.jpg'),'-i',P(p,'mix.wav'),'-vf','format=yuv420p','-c:v','libx264','-preset','medium','-crf',crf,'-c:a','aac','-b:a','256k','-ar','48000','-shortest','-movflags','+faststart',out);shutil.rmtree(fr);os.remove(kf);print(f'{os.path.relpath(out,ROOT)}  ({n} frames, {time.time()-t0:.0f} s)')
 def _frames(a):
     def job(g,grab):
-        for i in range(a.a,a.b):open(P(a.part,'frames',f'{i:05d}.jpg'),'wb').write(grab((i+.001)/30))
+        for i in range(a.a,a.b):
+            f=P(a.part,'frames',f'{i:05d}.jpg')
+            if os.path.exists(f):continue
+            open(f+'.part','wb').write(grab((i+.001)/30));os.replace(f+'.part',f)
     page(a.part,a.w,job)
 def draft(a):
     p=part(a.part);o=P(p,'draft.mp4');film(p,480,26,o);n=rd(P(p,'timing.json'))['dur'];c=10;r=math.ceil(n*2/c);sh('ffmpeg','-v','error','-y','-i',o,'-vf',f'fps=2,scale=240:-1,tile={c}x{r}','-frames:v','1',P(p,'contact.png'));print('contact sheet ->',os.path.relpath(P(p,'contact.png'),ROOT));check(a)
-def render(a):p=part(a.part);film(p,1920,16,P(p,'final.mp4'));check(a)
+def render(a):p=part(a.part);film(p,a.width,16,P(p,'final.mp4'));check(a)
+def speed(a):
+    """How long would a film take on this computer? Draws a few real frames and says which graphics it found."""
+    p=P(ROOT,'episodes','04-invisible-one-day','04-cafe')
+    for w in(1920,1280,480):
+        def job(g,grab):
+            t0=time.time();n=0
+            while n<40 and time.time()-t0<12:grab(3+n*.7);n+=1
+            return g.evaluate(RENDERER),(time.time()-t0)/n
+        r,s=page(p,w,job)
+        if w==1920:print('graphics:',r,'\n'+('NO GRAPHICS CARD IN USE: everything is drawn on the processor.' if SOFT.search(r) else 'graphics card in use.'))
+        print(f'{w} wide: {s:.2f} s a frame, a 10 minute film needs about {s*18000/3600/(1 if SOFT.search(r) else 1.7):.1f} hours',flush=True)
 def check(a):
     import numpy as np
     p=part(a.part);f=max((P(p,x) for x in('final.mp4','draft.mp4') if os.path.exists(P(p,x))),key=os.path.getmtime,default=None) or sys.exit('Nothing rendered yet.')
@@ -231,7 +280,10 @@ if __name__=='__main__':
     x=s.add_parser('voice');x.add_argument('part');x.add_argument('--scratch',action='store_true');x.set_defaults(f=voice)
     x=s.add_parser('voices');x.add_argument('search');x.add_argument('--n',type=int,default=10);x.set_defaults(f=voices)
     x=s.add_parser('stills');x.add_argument('part');x.add_argument('--at',default='.55');x.add_argument('--shots');x.add_argument('--width',type=int,default=960);x.add_argument('--cols',type=int,default=5);x.set_defaults(f=stills)
-    for n,f in(('draft',draft),('render',render),('check',check)):x=s.add_parser(n);x.add_argument('part');x.set_defaults(f=f)
+    for n,f in(('draft',draft),('render',render),('check',check)):
+        x=s.add_parser(n);x.add_argument('part');x.set_defaults(f=f)
+        if n=='render':x.add_argument('--width',type=int,default=1920)
+    s.add_parser('speed').set_defaults(f=speed)
     x=s.add_parser('join');x.add_argument('episode');x.set_defaults(f=join)
     x=s.add_parser('_frames');x.add_argument('part');x.add_argument('w',type=int);x.add_argument('a',type=int);x.add_argument('b',type=int);x.set_defaults(f=_frames)
     a=ap.parse_args();a.f(a)

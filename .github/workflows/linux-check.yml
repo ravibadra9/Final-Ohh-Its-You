@@ -1,0 +1,45 @@
+# Started by hand (Actions tab, "Run workflow"): does the studio set itself up on an empty Linux computer?
+name: Linux check
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash setup.sh
+      - name: A stopped render goes on where it stopped
+        run: |
+          .venv/bin/python - <<'PY'
+          import json,shutil,os
+          s='episodes/04-invisible-one-day/10-midnight';d='episodes/04-invisible-one-day/zz-test';shutil.copytree(s,d,dirs_exist_ok=True)
+          L=json.load(open(d+'/lines.json'))[:1];json.dump(L,open(d+'/lines.json','w'))
+          PY
+          cp samples/v4-hook/00-hook/look.json episodes/04-invisible-one-day/zz-test/look.json
+          cat > episodes/04-invisible-one-day/zz-test/shots.js <<'JS'
+          import kit from './kit.js';
+          export default c=>{const {shot,done,put,gh,C,two,T}=kit(c);shot(0,'test','street',(t,u)=>{put(gh,-.35,0,1,.3);put(C.june,.85,0,.75,-.3);two(gh,C.june,{d:2.8},u)},{k:'night'});return done()};
+          JS
+          echo "" > episodes/04-invisible-one-day/zz-test/sound.py
+          .venv/bin/python -c "import studio,sys;studio.timing(studio.part('episodes/04-invisible-one-day/zz-test'))"
+          (timeout 45 .venv/bin/python studio.py draft episodes/04-invisible-one-day/zz-test || true); ls episodes/04-invisible-one-day/zz-test/frames 2>/dev/null | wc -l
+          .venv/bin/python studio.py draft episodes/04-invisible-one-day/zz-test
+      - name: The voice key can be saved without a password store
+        run: |
+          .venv/bin/python - <<'PY'
+          import pty,os,time
+          pid,fd=pty.fork()
+          if pid==0:os.execv('.venv/bin/python',['python','studio.py','key'])
+          time.sleep(3);os.write(fd,b'not-a-real-key\n');time.sleep(2);print(os.read(fd,4000).decode());os.waitpid(pid,0)
+          import studio;assert studio.getkey()=='not-a-real-key';print('key can be read back')
+          PY
+          ls -la ~/.config/oops-thats-you/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pictures
+          path: |
+            episodes/04-invisible-one-day/04-cafe/stills.jpg
+            episodes/04-invisible-one-day/zz-test/draft.mp4

@@ -1,1 +1,6 @@
-<!doctype html><meta charset=utf8><body style="margin:0;background:#000"><canvas id=c style="width:100vw"></canvas><script type=module src=main.js></script>
+<!doctype html><meta charset=utf8><body style="margin:0;background:#000"><canvas id=c style="width:100vw"></canvas><script type=module>
+// The signs in the films use Windows fonts. Elsewhere, take the closest free font that is installed (setup.sh adds them)
+if(!/Windows/.test(navigator.userAgent)){const L={'Segoe Print':['Segoe Print','Comic Neue'],'Comic Sans MS':['Comic Sans MS','Comic Neue'],'Ink Free':['Ink Free','Comic Neue'],Arial:['Arial','Liberation Sans','DejaVu Sans'],Georgia:['Georgia','Gelasio','Liberation Serif','DejaVu Serif'],Consolas:['Consolas','Liberation Mono','DejaVu Sans Mono']};
+for(const[n,a]of Object.entries(L))for(const w of['400','700'])try{const f=new FontFace(n,a.map(x=>`local("${x}${w==='700'?' Bold':''}")`).join(','),{weight:w});await f.load();document.fonts.add(f)}catch(e){}}
+await import('./main.js');
+</script>

@@ -16,3 +16,5 @@ music-*.wav
 episodes/*/thumbnail/gpt/
 episodes/*/thumbnail-ctr/gpt/
 episodes/*/thumbnail-ctr/base/
+frames.key
+.venv/
