@@ -4,10 +4,7 @@
     "narrator": {"name": "Gentle Boy", "provider": "elevenlabs", "model_id": "eleven_v3", "voice_id": "6889b61c662160e2caad5da3"},
     "you": {"name": "Gentle Boy", "provider": "elevenlabs", "model_id": "eleven_v3", "voice_id": "6889b61c662160e2caad5da3"},
     "mom": {"name": "Sarah", "provider": "elevenlabs_v4", "model_id": "eleven_v4", "voice_id": "R8UMJsR87MIxbIqtccnd"},
-    "dad": null,
-    "sister": null,
-    "friend": null,
-    "rival": null,
+    "dad": {"name": "Warm Uncle (middle aged)", "provider": "elevenlabs", "model_id": "eleven_v3", "voice_id": "6889b61b662160e2caad5da1"},
     "nina": {"name": "Gentle Sister", "provider": "elevenlabs", "model_id": "eleven_v3", "voice_id": "6889b628662160e2caad5dbc"},
     "kowalski": {"name": "Sedate Grandma", "provider": "elevenlabs", "model_id": "eleven_v3", "voice_id": "6889b620662160e2caad5da6"},
     "rosa": {"name": "Elegant Lady", "provider": "elevenlabs", "model_id": "eleven_v3", "voice_id": "6889b621662160e2caad5da8"},
@@ -22,6 +19,12 @@
     "reginald": {"name": "Sunny Uncle", "provider": "elevenlabs", "model_id": "eleven_v3", "voice_id": "6889b622662160e2caad5dad"},
     "max": {"name": "Bold Lady", "provider": "elevenlabs", "model_id": "eleven_v3", "voice_id": "6889b617662160e2caad5d98"},
     "tonys": {"name": "Honest Big Brother (Italian accent)", "provider": "elevenlabs", "model_id": "eleven_v3", "voice_id": "6889b625662160e2caad5db3"},
-    "kevin": {"name": "Artistic Youth", "provider": "elevenlabs", "model_id": "eleven_v3", "voice_id": "6889b621662160e2caad5da9"}
+    "kevin": {"name": "Artistic Youth", "provider": "elevenlabs", "model_id": "eleven_v3", "voice_id": "6889b621662160e2caad5da9"},
+    "mimi": {"name": "Cheerful Little Sister", "provider": "elevenlabs", "model_id": "eleven_v3", "voice_id": "6889b613662160e2caad5d90"},
+    "finn": {"name": "Dashing Youth", "provider": "elevenlabs", "model_id": "eleven_v3", "voice_id": "6889b627662160e2caad5db9"},
+    "dash": {"name": "Resolute Youth", "provider": "elevenlabs", "model_id": "eleven_v3", "voice_id": "6889b621662160e2caad5daa"},
+    "coach": {"name": "Bold Uncle", "provider": "elevenlabs", "model_id": "eleven_v3", "voice_id": "6889b623662160e2caad5daf"},
+    "driver": {"name": "Humorous Uncle", "provider": "elevenlabs", "model_id": "eleven_v3", "voice_id": "6889b622662160e2caad5dac"},
+    "crowdmum": {"name": "Wise Lady (middle aged)", "provider": "elevenlabs", "model_id": "eleven_v3", "voice_id": "6889b618662160e2caad5d99"}
   }
 }

@@ -1,0 +1,9 @@
+import kit from './kit.js';
+export default c=>{const K=kit(c);const {THREE,V,clamp,lerp,ss,eo,back,mesh,toon,at,box,cyl,ball,tube,C,ST,S,T,L,D,W,mum,dad,you,face,put,reach,prop,carry,grip,blade,A,sit,on,two,cm,shot,done,blink,skyc,SKY,P,orig,headPos,post,fin,setMB,motes,cam,look,pic,ctex,G,helmet,bike,chute,chuteY,hat,noDoor,tapOn,tapOff,rain,crowd,tape,wob,inBed,writePad,W3,kids,baby}=K;
+// Two stills of this scene make the thumbnail: python studio.py stills <this folder> --width 1920, then make.py
+const baby_=baby;
+shot(0,'test one','nursery',(t,u)=>{W.mobile.visible=false;W.crib.visible=false;const b=baby.g;b.visible=true;b.position.set(.42,.10,.75);b.rotation.set(0,-.12,0);b.scale.setScalar(baby.k*1.65);face(baby,{lid:.44,lx:-.5,mouth:'flat'});put(dad,-.56,0,.20,.30,{open:1.2,bh:1,lx:.45,ly:.05,mouth:'open',mo:.22,mw:.3,sweat:.5});const m=c.mag;m.visible=true;m.scale.setScalar(1.5);m.position.set(.42,1.88,.80);m.rotation.set(0,.05,-.10);reach(dad,0,.17,1.66,.84,{c:.95});reach(dad,1,-.86,.98,.62,{c:.2});cm(-.03,1.42,4.0,-.03,1.28,.5,36)},{ap:.004,still:1,age:0,sat:1.25,h:1.8});
+const B=ST.bridge;
+shot(1.5,'fifteen years later','bridge',(t,u)=>{B.near.visible=false;K.skyc(0x2f6fd0,0xbfe0ff);K.fogc(0xa8d0f8,60,260);at(B.bus,-2.6,0,-.7);B.bus.rotation.y=.42;const x=1.75;put(you,x,0,1.25,.10,{lid:.46,lx:.05,bh:-.05,mouth:'flat'});reach(you,1,x-.62,1.12,1.02,{rx:-1.3,c:.02,pole:[-1,-.4,0]});A.hang(you,0);put(dad,x+1.10,0,.25,-.35,{open:1.3,white:1,bh:1.2,mouth:'open',mo:.6,mw:.5});helmet.visible=true;for(const i of[0,1])dad.arm(i,(i?-1:1)*.40,1.12,.14,0,0,0,.05);prop(P.note,x+.42,2.12,.6,.3,-.4,.5,1.0);for(let i=0;i<4;i++)prop(PG[i],x+[-.15,.10,1.62,1.45][i],[2.05,2.30,1.75,2.15][i],.5,.5*i,.6-i*.5,.7*i-.6,1);cm(1.55,1.10,5.2,1.50,1.38,0,35)},{k:'storm',h:1.6,s:2.8,hc:0xe0ecff,sc:0xfff0d0,hg:0x9aa0c8,ap:.003,still:1,sat:1.25,vg:.15,tx:1});
+const PG=[...Array(4)].map(()=>G(box(.22,.29,.006,0xfffaf0,0,0,0,2,.002)));
+return done()};

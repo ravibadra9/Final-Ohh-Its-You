@@ -1,0 +1,19 @@
+[
+ ["1a", "Three days earlier, you're turning fifteen. Other kids get a phone.", 0.4],
+ ["1b", "You're on the roof of the garage, with a parachute.", 0.25],
+ ["y1", "Dad? What's this one for?", 0.35, "you"],
+ ["d1", "Fun!", 0.45, "dad"],
+ ["2a", "You jump. The parachute opens after you've landed.", 0.6],
+ ["d2", "Straight down. Beautiful. Straight down!", 1.0, "dad"],
+ ["2b", "Test two hundred and fourteen. He's so happy, he hugs the mattress.", 0.35],
+ ["3a", "You've stopped asking questions about your house.", 0.8],
+ ["3b", "There's a round patch on the living room ceiling, and nobody will tell you what made it.", 0.3],
+ ["3c", "There's a photo of you at the beach when you were two, and in every copy, your dad's thumb is covering the same spot.", 0.35],
+ ["3d", "And there's Mimi, your little sister, who's four, and who hasn't taken off her dinosaur pajamas since March.", 0.4],
+ ["3e", "Dad tested her once. One test. He wrote \"normal,\" and he bought himself a cake.", 0.4],
+ ["4a", "Then there's bedtime. Every night of your life, at eight o'clock, he stands in your doorway, and he says the same six words.", 0.7],
+ ["d3", "Goodnight. You're just a normal kid.", 0.5, "dad"],
+ ["4b", "Every night. When you had a fever.", 0.6],
+ ["4c", "When you were at summer camp, he called the camp.", 0.35],
+ ["4d", "Once, he was stuck in an airport, and he had it announced.", 0.35]
+]

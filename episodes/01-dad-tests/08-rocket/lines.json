@@ -1,0 +1,22 @@
+[
+ ["1a", "It's a hundred metres down to the water. You're fifteen. You're completely, totally, one hundred percent normal.", 1.2],
+ ["1b", "You jump.", 0.8],
+ ["d1", "WHAT ARE YOU DOING?", 0.7, "dad"],
+ ["y1", "YOU TELL ME!", 0.2, "you"],
+ ["d2", "WHAT?", 0.2, "dad"],
+ ["y2", "TELL ME WHAT I AM!", 0.2, "you"],
+ ["2a", "Fifteen years. Two hundred and fourteen tests. Every nice thing he's ever swallowed.", 0.4],
+ ["2b", "He's got about four seconds to pick one.", 0.25],
+ ["d3", "YOU'RE MY LITTLE ROCKET!", 0.7, "dad"],
+ ["3a", "There's a hole in the storm, exactly your size.", 1.6],
+ ["3b", "And up above it, where it isn't raining, your dad's hanging off your neck with his eyes shut.", 0.4],
+ ["3c", "Now that he's started, he can't stop.", 0.4],
+ ["d4", "You're strong! You're so strong! You're brave, you're funny, you're the best thing I ever made! That goal! That GOAL! You're a st...", 0.3, "dad"],
+ ["y3", "DAD!", 0.1, "you"],
+ ["d5", "A st... a striker! You're a very good striker!", 0.4, "dad"],
+ ["4a", "You land on the beach. Neither of you says anything for a while.", 1.0],
+ ["4b", "Then you look at what's on his back.", 0.9],
+ ["y4", "Dad. Is that the parachute?", 0.5, "you"],
+ ["4c", "He turns around to look. He keeps turning.", 0.6],
+ ["d6", "I forgot.", 0.9, "dad"]
+]

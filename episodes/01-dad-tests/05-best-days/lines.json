@@ -1,0 +1,23 @@
+[
+ ["1a", "At school, you tell Finn, your best friend. He's the kind of person who hears that you've crushed a phone with two fingers, and says:", 0.4],
+ ["f1", "Do mine! No, wait. Do Dash's.", 0.25, "finn"],
+ ["1b", "He buys a notebook, and he writes on the cover: \"Things That Are Not Normal.\" By lunch, he's on page four.", 0.45],
+ ["2a", "You can hear every conversation in the building. You know what's for lunch tomorrow. You know the maths teacher sings to his plant.", 0.5],
+ ["2b", "And you know Dash practises his interviews in the toilets.", 0.3],
+ ["h1", "No, no, Dash, how are YOU so humble?", 0.4, "dash"],
+ ["3a", "At training, Dash wants revenge. One penalty. Finn whispers that you should be gentle, so you barely touch it.", 0.7],
+ ["3b", "Dash saves it. He really does.", 0.8],
+ ["3c", "He's still holding the ball when he goes through the net, and across the car park, and gently into a hedge.", 0.35],
+ ["h2", "Saved it.", 0.6, "dash"],
+ ["4a", "On Tuesday, you're late, so you run. You've crossed the street before you've decided to.", 0.7],
+ ["4b", "You overtake the school bus. You wave at it.", 0.3],
+ ["4c", "You realise you don't have your shoes, so you go home, you get them, and you overtake it again.", 0.3],
+ ["r1", "Is there one of you, or two?", 0.4, "driver"],
+ ["5a", "In the afternoon, Mimi's kite is stuck at the top of the oak tree. You jump, just to see.", 0.6],
+ ["5b", "You get the kite. You also get a very good look at the roof of the church.", 0.9],
+ ["6a", "You land in the flower bed. Finn's stopped writing.", 0.8],
+ ["f2", "You know what this means?", 0.5, "finn"],
+ ["y1", "That I'm not normal.", 0.4, "you"],
+ ["6b", "You say it like it's the best news you've ever had.", 0.5],
+ ["6c", "And straight away, you think of the one person who said you were. Every night. For fifteen years.", 0.45]
+]

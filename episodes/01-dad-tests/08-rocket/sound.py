@@ -1,0 +1,12 @@
+rainbed(.0,1.0,.012);heart(.45,.24);heart(sh('youre fifteen')+.2,.20);heart(sh('youre fifteen')+1.05,.20)
+note(sh('one hundred percent normal')+.05,45,.12,2.4)
+j=F('1b',.45);steps(j-.5,4,.13,.12);put(fx,thump(.18,150),j,.3);whoosh(j+.05,.8,1500,400,.22)
+f=F('1b',1)+.05;z=F('d3',1)+.08;n=int((F('d3')-.35-f)*SR);x=bp(R.uniform(-1,1,n),350,1500)*(1+.3*np.sin(np.linspace(0,40,n)));put(fx,fade(x/abs(x).max(),.2,.35),f,.085)
+for i,m in enumerate((72,76,79,74,77,81,72,76,79)):note(sh('everything he swallowed')+.1+i*.07*(sh('four seconds')-sh('everything he swallowed')),m,.055,.7,-.6+.15*i)
+b=sh('bang');bang(b+.01,.95)
+h=sh('a hole in the storm');chime(h+.35,(60,67,72,79,84),.14,.13);note(sh('up above it')+.1,48,.12,3)
+put(fx,boing(.35),sh('dad!')+.02,.10);put(fx,boing(.3),sh('a very good striker')+.1,.08)
+l=sh('you land')+.35;put(fx,thump(.35,120),l,.65);x=bp(nz(.6),700,2600)*np.exp(-tt(.6)*6);put(fx,x/abs(x).max(),l+.02,.14)
+for q in(sh('says anything')+.2,sh('whats on his back')+.3,sh('he keeps turning')+.2,sh('you laugh')+.4):
+    n=int(1.7*SR);x=bp(R.uniform(-1,1,n),400,1500)*np.sin(np.linspace(0,np.pi,n))**2;put(fx,x/abs(x).max(),q,.045)
+cloth(sh('the pack')+.05);steps(sh('he keeps turning')+.3,7,.24,.06);put(fx,boing(.35),sh('i forgot')+.15,.09);chime(sh('you laugh')+.05,(72,76,79),.10,.09)

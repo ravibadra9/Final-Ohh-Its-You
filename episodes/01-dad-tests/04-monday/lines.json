@@ -1,0 +1,20 @@
+[
+ ["1a", "Monday morning, you wake up because somebody's eating cereal. It's really loud.", 0.6],
+ ["1b", "You go down to the kitchen, and there's nobody there.", 0.35],
+ ["1c", "You follow the noise outside, across the garden, and over the fence.", 0.3],
+ ["1d", "It's your neighbour. In his house. With the window shut.", 0.4],
+ ["2a", "You decide you've slept badly. You open the fridge.", 0.8],
+ ["2b", "And now you're holding the door of the fridge. You lean it against the wall.", 0.7],
+ ["2c", "You turn on the tap. And now you're holding the tap.", 0.35],
+ ["2d", "You sit down, very carefully, and you put your hands under your legs.", 0.4],
+ ["i1", "Did you break the kitchen?", 0.7, "mimi"],
+ ["y1", "A little.", 0.45, "you"],
+ ["i2", "Can I do the oven?", 0.4, "mimi"],
+ ["3a", "Your phone rings. It's Dad. You go to pick it up, and it turns into sand.", 0.7],
+ ["4a", "Your mom comes in from the night shift. She looks at the fridge, she looks at the tap, and she looks at you, for a long time.", 0.9],
+ ["4b", "She holds out her own phone.", 0.3],
+ ["m1", "It's your father. He'd really like to talk to you.", 0.35, "mom"],
+ ["y2", "Tell him I'm busy. Being normal.", 0.45, "you"],
+ ["4c", "She could've argued. She puts the phone back in her pocket.", 0.5],
+ ["m2", "Okay, sweetheart.", 0.5, "mom"]
+]

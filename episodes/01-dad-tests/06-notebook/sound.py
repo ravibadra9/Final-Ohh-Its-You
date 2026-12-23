@@ -1,0 +1,16 @@
+rumble(.15,1.6,.16,-.3);click(F('1a',.62),.28,420);rumble(sh('for a torch')+.3,1.4,.08,.4)
+l=sh('you lift up the car');creak(l+.15,.9,.16,140);put(fx,thump(.16,150),l+.05,.2);note(sh('theres a shelf')+.1,57,.10,2)
+# every pencil stroke from the hook comes back, faster, then stops
+a=sh('fifteen notebooks');b=sh('he knew');t=a+.15;g=.75
+while t<b-.12:scratch(t,.20);t+=g;g=max(.13,g*.86)
+note(b+.3,45,.16,2.6);note(sh('every single night')+.05,64,.07,2);cloth(sh('mom comes in')+.25)
+k=sh('an old camera');exhale(k+(sh('four days old')-k)*.18,.5,.12);click(k+(sh('four days old')-k)*.8,.28,700);chime(sh('four days old')+.1,(84,91,88),.16,.06)
+bang(sh('bang')+.02)
+for i in range(4):put(fx,tock(300+60*i,.07,50),sh('bang')+.55+i*.12,.14,-.3+.2*i)
+steps(sh('running camera')+.05,12,.20,.12);whoosh(sh('out of a cloud')+.2,.9,1800,500,.13);put(fx,thump(.24,140),sh('the laundry basket')+.42,.42);put(fx,boing(.3),sh('the laundry basket')+.46,.08)
+put(fx,tock(280,.22,18),F('d3',.75),.5);put(fx,thump(.24,140),F('d3',.75)+.12,.4);x=tt(.5)
+for i in range(5):put(fx,thump(.08,260),F('d4',.8)+i*.10,.30-.03*i,.4)
+put(fx,boing(.35),sh('little monkey')+.55,.14)
+note(sh('you are')+.1,60,.09,2.4);chime(sh('fifteen years')+.2,(57,64),.2,.09)
+s=sh('a ball of fire');n=int((sh('very normal goal')-s)*SR);x=bp(R.uniform(-1,1,n),110,700);put(fx,fade(x/abs(x).max(),.3,.2),s,.20)
+creak(sh('he cried in the car')+.2,.4,.06,240);creak(sh('he cried in the car')+.9,.4,.06,250);note(sh('he couldnt tell you')+.1,57,.10,2.6);note(sh('he couldnt tell you')+.9,53,.09,2.4)

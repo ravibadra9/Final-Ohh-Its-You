@@ -1,0 +1,12 @@
+[
+ ["1a", "Your dad inspects bridges. There's a storm coming, and the old one over Gull Bay has started making a noise.", 0.5],
+ ["1b", "So on Sunday evening, he throws everything he owns into the truck, and he leaves for three days.", 0.35],
+ ["d1", "I'll call at eight. Pick up, okay? It's important. Eight o'clock.", 0.5, "dad"],
+ ["y1", "Dad. I scored in the final. Can you say one nice thing? One.", 0.4, "you"],
+ ["2a", "He opens his mouth. He looks at the ceiling. He closes it.", 0.5],
+ ["d2", "Eight o'clock.", 0.6, "dad"],
+ ["3a", "At eight o'clock, your phone rings.", 0.9],
+ ["3b", "You already know the six words. You've heard them five thousand times.", 0.6],
+ ["3c", "And tonight, you don't feel like being told you're nothing special.", 0.35],
+ ["3d", "You press decline.", 1.2]
+]

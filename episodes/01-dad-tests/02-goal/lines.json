@@ -1,0 +1,20 @@
+[
+ ["1a", "The next day, it's the cup final. Ninetieth minute, one all.", 0.4],
+ ["1b", "The ball drops in front of you, thirty metres out, and you hit it with everything you've got.", 0.25],
+ ["1c", "It goes over the wall, under the bar, and past Dash, the best goalkeeper in the county. He'll tell you that himself.", 0.5],
+ ["2a", "The whole stand's on its feet. Every parent's screaming at every kid.", 0.7],
+ ["c1", "You're a legend!", 0.2, "coach"],
+ ["c2", "You're a machine!", 0.12, "driver"],
+ ["c3", "You're a star!", 0.12, "crowdmum"],
+ ["2b", "You look for your dad. He's got both hands over his mouth.", 0.5],
+ ["y1", "Did you see it?", 0.5, "you"],
+ ["d1", "I saw it.", 0.4, "dad"],
+ ["y2", "And?", 0.35, "you"],
+ ["2c", "You can see he wants to say something. It gets all the way up to his teeth.", 0.4],
+ ["d2", "That was... a very normal goal.", 0.6, "dad"],
+ ["2d", "Remember that.", 0.7],
+ ["d3", "Okay, quick test. Every time somebody subscribes, he goes up one inch.", 1.0, "dad"],
+ ["y3", "Dad, that's never going to... oh. Oh, no. How many of you ARE there? Dad! The fan!", 0.5, "you"],
+ ["d4", "Normal kid! Normal kid!", 0.35, "dad"],
+ ["d5", "And you. Which country are you watching from? Write it in the comments. It's for the notebook.", 1.0, "dad"]
+]

@@ -1,6 +1,6 @@
-# EPISODE SCRIPT: What If Your DAD Secretly Tested Your SUPERPOWERS Since Birth?
+# EPISODE SCRIPT: What If Your DAD Was Secretly Testing Your SUPERPOWERS Since Birth?
 
-**Channel:** Oops, That's You! | **Language:** English, second person | **Status:** draft 1, needs your approval
+**Channel:** Oops, That's You! | **Language:** English, second person | **Status:** approved and filmed. The exact spoken words are in each part's `lines.json`
 
 **One-line story:** Your dad has tested you 214 times, and he's happy every time you fail. Then one night he isn't there to say goodnight.
 
@@ -41,7 +41,9 @@ The viewer gets the question in scene 1 and the answer in scene 7.
 
 ---
 
-## 1. HOOK: 214 failures
+## 1. HOOK: 213 failures
+
+> **Changed 23 Dec 2026 for a faster first minute:** the strange part (Dad smiles when you fail) moved from 0:50 to about 0:21, straight after the cookie test. The hook now ends on a new question: one night he isn't there, and in the morning the fridge door comes off in your hand.
 
 > **SHOT:** Extreme close-up of a red horseshoe magnet coming down slowly. Pull back: it's over a newborn's face. Dad's holding it. Locked frame.
 > **SHOT:** Three tests, same framing each time: you left, Dad right, notebook always bottom right. Only your age and the prop change.
@@ -57,6 +59,8 @@ The viewer gets the question in scene 1 and the answer in scene 7.
 
 **NARRATOR:** You're three, and he's put the cookies on top of the fridge. He hides behind the door, and he waits. You go and get a chair. "Can't fly."
 
+**NARRATOR:** And here's the strange part. Every time you fail, your dad closes his eyes, he breathes out, and he smiles.
+
 **NARRATOR:** At seven, you have a staring contest with a slice of bread. You lose.
 
 **YOU:** Rematch.
@@ -65,14 +69,16 @@ The viewer gets the question in scene 1 and the answer in scene 7.
 
 **NARRATOR:** At eleven, he asks you to pull a tree stump out of the garden. You look at the stump, you look at his truck, and you use the winch, exactly the way he taught you. Pull the pin, hook it, turn. "Not strong. But smart."
 
-**NARRATOR:** That's two hundred and thirteen tests in fifteen years, and you've failed every single one. And here's the strange part. Every time you fail, your dad closes his eyes, he breathes out, and he smiles.
+**NARRATOR:** That's two hundred and thirteen tests in fifteen years, and you've failed every single one.
+
+**NARRATOR:** Then one night, he isn't there to say goodnight. And in the morning, the door of the fridge comes off in your hand.
 
 ## 2. Birthday number fifteen
 
 > **SHOT:** You on the garage roof in a birthday hat, holding a parachute. Low angle. Dad below with six mattresses.
 > **SHOT:** Pan across the living room wall during the family section. A round patch on the ceiling, badly painted. A beach photo with a huge thumb over half of it. Never stop on either.
 
-**NARRATOR:** Today you're turning fifteen. Other kids get a phone. You're on the roof of the garage with a parachute.
+**NARRATOR:** Three days earlier, you're turning fifteen. Other kids get a phone. You're on the roof of the garage with a parachute.
 
 **YOU:** Dad? What's this one for?
 
@@ -99,7 +105,7 @@ The viewer gets the question in scene 1 and the answer in scene 7.
 > **SHOT:** Football final, floodlights. Ball leaves your foot, camera stays low and lets it go. Net bulges. Whole stand rises. Dad is the only one still sitting.
 > **SHOT:** Row of parents shouting. Hold on Dad, hands clamped over his own mouth.
 
-**NARRATOR:** That same afternoon, it's the cup final. Ninetieth minute, one all. The ball drops in front of you, thirty metres out, and you hit it with everything you've got. It goes over the wall, under the bar, and past Dash, the best goalkeeper in the county. He'll tell you that himself.
+**NARRATOR:** The next day, it's the cup final. Ninetieth minute, one all. The ball drops in front of you, thirty metres out, and you hit it with everything you've got. It goes over the wall, under the bar, and past Dash, the best goalkeeper in the county. He'll tell you that himself.
 
 **NARRATOR:** The whole stand's on its feet. Every parent's screaming at every kid. "You're a legend!" "You're a machine!" "You're a star!"
 
@@ -115,6 +121,8 @@ The viewer gets the question in scene 1 and the answer in scene 7.
 
 **DAD:** That was... a very normal goal.
 
+**NARRATOR:** Remember that.
+
 > **SHOT:** Fourth-wall gag. Dad turns to the camera, notebook out. You float up in jerks, one inch per subscribe pop, until your head meets the ceiling fan. Same set, bright flat light, clearly a joke outside the story.
 > **ON SCREEN:** A big red 3D Subscribe button drops in beside Dad with a thud. A cursor hand clicks it. Every click: button squashes, bell rings once, you go up one inch. Clicks get faster. At the fan, the button flips to "Subscribed" and falls over.
 
@@ -128,8 +136,6 @@ The viewer gets the question in scene 1 and the answer in scene 7.
 > **ON SCREEN:** A comment box pops up under the notebook, cursor blinking.
 
 **DAD:** And you. Which country are you watching from? Write it in the comments. It's for the notebook.
-
-**NARRATOR:** Remember that.
 
 ## 4. The phone call
 
@@ -175,7 +181,7 @@ The viewer gets the question in scene 1 and the answer in scene 7.
 
 **NARRATOR:** She could've argued. She puts the phone back in her pocket.
 
-**MOM:** Okay.
+**MOM:** Okay, sweetheart.
 
 ## 6. The best two days of your life
 
@@ -380,4 +386,4 @@ If your dad could say ONE sentence and make it true, what would you want him to 
 
 ## Thumbnail
 
-Left: Dad holding a magnet over a baby, "TEST 1: FAILED". Right: you, bored face, one hand stopping a bus, Dad behind you dropping his notebook. No other text.
+Left: Dad holding a magnet over a baby, "TEST 1: FAILED". Right: you, bored face, one hand stopping a bus, Dad behind you dropping his notebook, "15 YEARS LATER".

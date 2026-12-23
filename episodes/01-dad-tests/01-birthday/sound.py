@@ -1,0 +1,7 @@
+birds(.3);birds(sh('garage roof')+1.9);cloth(sh('low angle')+.1)
+j=sh('you jump');whoosh(j+.05,.5,600,1600,.16);l=sh('after youve landed');put(fx,thump(.30,130),l,.5);put(fx,boing(.4),l+.08,.12);whoosh(l+(sh('straight down')-l)*.45,.35,400,1400,.20)
+scratch(sh('test 214')+.55);put(fx,thump(.18,150),sh('he hugs the mattress')+.12,.20);exhale(sh('he hugs the mattress')+.7,.7)
+note(sh('the patch')+.35,57,.10,2);note(sh('the thumb')+.05,60,.10,1.6)
+steps(sh('mimi')+.05,4,.24,.07);scratch(sh('one test')+.35);chime(sh('a cake')+.08,(76,81),.09,.08)
+click(sh('eight o clock')+(sh('he stands in your doorway')-sh('eight o clock'))*.35,.22,900);note(sh('just a normal kid')+.02,64,.07,2)
+put(fx,bell(1180,.5),sh('summer camp')+.05,.13);put(fx,bell(1180,.5),sh('summer camp')+.22,.10);chime(sh('the airport')+.06,(76,72,79),.16,.12)

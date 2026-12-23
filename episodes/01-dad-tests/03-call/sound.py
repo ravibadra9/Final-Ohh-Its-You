@@ -1,0 +1,7 @@
+creak(sh('a noise')+.25,1.1,.16,120);put(fx,tock(260,.2,22),sh('a noise')+1.5,.22)
+i=sh('into the truck');whoosh(i+.12,.35,500,1300,.12);put(fx,thump(.26,130),i+(sh('three days')-i)*.42,.42);put(fx,thump(.20,170),sh('three days')+.1,.25)
+rumble(sh('its important')+.1,1.5,.09,.4);put(fx,tock(880,.06),sh('he opens his mouth')+.1,.05)
+v=sh('he drives away');put(fx,thump(.22,150),v+.02,.3);x=tt(1.3);put(fx,fade(bp(np.sign(np.sin(2*np.pi*np.cumsum(95+70*x)/SR)),180,900),.1,.5),v+.1,.09)
+r=F('3a',.55);ringtone(r,1,.13);ringtone(sh('dad calling')+.05,1,.11);ringtone(sh('nothing special')+.05,2,.045)
+for i in range(6):put(fx,tock(620-22*i,.07,50),sh('the six words')+.05+i*.07*(sh('nothing special')-sh('the six words')),.12,-.4+.16*i)
+click(F('3d',.72),.30,520);note(F('3d',.72)+.05,45,.16,2.2);rumble(sh('dark')+.2,1.6,.07,-.4)

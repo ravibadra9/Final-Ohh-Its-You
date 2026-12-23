@@ -1,109 +1,25 @@
 [
-[
-"1",
-"What if your dad had been secretly testing your superpowers since the day you were born?",
-0.25
-],
-[
-"2a",
-"You're five days old, and there's a magnet over your head.",
-0.3
-],
-[
-"2b",
-"Nothing happens.",
-0.45
-],
-[
-"m1",
-"Honey? Have you seen my keys?",
-0.95,
-"mom"
-],
-[
-"2c",
-"Your dad writes it down. Not magnetic.",
-0.55
-],
-[
-"3a",
-"You're three, and he's put the cookies on top of the fridge.",
-0.95
-],
-[
-"3b",
-"He hides behind the door, and he waits.",
-0.15
-],
-[
-"3c",
-"You go and get a chair.",
-1.0
-],
-[
-"3d",
-"Can't fly.",
-0.9
-],
-[
-"4a",
-"At seven, you have a staring contest with a slice of bread.",
-0.45
-],
-[
-"4b",
-"You lose.",
-1.5
-],
-[
-"y1",
-"Rematch.",
-0.5,
-"you"
-],
-[
-"4c",
-"No laser eyes.",
-0.55
-],
-[
-"5a",
-"At eleven, he asks you to pull a tree stump out of the garden.",
-0.95
-],
-[
-"5b",
-"You look at the stump, you look at his truck,",
-0.2
-],
-[
-"5c",
-"and you use the winch, exactly the way he taught you.",
-0.1
-],
-[
-"5d",
-"Pull the pin, hook it, turn.",
-0.2
-],
-[
-"5e",
-"Not strong. But smart.",
-1.5
-],
-[
-"6a",
-"That's two hundred and thirteen tests in fifteen years, and you've failed every single one.",
-0.45
-],
-[
-"6b",
-"And here's the strange part.",
-0.3
-],
-[
-"6c",
-"Every time you fail, your dad closes his eyes, he breathes out, and he smiles.",
-0.35
-]
+ ["1", "What if your dad had been secretly testing your superpowers since the day you were born?", 0.25],
+ ["2a", "You're five days old, and there's a magnet over your head.", 0.25],
+ ["2b", "Nothing happens.", 0.35],
+ ["m1", "Honey? Have you seen my keys?", 0.95, "mom"],
+ ["2c", "Your dad writes it down. Not magnetic.", 0.4],
+ ["3a", "You're three, and he's put the cookies on top of the fridge.", 0.8],
+ ["3b", "He hides behind the door, and he waits.", 0.12],
+ ["3c", "You go and get a chair.", 0.8],
+ ["3d", "Can't fly.", 0.75],
+ ["6b", "And here's the strange part.", 0.6],
+ ["6c", "Every time you fail, your dad closes his eyes, he breathes out, and he smiles.", 0.25],
+ ["4a", "At seven, you have a staring contest with a slice of bread.", 0.95],
+ ["4b", "You lose.", 1.2],
+ ["y1", "Rematch.", 0.45, "you"],
+ ["4c", "No laser eyes.", 0.45],
+ ["5a", "At eleven, he asks you to pull a tree stump out of the garden.", 0.8],
+ ["5b", "You look at the stump, you look at his truck,", 0.18],
+ ["5c", "and you use the winch, exactly the way he taught you.", 0.1],
+ ["5d", "Pull the pin, hook it, turn.", 0.18],
+ ["5e", "Not strong. But smart.", 1.4],
+ ["6a", "That's two hundred and thirteen tests in fifteen years, and you've failed every single one.", 0.6],
+ ["7a", "Then one night, he isn't there to say goodnight.", 0.75],
+ ["7b", "And in the morning, the door of the fridge comes off in your hand.", 0.55]
 ]
