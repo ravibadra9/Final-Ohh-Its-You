@@ -4,7 +4,7 @@
 
 **What If You Were INVISIBLE For ONE DAY?**
 
-Backups for "Test & compare": "You Were INVISIBLE For One Day... And Heard EVERYTHING" and "What If You Became INVISIBLE And Followed Your GIRLFRIEND?"
+vidIQ title score 96. For "Test & compare": "What If You Were INVISIBLE For One Day And Heard EVERYTHING?" (98) and "What If You Were INVISIBLE And Caught Your GIRLFRIEND Cheating?" (98). The scores are too close to call a winner; only a real test can.
 
 ## Thumbnails (drawn by ChatGPT's image model from our own 3D frames)
 
@@ -44,9 +44,9 @@ An original 3D animated story by Oops, That's You!
 
 #whatif #invisible #animatedstory
 
-## Tags (391 characters, YouTube allows 500)
+## Tags (421 characters, YouTube allows 500)
 
-what if, what if you were invisible, what if you could turn invisible, what if you became invisible, invisible for a day, invisible, invisibility, invisible man, what if animation, animated what if, what if story, what if stories, animated story, animated stories, story animation, 3d animation, funny animation, cheating girlfriend story, family secrets, second person story, oops thats you
+what if, what if you were invisible, what if you could turn invisible, what if you became invisible, what if you were invisible for a day, invisible for a day, invisible, invisibility, invisible man, what if animation, animated what if, what if story, what if stories, animated story, animated stories, story animation, storytime animation, 3d animation, funny animation, superpower story, oops thats you, oops that's you
 
 ## Pinned comment
 
