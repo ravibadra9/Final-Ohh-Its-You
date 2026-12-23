@@ -29,7 +29,7 @@ shot(T('2c')-.10,'up to his teeth','pitch',(t,u)=>{const k=ss(.05,.85,u);side({t
 shot(T('d2')-.15,'a very normal goal','pitch',(t,u)=>{side({t,d:{open:1,lid:.1,bh:.7,ba:-.7,lx:-.3,ly:.1}});you.g.visible=false;on(dad,{d:1.55,a:-.2,push:-.1},u)},{ap:.026});
 shot(T('2d')-.35,'remember that','pitch',(t,u)=>{side({t,y:{lid:.42,lx:.3,ly:.35,bh:-.1,mouth:'flat',open:blink(t,T('2d')+.2)}});dad.g.visible=false;on(you,{d:1.7,a:-.25,push:-.35},u)},{ap:.024,s:2.2});
 // ---- outside the story: one inch per subscriber
-const J=ST.joke;shot(T('d3',.42),'he goes up','joke',(t,u)=>{jd({lid:.05,bh:.6,lx:.2,t,r:.15});dad.arm(1,-.13,.72,.36,0,.9,0,.6);dad.arm(0,.22,1.18+.10*u,.36,0,0,0,.95,.9);put(you,-.45,0,.1,-.25,{lid:.45,lx:-.6,bl:.6,open:blink(t,T('d3',.7))});you.head.rotation.y=-.2;J.B.position.y=1.05;J.cur.visible=false;two(dad,you,{d:3.1,push:.2,y:-.1},u)},{ap:0});const q0=T('y3')-.20,q1=T('y3',1)+.1;
+const J=ST.joke;shot(T('d3',.42),'he goes up','joke',(t,u)=>{jd({lid:.05,bh:.6,lx:.2,t,r:.15});dad.arm(1,-.13,.72,.36,0,.9,0,.6);dad.arm(0,.40,1.00+.12*u,.26,0,0,0,.95,.9);put(you,-.45,0,.1,-.25,{lid:.45,lx:-.6,bl:.6,open:blink(t,T('d3',.7))});you.head.rotation.y=-.2;J.B.position.y=1.05;J.cur.visible=false;two(dad,you,{d:3.1,push:.2,y:-.1},u)},{ap:0});const q0=T('y3')-.20,q1=T('y3',1)+.1;
 const cl=[];{let q=q0+.1,g=.62;while(q<q1-.1){cl.push(q);q+=g;g=Math.max(.10,g*.80)}}
 const press=t=>{const l=[...cl].reverse().find(q=>t>=q)??-9,z=Math.exp(-13*Math.max(0,t-l));J.btn.position.z=.16-.12*z;J.B.scale.setScalar(1-.03*z);const x=1.95,y=.92;J.cur.position.set(x,y,.62-.10*z);J.cur.visible=true;return z};
 const up=t=>{let n=0;for(const q of cl)if(t>=q)n+=back(0,.12,t-q);return Math.min(1.42,1.42*n/cl.length)};
