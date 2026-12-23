@@ -17,7 +17,9 @@ def go(a):
         if i or not d.get('is_model_maintenance'):break
     if not i:return k,n,m,'not started',r.status_code,{x:str(y)[:200] for x,y in d.items()}
     while time.time()-t0<280:
-        time.sleep(5);s=requests.post(B+'/api/check-image-job',headers=H,json={'log_id':i},timeout=40).json()
+        time.sleep(5)
+        try:s=requests.post(B+'/api/check-image-job',headers=H,json={'log_id':i},timeout=40).json()
+        except (requests.RequestException,ValueError):continue  # one bad answer is not a failed picture
         if s.get('status')=='ready':
             q=Image.open(io.BytesIO(requests.get(requests.compat.urljoin(B,s['urls'][0]),timeout=90).content)).convert('RGB');f=os.path.join(O,f'{k}{n}.png');q.save(f);return k,n,m,'ok',q.size,f'{time.time()-t0:.0f} s','images left: '+str(s.get('image_remaining'))
         if s.get('status')=='failed':return k,n,m,'failed',{x:str(y)[:200] for x,y in s.items()}

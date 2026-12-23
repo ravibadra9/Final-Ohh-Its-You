@@ -1,0 +1,10 @@
+import kit from './kit.js';
+export default c=>{const {V,clamp,lerp,ss,eo,back,C,ST,F,S,T,L,face,put,reach,prop,carry,grip,blade,A,sit,tint,on,two,cm,shot,P,horse,door,post,fin,setMB,W,G,box,cyl,ball,tube}=kit(c);
+// Three bases for ChatGPT, each a moment of the film: the kiss, the father, the six of them.
+Object.defineProperty(fin.uniforms.wo,'value',{get:()=>0,set(){}});
+const {you,rosa,isolde,zib,cleo,agatha,max,don,tonys}=C;const o={ap:.002,still:1,sat:1.25,vg:.12,h:1.7,s:2.4};
+const shock=(p,x={})=>face(p,{open:1.3,white:1,lx:.1,bh:1.2,ba:-.5,mouth:'open',mo:.55,mw:.55,sweat:.4,...x});
+shot(0,'the kiss','flat',()=>{F.mphoto.visible=true;F.mphoto.position.set(2.72,1.86,-2.37);put(you,1.36,0,-.2,.12);shock(you,{lx:.55});for(const i of[0,1])you.arm(i,(i?-1:1)*.38,.98,.18,0,0,0,.05);put(rosa,2.02,0,-.02,-.92,{open:.02,bh:.5,mouth:'tiny'});rosa.glasses(1);rosa.body.rotation.x=.16;rosa.head.rotation.x=.05;reach(rosa,1,1.70,1.0,.12,{c:.2});cm(1.80,1.52,2.35,1.82,1.42,-.4,37)},o);
+shot(1.5,'the father','flat',()=>{F.mphoto.visible=false;door(.95);put(you,.38,0,.75,.05);shock(you,{lx:-.5,ly:-.4});for(const i of[0,1])you.arm(i,(i?-1:1)*.30,.86,.24,0,0,0,.05);put(rosa,1.12,0,.72,-.45,{lid:.1,bh:.4,mouth:'smile',lx:-.3});rosa.glasses(0);reach(rosa,1,.72,.86,.92,{c:.4});put(don,-.72,.10,-.05,.42,{lid:.35,ba:.9,mouth:'flat',lx:.3});don.arm(0,.22,1.02,.46,0,-.9,0,.95,.9);tonys.forEach((p,i)=>put(p,-1.5+i*.72,.12,-1.35-.15*(i%2),.05*(2-i),{lid:.38,ba:.8,mouth:'flat'}));cm(.15,1.50,3.9,.12,1.42,-.3,38)},o);
+shot(3,'the six','joke',()=>{ST.joke.children.forEach((q,i)=>q.visible=i<2);put(you,0,0,1.0,0);shock(you);for(const i of[0,1])you.arm(i,(i?-1:1)*.40,1.08,.16,0,0,0,.05);const g=[[rosa,-2.35,.05,.35],[isolde,-1.62,-.25,.25],[zib,-.86,-.55,.12],[agatha,.86,-.55,-.12],[cleo,1.62,-.25,-.25],[max,2.35,.05,-.35]];g.forEach(([p,x,z,r])=>put(p,x,.18,z,r,{open:1.05,lid:.08,bh:.35,mouth:'smile',lx:-x*.2}));rosa.glasses(1);max.sling();A.wave(isolde,0,.4);A.wave(zib,1,.4);horse(-1.95,.1,-1.6,.2,{t:0,lid:.45,lx:.3});cm(0,1.55,4.6,0,1.42,-.3,39)},{...o,h:1.6,s:1.9});
+return S};

@@ -1,0 +1,37 @@
+{
+ "common": "CHARACTERS: The attached pictures show the characters of my own animated series, use only their identity: the HERO is a 24 year old man, completely bald round white head, tan bandage on his cheek, ORANGE hoodie with white strings. All women are adults in their late twenties.\nART STYLE: glossy modern cartoon thumbnail art, thick clean black outlines, smooth cel shading with shiny highlights, big expressive eyes with eyelashes, glowing coloured rim light, saturated colours, soft purple evening background that is simple and dark, so the two faces pop.\nFRAMING: extreme close-up, only heads and shoulders are visible, the two faces fill the whole picture and almost touch nose to nose.\nRULES: sweet, funny and innocent romantic comedy, family friendly. Everybody stands and is fully dressed with high closed collars. No bed, no school clothes, no skin below the neck, nothing suggestive. 16:9, works at phone size. No text except what is written above, no logo, no watermark, no arrows. Bottom right corner empty. Original design, do not copy any other channel.",
+ "V1": {
+  "refs": [
+   "base/0.jpg"
+  ],
+  "prompt": "RIGHT: ROSA, long wavy shiny dark hair, sunglasses pushed up on her head, elegant red coat buttoned up to the neck, leans in very close with a confident teasing smirk and half-closed eyes, light blush, one finger pulling playfully on the string of his hoodie. LEFT: the HERO, pushed back against the wall, frozen: one huge round eye and one half-closed eye staring at her, open wavy mouth, strong red blush, one big sweat drop. A thick red double exclamation mark \"!!\" with a white outline above his head, small shock lines beside him. Three glossy pink hearts float around her. Warm wall lamp glow at the top left."
+ },
+ "V2": {
+  "refs": [
+   "base/2.jpg",
+   "base/0.jpg"
+  ],
+  "prompt": "RIGHT: PRINCESS ISOLDE, very long shiny golden wavy hair, golden crown with jewels, green medieval gown with a high golden collar, leans in very close with a happy bold grin and sparkling eyes, light blush, holds his cheek with one hand. A brown horse pushes its big face in from the right edge behind her and stares at him too, bored. LEFT: the HERO, pushed back against the wall, frozen: one huge round eye and one half-closed eye staring at her, open wavy mouth, strong red blush, one big sweat drop. A thick red double exclamation mark \"!!\" with a white outline above his head, small shock lines beside him. Three glossy pink hearts float around her."
+ },
+ "V3": {
+  "refs": [
+   "base/2.jpg",
+   "base/0.jpg"
+  ],
+  "prompt": "RIGHT: ZIB, a cute alien woman with lilac skin, shiny turquoise ponytail, two antennas with glowing yellow balls that bend toward him in the shape of a heart, brown pilot jacket closed to the neck, leans in very close with a big curious smile, huge sparkling eyes, light blush, touches the tip of his nose with one finger, a small spark there. LEFT: the HERO, pushed back against the wall, frozen: one huge round eye and one half-closed eye staring at her, open wavy mouth, strong red blush, one big sweat drop. A thick red double exclamation mark \"!!\" with a white outline above his head, small shock lines beside him. Three glossy pink hearts float around her. Purple night with a few stars."
+ },
+ "V4": {
+  "refs": [
+   "base/0.jpg",
+   "base/1.jpg"
+  ],
+  "prompt": "RIGHT: ROSA, long wavy shiny dark hair, sunglasses pushed up on her head, elegant red coat buttoned up to the neck, leans in very close with a loving smile and closed eyes, about to kiss his cheek. LEFT: the HERO, pushed back against the wall, frozen: one huge round eye and one half-closed eye staring at her, open wavy mouth, strong red blush, one big sweat drop. A thick red double exclamation mark \"!!\" with a white outline above his head, small shock lines beside him. BEHIND THEM in the dark purple background, huge and glowing with red rim light, her furious FATHER with slicked grey hair, thick grey moustache and a black suit, arms crossed, staring down at the hero. Two pink hearts near her, one of them is broken near the father."
+ },
+ "V5": {
+  "refs": [
+   "base/2.jpg",
+   "base/0.jpg"
+  ],
+  "prompt": "CENTRE: the HERO, pushed back against the wall, frozen: one huge round eye and one half-closed eye staring at her, open wavy mouth, strong red blush, one big sweat drop. A thick red double exclamation mark \"!!\" with a white outline above his head, small shock lines beside him. On his LEFT side ROSA (long dark wavy hair, sunglasses on her head, red coat buttoned up) and on his RIGHT side PRINCESS ISOLDE (long golden hair, crown, green gown with a high collar) both press their cheeks against his cheeks and glare at each other with jealous smirks, a small lightning spark between their eyes above his head. From the top the lilac-skinned alien woman ZIB with turquoise hair and two antennas looks down upside down and smiles. Pink hearts around them. Text at the bottom left on a red tag with a white outline: \"DAY 3\"."
+ }
+}

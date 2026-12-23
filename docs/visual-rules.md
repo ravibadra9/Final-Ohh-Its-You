@@ -44,3 +44,10 @@ No empty walls. Every prop should hint at the family: height chart, drawings wit
 - Lips: copy `lips()` from the template. It follows the loudness of the recorded line.
 - Close-ups burn out easily in the kitchen: use `h:1.5,s:2.2`.
 - New shapes: `mesh(nets(sdf,...))` for soft forms, `box` and `cyl` for the rest. Outlines are automatic.
+
+## Thumbnails that people click (checked 23 Dec 2026)
+
+- Eight thumbnails of what-if and romance videos that beat their own channels: one big moment, two faces that almost touch, a clear emotion (blush, shock), at most one to three words, dark simple background with glowing light. Three small panels are weaker.
+- The girlfriend video went live with a blue-hoodie hero, a bed and girls who are not in the film: 3.3% clicks from 900 impressions, average view 0:56. Too little data to prove the cause, but a thumbnail must show our own characters.
+- vidIQ gave that same picture 97 of 100, so its score does not predict clicks.
+- The user likes the glossy close-up style (`episodes/02-new-girlfriend-every-morning/thumbnail-ctr/gpt-variations.json`). Keep it innocent: adults, fully dressed, heads and shoulders only, no bed, no school clothes.

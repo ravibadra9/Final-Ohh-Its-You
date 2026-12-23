@@ -1,0 +1,24 @@
+{
+ "common": "STYLE AND CHARACTERS: The attached pictures come from my own 3D animated YouTube series. Keep the characters recognisable from them: rounded toy-like adults with big smooth heads, thin dark navy outlines, soft toon shading. The hero is a 24 year old man, completely bald round white head, tan bandage on the cheek, ORANGE hoodie with white strings (never blue). Same 3D film look, but finished like a top YouTube thumbnail: strong light and rim light, very big faces, strong emotion, rich clean colours, depth, simple background.\nRULES: 16:9, must work at phone size. Write only the words given above, spelled exactly, in huge very thick capital letters with a thick dark outline. No other text, no logo, no watermark, no arrows, no play button. Bottom right corner free of text. Everybody is an adult and fully dressed in everyday or costume clothes, family friendly, sweet and funny, nothing suggestive, no bed. Do not copy any other channel's characters.",
+ "A": {
+  "refs": [
+   "base/0.jpg",
+   "base/1.jpg"
+  ],
+  "prompt": "One big romantic comedy moment at the front door in the morning, close-up, two faces fill most of the picture. On the right the young woman ROSA from the picture: long wavy dark hair, elegant red coat, sunglasses pushed up on her head, small confident smile, blush, eyes closed, gives the hero a quick kiss on the cheek and holds his arm as if they had been together for years. On the left the hero, face to the camera, frozen in total shock: huge round eyes looking at her, mouth open, bright red blush, sweat drops, both hands up: he has never seen her before. A few small pink hearts near her, none near him. Behind them, clear and easy to see on the wall between them, a big framed wedding-style photo of exactly these two people smiling together. Bright turquoise wall, open orange front door with morning sun. Text at the top left: \"WHO IS SHE?!\" in yellow."
+ },
+ "B": {
+  "refs": [
+   "base/1.jpg",
+   "base/0.jpg"
+  ],
+  "prompt": "Funny moment: the hero meets the father. In the middle front the hero, very big, terrified smile, huge eyes, sweat, hands up. On the right the young woman ROSA from the picture: long wavy dark hair, elegant red coat, sunglasses pushed up on her head, small confident smile, blush happily hugs his arm. Behind the hero, enormous and threatening, filling the top left of the picture and leaning over him, her FATHER: a very wide man, slicked white-grey hair, thick grey moustache, black suit with a gold collar, angry narrow eyes, one hand on the hero's shoulder, in the other hand a tiny open ring box held in front of the hero's face. Behind them in the open door six identical big sons in black hats with the same black moustache stare at the hero. Warm light, dark door, strong contrast. Text at the top right: \"MARRY HER!\" in white with one red underline."
+ },
+ "C": {
+  "refs": [
+   "base/2.jpg",
+   "base/0.jpg"
+  ],
+  "prompt": "One man, six girlfriends. In the centre front the hero, very big, sitting on a chair, hands on his knees, embarrassed, blushing, huge eyes, sweat, looking straight at us. Around him in a half circle, close and big, six very different adult women lean toward him and smile, each clearly different in colour: 1 Rosa, long dark hair, red coat, sunglasses on her head. 2 a medieval princess, golden hair, crown, green gown, a brown horse looks over her shoulder. 3 an alien pilot with lilac skin, two antennas with yellow balls, turquoise ponytail, brown pilot jacket. 4 a see-through pale violet ghost lady in an old lace dress with her hair in a bun. 5 a cool thief with short black hair and a black turtleneck. 6 a stuntwoman with an orange ponytail, blue racing suit and one arm in a white sling. Clean bright yellow studio background with a soft light behind the hero. Text at the top centre: \"1 GUY  6 GIRLFRIENDS\", the first part on a blue tag, the second part on a pink tag, a small heart between them."
+ }
+}

@@ -14,3 +14,5 @@ shots.json
 *.key
 music-*.wav
 episodes/*/thumbnail/gpt/
+episodes/*/thumbnail-ctr/gpt/
+episodes/*/thumbnail-ctr/base/
