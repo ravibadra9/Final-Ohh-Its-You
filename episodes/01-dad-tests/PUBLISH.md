@@ -8,7 +8,7 @@
 
 `THUMBNAIL-FINAL.jpg`: "YOU'RE NORMAL!" and "1 MISSED CALL". Drawn by ChatGPT's image model from our own 3D scene (`thumbnail/`, `tools/gpt_thumb.py`).
 
-**Stronger set, one big moment each (`thumbnails-gpt/`):** 1 "SHHH!" says the word "hiding" without reading the title and is the recommended one, 2 top secret notebook, 3 floating like a balloon, 4 flying with Dad, 5 fridge door. Suggested test: 1, 2 and 3.
+**Best set (`thumbnails-gpt/` 6 to 10):** 6 the "NORMAL" sticker on a glowing face (recommended), 7 "OOPS!", 8 "4 DAYS OLD", 9 "IS THAT A TAIL?!", 10 "I'M LATE". Suggested test: 6, 9 and 10. The user found 1 to 5 of that folder boring.
 
 Two more pairs for "Test & compare": `THUMBNAIL-GPT-A.jpg` with "What If Your DAD Was Secretly Testing Your SUPERPOWERS Since Birth?" (94) and `THUMBNAIL-GPT-C.jpg` with "What If Everything Your DAD Called You CAME TRUE?" (94, but it gives the secret away).
 

@@ -1,0 +1,38 @@
+{
+ "common": "CHARACTERS: The attached pictures show the characters of my own animated series, use only their identity. The HERO: a boy of fifteen, completely bald round white head, tan bandage on his cheek, ORANGE hoodie with white strings and purple tips, navy trousers. DAD: messy grey hair, thick grey moustache, round navy glasses, brown jacket with crossed dark collar, a pencil behind his ear.\nART STYLE: glossy modern cartoon thumbnail art, thick clean black outlines, smooth cel shading with shiny highlights, very big expressive eyes, glowing coloured rim light, saturated colours, a simple background with few objects so the main thing pops.\nRULES: funny and warm family adventure, family friendly, nobody is hurt. Very big faces, one clear moment that is understood in one second at phone size. 16:9. No text except what is written above, spelled exactly, in huge very thick letters with an outline. No logo, no watermark, no arrows. Bottom right corner empty. Original design, do not copy any other channel.",
+ "N1": {
+  "refs": [
+   "../THUMBNAIL-FINAL.jpg",
+   "../THUMBNAIL-GPT-A.jpg"
+  ],
+  "prompt": "One gigantic face fills almost the whole picture: the HERO, front view, extreme close-up. He is bored, but his power breaks out: his eyes glow bright gold like headlights, golden light cracks run over his round white head like lightning, golden sparks and energy fly to all sides, his hoodie strings float upward. A big hand of DAD comes in from the right edge and nervously slaps a white paper sticker on his forehead, crooked, held with tape, with thick black hand-written letters: \"NORMAL\". At the right edge we see half of DAD's face, sweating, with a fake smile. Background: strong bright turquoise with light rays from behind the head."
+ },
+ "N2": {
+  "refs": [
+   "../THUMBNAIL-FINAL.jpg",
+   "../THUMBNAIL-GPT-A.jpg"
+  ],
+  "prompt": "Bright sunny football pitch, funny action, low camera. FRONT LEFT, very big: the HERO, totally bored with half-closed eyes, one hand in the hoodie pocket, his foot still raised after a tiny kick. There is exactly ONE football in the picture: it is far away from his foot, in the gloves of the goalkeeper. A long glowing orange comet trail goes from the shoe of the HERO across the grass to that football. RIGHT, big: the goalkeeper in a purple shirt with big green gloves and yellow hair hugs the glowing football against his belly and sails backwards through a big hole in the goal net, pieces of net around him, eyes like plates, mouth wide open, one boot flying off. In the stands behind, small, the grey-haired DAD holds his head. Huge yellow text with a black outline at the top centre: \"OOPS!\" Blue sky, green grass, white speed lines."
+ },
+ "N3": {
+  "refs": [
+   "../THUMBNAIL-GPT-C.jpg",
+   "../THUMBNAIL-GPT-A.jpg"
+  ],
+  "prompt": "Sunny bright yellow nursery. CENTRE, very big: a tiny BABY (white round head, one dark tuft of hair, completely bored half-closed eyes, blue pacifier in the mouth, wrapped in an orange blanket with only his two tiny arms free) holds HALF of a big broken wooden crib above his head with ONE tiny hand, as if it weighed nothing. The other half of the crib lies broken beside him, wood splinters fly, cracks in the floor under him. RIGHT, big: the young DAD (dark hair, no glasses, no moustache, brown jacket with crossed dark collar) jumps back in shock, huge eyes, jaw dropped, his milk bottle flies out of his hand and splashes. Red tag with white text at the bottom left: \"4 DAYS OLD\"."
+ },
+ "N4": {
+  "refs": [
+   "../THUMBNAIL-FINAL.jpg",
+   "../THUMBNAIL-GPT-A.jpg"
+  ],
+  "prompt": "A mystery in a photo. FRONT CENTRE, very big: two hands hold an old family photo toward us. In the photo a small smiling bald toddler in an orange shirt stands on a sunny beach. A HUGE thumb presses on the photo and tries to cover something, but behind the thumb a long curly brown monkey tail that belongs to the toddler sticks out clearly on both sides, glowing a little. Behind the photo on the left, very big face: the HERO leans in and stares at it, one eye huge, one eyebrow up, mouth open. On the right, very big face: DAD, owner of the thumb, looks away and whistles innocently, covered in sweat. Huge yellow text with a black outline at the top: \"IS THAT A TAIL?!\" Bright orange and pink background with rays."
+ },
+ "N5": {
+  "refs": [
+   "../THUMBNAIL-FINAL.jpg",
+   "../THUMBNAIL-GPT-A.jpg"
+  ],
+  "prompt": "Funny speed. A bright morning street, camera low and close, extreme speed blur. FRONT RIGHT, very big, running toward us: the HERO, completely bored half-closed eyes, a slice of toast in his mouth, only socks on his feet, shoes in one hand, blue and orange fire comes out from under his feet, the asphalt burns behind him in two lines. Right behind him on the LEFT he has just overtaken a big yellow school bus, all its windows and mirrors shake, the grey-haired bus driver with a blue cap and a moustache presses his face and both hands against the windscreen, eyes popping out, screaming. A parking meter and papers fly through the air. Huge white text with a red outline at the top left: \"I'M LATE\". Blue sky, orange sunlight."
+ }
+}

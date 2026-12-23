@@ -12,9 +12,12 @@ def ref(f):
     im=Image.open(os.path.join(D,f)).convert('RGB');im.thumbnail((1280,720));b=io.BytesIO();im.save(b,'JPEG',quality=90);return 'data:image/jpeg;base64,'+base64.b64encode(b.getvalue()).decode()
 def go(a):
     k,n=a;t0=time.time()
-    for m in('gpt-image-2-6','gpt-image-2-5','gpt-image-2'):  # newest first, the next one if it is down for maintenance
-        r=requests.post(B+'/api/generate-deepai',headers=H,json=dict(prompt=J[k]['prompt']+'\n\n'+J['common'],style_id=m,aspect_ratio='16:9',upscale_4x=False,reference_images=[ref(f) for f in J[k]['refs']]),timeout=90);d=r.json() if 'json' in r.headers.get('content-type','') else {};i=d.get('log_id')
-        if i or not d.get('is_model_maintenance'):break
+    for w in range(6):  # the server is sometimes down for a minute (502)
+        for m in('gpt-image-2-6','gpt-image-2-5','gpt-image-2'):  # newest first, the next one if it is down for maintenance
+            r=requests.post(B+'/api/generate-deepai',headers=H,json=dict(prompt=J[k]['prompt']+'\n\n'+J['common'],style_id=m,aspect_ratio='16:9',upscale_4x=False,reference_images=[ref(f) for f in J[k]['refs']]),timeout=90);d=r.json() if 'json' in r.headers.get('content-type','') else {};i=d.get('log_id')
+            if i or not d.get('is_model_maintenance'):break
+        if i or r.status_code<500 or d:break
+        time.sleep(15)
     if not i:return k,n,m,'not started',r.status_code,{x:str(y)[:200] for x,y in d.items()}
     while time.time()-t0<280:
         time.sleep(5)

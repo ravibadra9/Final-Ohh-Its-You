@@ -51,3 +51,4 @@ No empty walls. Every prop should hint at the family: height chart, drawings wit
 - The girlfriend video went live with a blue-hoodie hero, a bed and girls who are not in the film: 3.3% clicks from 900 impressions, average view 0:56. Too little data to prove the cause, but a thumbnail must show our own characters.
 - vidIQ gave that same picture 97 of 100, so its score does not predict clicks.
 - The user likes the glossy close-up style (`episodes/02-new-girlfriend-every-morning/thumbnail-ctr/gpt-variations.json`). Keep it innocent: adults, fully dressed, heads and shoulders only, no bed, no school clothes.
+- For the superpower video the user found five dark rooms with a frightened Dad boring ("mja ni aaya"). Give every picture of a set another colour, another place and one absurd thing to look at. The power must be visible.
