@@ -1,0 +1,24 @@
+{
+ "common": "STYLE AND CHARACTERS: The attached pictures come from my own 3D animated YouTube series. Keep the characters exactly as they are there: rounded toy-like people with big smooth white heads, thin dark navy outlines, soft toon shading, small bodies. The hero YOU is completely bald, has half-closed bored eyes, a small straight mouth, a tan bandage on the cheek and an orange hoodie with white strings. He is always calm. Dad wears a brown jacket with a crossed dark collar and has a pencil behind his ear. Make it look like the same 3D film, but finished like a top YouTube thumbnail: stronger light and rim light, more depth between people and background, richer clean colours, bigger faces, more expression on Dad.\nRULES: 16:9 YouTube thumbnail that works at phone size. Write only the words given above, spelled exactly, in very thick rounded capital letters. No other text, no logo, no watermark, no arrows, no circles, no play button. Keep the bottom right corner free of text. Clean background. Family friendly. Hands have three fingers and a thumb like in the attached pictures. Do not redesign the characters and do not make them look like any other channel.",
+ "A": {
+  "refs": [
+   "../THUMBNAIL.jpg",
+   "../THUMBNAIL-B.jpg"
+  ],
+  "prompt": "Redraw the first attached picture as a finished YouTube thumbnail with the same idea and the same split by one slanted white line. LEFT, a mint green nursery: young dad (dark hair, no glasses, no moustache), wide amazed eyes, holds a huge shiny red horseshoe magnet with silver tips over a bored baby wrapped tightly in an orange blanket (white round head, one dark tuft of hair). Label at the bottom of the left side: \"TEST 1: FAILED\" in white on a red tag. RIGHT, a bridge over the sea under a bright blue sky, fifteen years later: the bald boy in the orange hoodie, bored, stops a huge yellow school bus with one flat hand pressed on its front bumper, the bus is dented a little and tilts from the force. Behind him the older dad (grey hair, grey moustache, round navy glasses, yellow safety helmet) screams in shock, pages of his blue notebook fly through the air. Label at the bottom of the right side, not in the corner: \"15 YEARS LATER\" in white on an orange tag."
+ },
+ "B": {
+  "refs": [
+   "../THUMBNAIL-B.jpg",
+   "../THUMBNAIL.jpg"
+  ],
+  "prompt": "Redraw the first attached picture as a finished YouTube thumbnail with the same idea and the same split by one slanted white line. LEFT, a bedroom at night with a warm lamp: the older dad (grey messy hair, grey moustache, round navy glasses) sweats and gives a fake nervous smile while he hides a blue notebook behind his hand. White speech bubble: \"YOU'RE NORMAL!\" It must not cover his face. RIGHT, a sunny yellow kitchen the next morning: the bald boy in the orange hoodie, completely bored, holds the torn-off light blue fridge door up in one hand as if it were a sheet of paper. Behind him the open fridge without its door, and a tall fountain of water shooting out of the broken sink. Label near the bottom of the right side, not in the corner: \"1 MISSED CALL\" in white on a red tag."
+ },
+ "C": {
+  "refs": [
+   "../THUMBNAIL-C.jpg",
+   "../THUMBNAIL.jpg"
+  ],
+  "prompt": "Redraw the first attached picture as a finished YouTube thumbnail with the same idea, one picture without a split. An orange living room. The young dad (dark hair, no glasses, no moustache) stands on the left with empty raised hands, huge shocked eyes and an open mouth. White speech bubble at the top left: \"MY LITTLE ROCKET!\" It must not cover his face. On the right a completely bored baby (white round head, one dark tuft of hair, wrapped tightly in an orange blanket) shoots upward like a rocket, with a bright cartoon flame directly under the blanket and round white smoke clouds on the floor, toward a rough round hole in the ceiling with blue sky and sunlight in it. Pieces of the ceiling fly around. Strong feeling of speed. Label on the right side above the bottom corner: \"DAY 4\" in white on a red tag."
+ }
+}

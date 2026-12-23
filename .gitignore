@@ -13,3 +13,4 @@ shots.json
 .env
 *.key
 music-*.wav
+episodes/*/thumbnail/gpt/
