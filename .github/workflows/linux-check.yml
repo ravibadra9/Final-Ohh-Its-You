@@ -31,9 +31,9 @@ jobs:
           .venv/bin/python - <<'PY'
           import pty,os,time
           pid,fd=pty.fork()
-          if pid==0:os.execv('.venv/bin/python',['python','studio.py','key'])
+          if pid==0:os.execv('.venv/bin/python',['.venv/bin/python','studio.py','key'])
           time.sleep(3);os.write(fd,b'not-a-real-key\n');time.sleep(2);print(os.read(fd,4000).decode());os.waitpid(pid,0)
-          import studio;assert studio.getkey()=='not-a-real-key';print('key can be read back')
+          import sys;sys.path.insert(0,'.');import studio;assert studio.getkey()=='not-a-real-key';print('key can be read back')
           PY
           ls -la ~/.config/oops-thats-you/
       - uses: actions/upload-artifact@v4

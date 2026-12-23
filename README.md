@@ -2,6 +2,8 @@
 
 Topic do, 3D animated video lo. Is repo ko Claude Code me kholo aur bolo: **"video banao"**. Claude topic poochhega, phir script, voice, animation, sound aur final MP4 khud banayega.
 
+**AI agents (Claude Code, Muse AI, anyone): read [HANDOFF.md](HANDOFF.md) first and follow it. On Linux: `bash setup.sh`.**
+
 ## Naye PC par ek baar
 
 Pehle ye install hone chahiye: [Python 3.10+](https://www.python.org/downloads/), [Node.js](https://nodejs.org), [ffmpeg](https://ffmpeg.org/download.html), [Git](https://git-scm.com). Phir:

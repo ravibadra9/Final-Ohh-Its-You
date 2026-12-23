@@ -246,6 +246,13 @@ def _frames(a):
 def draft(a):
     p=part(a.part);o=P(p,'draft.mp4');film(p,480,26,o);n=rd(P(p,'timing.json'))['dur'];c=10;r=math.ceil(n*2/c);sh('ffmpeg','-v','error','-y','-i',o,'-vf',f'fps=2,scale=240:-1,tile={c}x{r}','-frames:v','1',P(p,'contact.png'));print('contact sheet ->',os.path.relpath(P(p,'contact.png'),ROOT));check(a)
 def render(a):p=part(a.part);film(p,a.width,16,P(p,'final.mp4'));check(a)
+def finish(a):
+    """Everything that is left of a film: renders the parts that have no Full HD picture yet, one after another, then joins them and adds the music."""
+    e=os.path.abspath(a.episode);v=[x for x in sorted(glob.glob(P(e,'[0-9]*'))) if os.path.isfile(P(x,'shots.js'))] or sys.exit('No parts in '+e)
+    for i,x in enumerate(v):
+        if os.path.exists(P(x,'final.mp4')) and not a.all:print(f'{i+1}/{len(v)} {os.path.basename(x)}: already there');continue
+        print(f'{i+1}/{len(v)} {os.path.basename(x)} ({100*i//len(v)}% done)',flush=True);film(x,a.width,16,P(x,'final.mp4'))
+    join(a)
 def speed(a):
     """How long would a film take on this computer? Draws a few real frames and says which graphics it found."""
     p=P(ROOT,'episodes','04-invisible-one-day','04-cafe')
@@ -284,6 +291,7 @@ if __name__=='__main__':
         x=s.add_parser(n);x.add_argument('part');x.set_defaults(f=f)
         if n=='render':x.add_argument('--width',type=int,default=1920)
     s.add_parser('speed').set_defaults(f=speed)
+    x=s.add_parser('finish');x.add_argument('episode');x.add_argument('--width',type=int,default=1920);x.add_argument('--all',action='store_true');x.set_defaults(f=finish)
     x=s.add_parser('join');x.add_argument('episode');x.set_defaults(f=join)
     x=s.add_parser('_frames');x.add_argument('part');x.add_argument('w',type=int);x.add_argument('a',type=int);x.add_argument('b',type=int);x.set_defaults(f=_frames)
     a=ap.parse_args();a.f(a)
