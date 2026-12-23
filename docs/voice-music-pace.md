@@ -32,9 +32,17 @@ v4 par chalne wali jaanchi hui awaazein: Will, Chris, Eric, Callum, Charlie, Bri
 **Poori video ka dhaancha**
 - **Har 20-40 second mein nayi jagah ya naya kaam.** Speed: stadium, bathroom, bus, police, train, dodgeball, ping-pong, pizza, concert.
 - **Har mini kahani 3 kadam:** mushkil, power ka use, ulta joke. Joke hamesha aakhri line par.
-- **Chhoti cheez baad mein badi banti hai.** Speed: cycle ki ghanti ke do tap, restaurant ka shortcut, "escargot" naam. Grandma: baalti, chammach, chai.
+- **Chhoti cheez baad mein badi banti hai.** Speed: cycle ki ghanti ke do tap, restaurant ka shortcut, "escargot" naam.
+- **Grandma ka beej-phal jaal (29M ki asli wajah shayad yahi):**
+  - Kuen ki rassi mein "do chhote jhatke" (1:35, joke lagta hai) -> cable car bachate waqt wahi do jhatke, dadi peeche khadi hai (17:20) -> aakhri line mein phir wahi jhatke, par dadi saamne baithi hai (19:41).
+  - Soup ke 8 katore bina giraye rokna (4:15) -> 30 logon ki jhoolti cabin ko dheere rokna (16:41).
+  - Ande naram haath se pakadna (2:46) -> aakhri jhatka naram karna (16:52).
+  - Chammach "aankh ke kone se" dekhna (2:33) -> dodgeball, phir race.
+  - Dadi ka ungli pakadna aur ghadi dekhna (0:08) -> aakhir mein wahi ungli, par ghadi nahi dekhti (19:16).
+- **Raaz beech mein khulta hai, ant mein nahi:** 10:19 se 11:41 par taraazu 250, 500, 1000 kg dikhata hai aur dadi ki cave milti hai. Uske baad kahani "raaz kya hai" se "ye taakat kis kaam ki" ban jaati hai.
+- **Jeet chhodna:** dono mein hero jeet ke paas hai aur kisi ke liye mud jaata hai (Grandma 16:16, Speed 11:02).
 - **Numbers badhte hain:** 500, 1500, 5000, 15000, 20000, phir ulta 10. Climax sabse chhote number par hota hai.
-- **Dil ka dhaaga:** Speed mein chhoti behen, Grandma mein dadi. Power us rishte ko chot pahunchati hai, phir apni mehnat use bachati hai.
+- **Dil ka dhaaga:** Speed mein chhoti behen, Grandma mein dadi. Speed mein power us rishte ko chot pahunchati hai, phir apni mehnat use bachati hai.
 - **Bahut dialogue.** Har mini kahani mein kam se kam ek doosra kirdaar bolta hai, 3-8 shabd ki line.
 - **Baat commentator jaisi hai:** hero ke kaam par halki chutki, kabhi bhashan nahi.
 - Viewer ka sawaal kahani ke andar: Speed 1:39 (kaunsi speed chunoge), Grandma 2:05 (subscribe se baalti bhaari).
