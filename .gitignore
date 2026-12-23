@@ -12,3 +12,4 @@ mix.wav
 shots.json
 .env
 *.key
+music-*.wav

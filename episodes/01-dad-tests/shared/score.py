@@ -1,0 +1,24 @@
+# The music plan of episode 01: from this shot on, this mood. None = silence, and silence is part of the score.
+# Dad's theme is a lullaby. It is hinted at in the hook, whistled on the beach and only complete in "nothing special".
+C=dict(cut=1)
+CUES=[
+('00','baby pov','play',C),('00','clang',None),('00','note: not magnetic','play'),('00','relief: nursery','theme',dict(bpm=84,strings=1)),('00','through the wall: 3 to 7 years','play',dict(cut=1)),('00','his eyes',None),
+('00','note: no laser eyes','play',dict(cut=1)),('00','not strong but smart',None),('00','test 0','run',dict(bpm=140)),('00','goodnight: an empty doorway','tender'),('00','morning: the fridge','sneak',C),('00','morning: comes off',None),
+('01','garage roof','play',C),('01','you jump',None),('01','straight down','play'),('01','your house','sneak'),('01','mimi','play',dict(bpm=100)),('01','bedtime','theme',dict(bpm=76)),('01','the airport','play',C),('01','announced',None,dict(dt=1.2)),
+('02','cup final','sport',dict(g=1)),('02','you hit it','sport',dict(bpm=132,g=1.5)),('02','you look for him','mist',C),('02','both hands',None),('02','did you see it','tender',dict(mel=0)),('02','up to his teeth',None),
+('02','quick test','play',dict(bpm=118)),('02','how many of you','run',dict(bpm=158,cut=1)),('02','normal kid',None),('02','and you','sneak',dict(bpm=100)),
+('03','gull bay','mist'),('03','into the truck','tender'),('03','eight oclock, alone',None),('03','the six words','theme',dict(v='mbox',bpm=66)),('03','nothing special','tender'),('03','the thumb over it',None),
+('04','an eye','sneak'),('04','you slept badly','sneak',dict(bpm=100,cut=1)),('04','holding the door',None),('04','you lean it','sneak',dict(bpm=100,cut=1)),('04','holding the tap',None),('04','very carefully','sneak',dict(bpm=100)),('04','the phone','play',C),('04','sand',None),('04','the night shift','tender'),('04','being normal','tender',dict(ch=('F','G','Am','Am'))),
+('05','you tell finn','play',dict(bpm=116,ch=('C','F','Am','G'))),('05','every conversation','sneak',dict(bpm=108)),('05','dash wants revenge','sport',C),('05','barely touch it',None),('05','through the net','run',C),('05','saved it',None),
+('05','youre late','run',dict(bpm=160,g=1,cut=1)),('05','no shoes',None),('05','go home','run',dict(bpm=168,g=1,cut=1)),('05','one of you or two',None),('05','the kite','play',C),('05','jump',None),('05','you get the kite','fly',dict(bpm=96)),('05','the flower bed',None),
+('05','im not normal','fly',dict(bpm=96)),('05','straight away','theme',dict(bpm=68)),
+('06','the lights go out','mist'),('06','fifteen notebooks',None),('06','he knew','tender'),('06','mom comes in','tender',dict(ch=('F','C','G','Am'))),('06','an old camera',None),('06','four days old','waltz',C),('06','bang',None),('06','he looks up','sneak',C),('06','exactly your size',None),
+('06','running camera','waltz',dict(bpm=190,fast=1,g=1)),('06','the laundry basket',None),('06','strong as a bull','play',dict(bpm=112,cut=1)),('06','you look at your trousers',None),('06','its only him','tender'),('06','keeping it asleep','theme',dict(bpm=70,strings=1)),('06','youre a star','mist',C),('06','a ball of fire',None),
+('06','he cried in the car','theme',dict(bpm=68,strings=1,start=4)),
+('07','the radio','mist'),('07','the bus on the bridge','storm'),('07','youre gone',None),('07','sixty kilometres','storm',dict(bpm=150)),('07','cracked in half','storm'),('07','one hand','swell',dict(cut=1)),('07','it stops',None),('07','he turns his head','mist',dict(pulse=1,cut=1)),('07','normal kid',None),
+('07','your legs fold','storm',dict(bpm=146)),('07','his truck',None),('07','eleven years old','theme',dict(v='mbox',bpm=80)),('07','pull the pin','hero',dict(g=1.5)),('07','over the sea',None),('07','one by one','theme',dict(bpm=84,strings=2)),('07','that was',None),
+('08','youre fifteen','mist'),('08','you jump',None),('08','falling','storm',dict(bpm=156,g=1)),('08','everything he swallowed','swell',dict(g=1,cut=1)),('08','he closes his eyes',None),('08','a hole in the storm','fly',dict(g=2.5)),('08','youre a st',None),('08','a very good striker','fly'),
+('08','you land',None),('08','says anything','uke'),('08','is that the parachute','uke',C),('08','i forgot',None),('08','you laugh','uke',dict(mel=1,bpm=108,g=1.5)),
+('09','a new fridge','uke',dict(bpm=104)),('09','in your doorway','theme',dict(bpm=66)),('09','you think about it','tender',dict(ch=('C','G','Am','F'))),('09','twenty two people','theme',dict(bpm=76,strings=2)),('09','the old one',None),('09','the edge of your bed','tender',dict(mel=0)),('09','goodnight',None),
+('09','nothing special','theme',dict(bpm=74,strings=2,g=2)),('09','he turns off your light','theme',dict(v='mbox',bpm=70)),('09','halfway down the hall','sneak',dict(bpm=84,cut=1)),('09','he stops',None),('09','end card','play',dict(bpm=112)),
+]

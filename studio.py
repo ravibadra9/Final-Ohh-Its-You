@@ -197,7 +197,9 @@ def check(a):
 def join(a):
     e=os.path.abspath(a.episode);v=[P(x,'final.mp4') for x in sorted(glob.glob(P(e,'[0-9]*'))) if os.path.isdir(x)];m=[x for x in v if not os.path.exists(x)]
     if m or not v:sys.exit('Not rendered yet: '+', '.join(os.path.relpath(x,ROOT) for x in m))
-    t=P(e,'join.txt');open(t,'w',encoding='utf8').write(''.join("file '"+x.replace(os.sep,'/').replace("'","'\\''")+"'\n" for x in v));o=P(e,'EPISODE.mp4');sh('ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',t,'-c','copy','-movflags','+faststart',o);os.remove(t);print(os.path.relpath(o,ROOT))
+    t=P(e,'join.txt');open(t,'w',encoding='utf8').write(''.join("file '"+x.replace(os.sep,'/').replace("'","'\\''")+"'\n" for x in v));o=P(e,'EPISODE.mp4');sh('ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',t,'-c','copy','-movflags','+faststart',o);os.remove(t)
+    if os.path.exists(P(e,'shared','score.py')):sh(sys.executable,P(ROOT,'tools','score.py'),e)  # background music for the whole film
+    print(os.path.relpath(o,ROOT))
 if __name__=='__main__':
     ap=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter);s=ap.add_subparsers(dest='c',required=True)
     s.add_parser('setup').set_defaults(f=setup);s.add_parser('key').set_defaults(f=key)
