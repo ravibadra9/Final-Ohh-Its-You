@@ -47,7 +47,8 @@ def drum(k):
     if k=='brush':t=tt(.16);x=sosfilt(butter(2,[1800,6500],'band',fs=SR,output='sos'),r.uniform(-1,1,len(t)));return edge(x*np.exp(-t*26),.004,.03)
 # ---------- harmony
 # One slow piece for the whole film. Every mood plays on the same beat and over the same eight chords, so any two of them can overlap without a clash.
-BEAT=60/78;BAR=4*BEAT
+_c=open(os.path.join(E,'shared','score.py'),encoding='utf8').read();_o=lambda k,d:float(m.group(1)) if (m:=re.search(rf'^{k}\s*=\s*(-?[0-9.]+)',_c,re.M)) else d  # an episode may set its own TEMPO and VOLUME
+BEAT=60/_o('TEMPO',78);BAR=4*BEAT
 CH=dict(C=(48,52,55),Am=(45,48,52),F=(41,45,48),G=(43,47,50))
 BRIGHT=['C','Am','F','G','C','Am','F','C'];DARK=['Am','Am','F','G','Am','Am','F','Am']
 # Dad's theme, a lullaby
@@ -83,6 +84,20 @@ def warm(c,full=0):  # Dad's lullaby on the piano
         for k,n,l in TH[j]:
             c.put(piano(n),t+k*BEAT+hum(),.36,.12)
             if full:c.put(bow(n,l*BEAT+.15,.14,2300),t+k*BEAT,.10,.2)
+def bounce(c):  # light feet: high pizzicato and little bells on the off-beat, almost no bass, no string bed, so the voice owns the middle
+    M={0:[(0,79),(1.5,83),(3,86)],1:[(.5,88),(2,83)],2:[(0,81),(1.5,84),(3,88)],3:[(.5,86),(2.5,83)],4:[(0,79),(1,83),(2,86),(3.5,91)],5:[(1,88),(2.5,84)],6:[(0,81),(1.5,86),(3,84)],7:[(0,84),(2,79)]}
+    for i,t in bars(c):
+        j=i%8;q=CH[BRIGHT[j]];v=(i//8)%3
+        for k in range(4):
+            c.put(pizz(q[0]+12 if k%2==0 else q[2]+12),t+k*BEAT+hum(),.30,-.2);c.put(pizz(q[1]+24),t+(k+.5)*BEAT+hum(),.24,.2);c.put(pizz(q[2]+24),t+(k+.5)*BEAT+hum(),.16,.3)
+            c.put(drum('shk'),t+(k+.5)*BEAT,.035,.4)
+        c.put(bass(q[0],.8),t,.20)
+        for k,n in M[j]:c.put((mbox if v!=1 else mar)(n),t+k*BEAT+hum(),.20,.25)
+def hush(c):  # one held note, a slow heartbeat, and a bell far away: for the moment the joke stops
+    for i,t in bars(c):
+        j=i%8;q=CH[DARK[j]];c.put(bow(q[0]+12,BAR+.5,1.1,800),t-.35,.12);c.put(bow(q[2]+12,BAR+.5,1.1,900),t-.35,.08,.2)
+        for k in(0,2):c.put(pizz(q[0]),t+k*BEAT+hum(),.26,-.1)
+        if j%2==0:c.put(mbox(q[1]+36),t+2.5*BEAT,.13,.4)
 def suspense(c):  # low strings, a quiet pulse, one piano note hanging in the air
     for i,t in bars(c):
         j=i%8;q=CH[DARK[j]];bed(c,q,t,.10,950);c.put(bow(q[0],BAR+.5,1.1,700),t-.35,.12)
@@ -117,7 +132,7 @@ for p,k,m,*o in CUES:
 short=[b[3] for a,b in zip(cues,cues[1:]) if b[0]-a[0]<15]
 if short:sys.exit('score: a mood needs at least 15 s before the next one: '+', '.join(short))
 ir=np.random.default_rng(5).normal(0,1,(2,int(1.8*SR)))*np.exp(-np.arange(int(1.8*SR))/SR*3.4);ir=np.array([lp(hp(q,250),3400) for q in ir]);ir/=np.sqrt((ir**2).sum(1,keepdims=True))
-LEVEL=-28.5  # LOCKED by the user on 23 Dec 2026, together with the slow single flow: do not raise it, do not go back to jumpy moods
+LEVEL=_o('VOLUME',-28.5)  # default LOCKED by the user on 23 Dec 2026, together with the slow single flow: do not raise it, do not go back to jumpy moods
 XF=6.0  # seconds in which the old mood leaves while the new one arrives
 for i,(t,m,o,name) in enumerate(cues):
     first,last=i==0,i==len(cues)-1;a=0 if first else t-XF/2;b=T if last else cues[i+1][0]+XF/2;g=o.pop('g',0);c=Cue(a,b);G[m](c,**o);x=c.b;k=int((b-a)*SR)

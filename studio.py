@@ -53,14 +53,16 @@ def newpart(a):
 # ---------- voice
 def scratch(line,out):
     """Free robot voice from the operating system, for timing only."""
-    t,who=line[1],line[3] if len(line)>3 else 'narrator'
+    t,who=re.sub(r'\[[^\]]*\]\s*','',line[1]),line[3] if len(line)>3 else 'narrator'
     if WIN:
         ps="Add-Type -AssemblyName System.Speech;$s=New-Object System.Speech.Synthesis.SpeechSynthesizer;$s.Rate=1;if($env:OW -eq 'mom'){try{$s.SelectVoiceByHints('Female')}catch{}};$s.SetOutputToWaveFile($env:OO);$s.Speak($env:OT);$s.Dispose()"
         sh('powershell','-NoProfile','-Command',ps,env={**os.environ,'OT':t,'OO':out,'OW':who})
     elif platform.system()=='Darwin':sh('say','-o',out,'--data-format=LEI16@48000',t)
     else:sh('espeak-ng','-w',out,t)
 def voice(a):
-    p=part(a.part);L=rd(P(p,'lines.json'));V=rd(P(ROOT,'config','voices.json'));os.makedirs(P(p,'voice'),exist_ok=True);os.makedirs(P(p,'scratch'),exist_ok=True);k=None if a.scratch else getkey()
+    p=part(a.part);L=rd(P(p,'lines.json'));V=rd(P(ROOT,'config','voices.json'));own=P(os.path.dirname(p),'shared','voices.json')  # an episode may bring its own cast of voices
+    if os.path.exists(own):V['voices'].update(rd(own))
+    os.makedirs(P(p,'voice'),exist_ok=True);os.makedirs(P(p,'scratch'),exist_ok=True);k=None if a.scratch else getkey()
     if not a.scratch and not k:print('No voice key on this PC. Using the robot voice for now. To fix: python studio.py key')
     def one(l):
         who=l[3] if len(l)>3 else 'narrator';v=V['voices'].get(who);out=P(p,'voice',l[0]+'.wav')
@@ -71,7 +73,7 @@ def voice(a):
             slow=v['provider'].endswith('v4')
             for i in range(9 if slow else 5):
                 try:
-                    r=requests.post(V['base']+'/api/tts',headers={'x-api-key':k},json=dict(provider=v['provider'],voice_id=v['voice_id'],model_id=v['model_id'],text=l[1],speed=1.0,stability=.5,similarity_boost=.75,style=0.0,speaker_boost=True),timeout=110)
+                    r=requests.post(V['base']+'/api/tts',headers={'x-api-key':k},json=dict(provider=v['provider'],voice_id=v['voice_id'],model_id=v['model_id'],text=l[1] if slow else re.sub(r'\[[^\]]*\]\s*','',l[1]),speed=v.get('speed',1.0),stability=v.get('stability',.5),similarity_boost=.75,style=v.get('style',0.0),speaker_boost=True),timeout=110)  # only v4 acts out [excited]; v3 reads the word aloud, so it never gets it
                     if r.status_code in(401,403):return l[0],'KEY REFUSED'
                     u=r.json().get('audio_url') if r.ok else None
                     if u and u.startswith('https://'):
@@ -84,9 +86,26 @@ def voice(a):
         s=P(p,'scratch',l[0]+'.wav')
         if not os.path.exists(s):scratch(l,s)
         return l[0],'ROBOT ('+why+')'
-    with ThreadPoolExecutor(2) as ex:
+    with ThreadPoolExecutor(4) as ex:
         for i,r in ex.map(one,L):print(f'{i:>5}  {r}',flush=True)
+    for l in L:
+        if os.path.exists(P(p,'voice',l[0]+'.wav')) or os.path.exists(P(p,'voice','raw',l[0]+'.wav')):tighten(p,l[0],V['voices'].get(l[3] if len(l)>3 else 'narrator'))
     timing(p)
+def tighten(p,i,v):
+    """v4 acts, but it also stops to breathe. With "tempo" set on a voice, holes inside a line are cut to "hole" seconds and the line runs that much faster at the same pitch. The untouched take stays in voice/raw."""
+    import numpy as np
+    if not v or not v.get('tempo'):return
+    o=P(p,'voice',i+'.wav');r=P(p,'voice','raw',i+'.wav')
+    if not os.path.exists(r):os.makedirs(os.path.dirname(r),exist_ok=True);shutil.move(o,r)
+    if os.path.exists(o) and os.path.getmtime(o)>=os.path.getmtime(r):return
+    a=pcm(r);H=480;n=len(a)//H;e=np.sqrt((a[:n*H].reshape(n,H)**2).mean(1));q=e<.045*e.max();keep=int(v.get('hole',.16)*100);out=[];k=0
+    while k<n:
+        j=k
+        while j<n and q[j]==q[k]:j+=1
+        x=a[k*H:j*H]
+        if q[k] and j-k>keep and k>0 and j<n:h=keep*H//2;f=np.linspace(1,0,h);x=np.concatenate([x[:h]*f,x[-h:]*f[::-1]])
+        out.append(x);k=j
+    subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar','48000','-ac','1','-i','-','-af',f"atempo={v['tempo']}",'-c:a','pcm_s16le',o],input=np.concatenate(out).astype(np.float32).tobytes(),check=True)
 LIBS=(('/api/elevenlabs-library','elevenlabs','eleven_v3'),('/api/elevenlabs-v4-library','elevenlabs_v4','eleven_v4'))  # the server ignores its search word, and the v4 list can be empty
 SAME=dict(old='elderly',elder='elderly',man='male',boy='male',woman='female',lady='female',girl='female',calm='sedate',confident='bold',italian='english-italian')
 def voices(a):
