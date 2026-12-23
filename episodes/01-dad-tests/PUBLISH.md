@@ -1,12 +1,17 @@
 # Publish pack: episode 01, Dad Tests
 
-## Title
+## Titles and thumbnails
 
-**What If Your DAD Was Secretly Testing Your SUPERPOWERS Since Birth?** (vidIQ title score 94 of 100, 23 Dec 2026)
+Three pairs for YouTube's own "Test & compare". Every picture is a moment of the film. All are 1920 x 1080 and made from the scene in `thumbnail/`.
 
-## Thumbnail
+| | Title | vidIQ title score, 23 Dec 2026 | Thumbnail |
+|---|---|---|---|
+| A | **What If Your DAD Was Secretly Testing Your SUPERPOWERS Since Birth?** | 94 | `THUMBNAIL.jpg`: test 1 failed, 15 years later |
+| B | What If Your DAD Was HIDING Your SUPERPOWERS From You? | 94 | `THUMBNAIL-B.jpg`: you're normal, 1 missed call |
+| C | What If Everything Your DAD Called You CAME TRUE? | 94 | `THUMBNAIL-C.jpg`: my little rocket, day 4 |
 
-`THUMBNAIL.jpg`, 1920 x 1080, made from two stills of the scene in `thumbnail/`. Both moments happen in the film: the magnet at 0:03 and the bus at 8:41.
+C gives away the secret of scene 7, so use it only as a test, not as the first choice.
+Brief for a second opinion or a redraw in ChatGPT: `CHATGPT-THUMBNAIL-BRIEF.md`.
 
 ## Description
 

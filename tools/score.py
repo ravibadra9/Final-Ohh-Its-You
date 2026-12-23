@@ -117,11 +117,12 @@ for p,k,m,*o in CUES:
 short=[b[3] for a,b in zip(cues,cues[1:]) if b[0]-a[0]<15]
 if short:sys.exit('score: a mood needs at least 15 s before the next one: '+', '.join(short))
 ir=np.random.default_rng(5).normal(0,1,(2,int(1.8*SR)))*np.exp(-np.arange(int(1.8*SR))/SR*3.4);ir=np.array([lp(hp(q,250),3400) for q in ir]);ir/=np.sqrt((ir**2).sum(1,keepdims=True))
+LEVEL=-28.5  # LOCKED by the user on 23 Dec 2026, together with the slow single flow: do not raise it, do not go back to jumpy moods
 XF=6.0  # seconds in which the old mood leaves while the new one arrives
 for i,(t,m,o,name) in enumerate(cues):
     first,last=i==0,i==len(cues)-1;a=0 if first else t-XF/2;b=T if last else cues[i+1][0]+XF/2;g=o.pop('g',0);c=Cue(a,b);G[m](c,**o);x=c.b;k=int((b-a)*SR)
     x=(x+.26*np.array([fftconvolve(q,r)[:x.shape[1]] for q,r in zip(x,ir)]))[:,:k]
-    e=np.sqrt(np.convolve((x**2).mean(0)[::48],np.ones(3000)/3000,'same'));x=x/np.median(e)*10**((-25.5+g)/20);x=np.tanh(x/.17)*.17
+    e=np.sqrt(np.convolve((x**2).mean(0)[::48],np.ones(3000)/3000,'same'));x=x/np.median(e)*10**((LEVEL+g)/20);x=np.tanh(x/.17)*.17
     f=np.ones(k);n=int((1.0 if first else XF)*SR);f[:n]*=np.sin(np.linspace(0,np.pi/2,n));n=int((3.0 if last else XF)*SR);f[-n:]*=np.cos(np.linspace(0,np.pi/2,n))
     s_=int(a*SR);w=min(k,N-s_);mu[:,s_:s_+w]+=(x*f)[:,:w]
 # a few big moments breathe out: the music sinks and comes back, it never stops
