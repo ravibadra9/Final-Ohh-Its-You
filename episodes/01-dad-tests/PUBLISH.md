@@ -8,6 +8,8 @@
 
 `THUMBNAIL-FINAL.jpg`: "YOU'RE NORMAL!" and "1 MISSED CALL". Drawn by ChatGPT's image model from our own 3D scene (`thumbnail/`, `tools/gpt_thumb.py`).
 
+**The user asked for `thumbnails-gpt/11-OOPS-FIRE.jpg`** (23 Dec 2026).
+
 **Best set (`thumbnails-gpt/` 6 to 10):** 6 the "NORMAL" sticker on a glowing face (recommended), 7 "OOPS!", 8 "4 DAYS OLD", 9 "IS THAT A TAIL?!", 10 "I'M LATE". Suggested test: 6, 9 and 10. The user found 1 to 5 of that folder boring.
 
 Two more pairs for "Test & compare": `THUMBNAIL-GPT-A.jpg` with "What If Your DAD Was Secretly Testing Your SUPERPOWERS Since Birth?" (94) and `THUMBNAIL-GPT-C.jpg` with "What If Everything Your DAD Called You CAME TRUE?" (94, but it gives the secret away).
