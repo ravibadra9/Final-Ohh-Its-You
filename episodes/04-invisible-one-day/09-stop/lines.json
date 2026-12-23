@@ -1,0 +1,60 @@
+[
+[
+"y1",
+"[shouting] June! Stop!",
+0.2,
+"you"
+],
+[
+"q1",
+"[rushed] She turns around, and she can't see anybody. The driver can't see her. And nobody in the world can see you!",
+0.15
+],
+[
+"q2",
+"[tense] If you jump in front of that truck, it won't even slow down.",
+0.15
+],
+[
+"q3",
+"[realizing] But next to the crossing, on its hook... is Mrs. Pickle's sign.",
+0.3
+],
+[
+"q4",
+"[shouting] You grab it, you run, and you hold it up with both hands!",
+0.2
+],
+[
+"q5",
+"[breathless] One stop sign, floating in the rain, in the middle of the road.",
+0.3
+],
+[
+"q6",
+"[whispers] The truck stops. This close.",
+1.3
+],
+[
+"j1",
+"[stunned] Hello?",
+1.0,
+"june"
+],
+[
+"q7",
+"[soft] The rain lands on you. And for the first time all day, somebody looks right at you.",
+0.35
+],
+[
+"j2",
+"[amazed] It's you. You always hold the door.",
+0.4,
+"june"
+],
+[
+"q8",
+"[whispers] And far away, a clock strikes midnight.",
+0.45
+]
+]

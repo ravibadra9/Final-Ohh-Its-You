@@ -82,3 +82,10 @@ Purana look = Dad Tests ke teen hisse, Look 2 = Dad Tests ka hook. Cuts computer
 - **Baalon mein lat ki line** abhi nahi hai.
 - Dad ke safed baal dhoop mein thode beige dikhte hain.
 - Behtar look se views pakke nahi hote. Click thumbnail aur title se aata hai; look log ko rokne mein madad karta hai.
+
+## 9. Episode 04 se seekha
+- **Invisible look:** `episodes/04-invisible-one-day/shared/cast.js`, `ghostify`. Dekhne wale ko kaanch jaisa hero dikhta hai; `them:1` wale shot mein sirf udti cheezein.
+- **State reset:** jo shot kuch chhupata hai (`visible=false`), uska reset set ke `reset()` mein hona chahiye, warna agle shots mein cheezein gayab rehti hain.
+- **Eyebrows:** engine mein `ba` ka plus matlab dukhi hai. Episode 04 ki kit ise ulta karti hai: plus = gussa, minus = dukhi.
+- **Beech ka saamaan:** khambe, ped, monitor aur board ko chehre ke raaste se hatao. Har shot ka still dekho.
+- **Music cues:** do mood ke beech 15 s ka fark render se pehle ginn lo; `join` ke baad "music is on" likha aana chahiye.

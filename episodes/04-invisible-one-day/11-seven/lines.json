@@ -1,0 +1,121 @@
+[
+[
+"s1",
+"[cheerful] The next morning, you're back at work. Mister Grant is wearing a hat.",
+0.2
+],
+[
+"s1b",
+"[happy] And the big idea has a new name on it. Yours. [amused] He kept the lion.",
+0.2
+],
+[
+"s2",
+"[amused] And everybody says thank you to the printer.",
+0.3
+],
+[
+"c1",
+"[crying] Baby? Your flat is haunted!",
+0.45,
+"chloe"
+],
+[
+"y5",
+"[calm] I know. That was me.",
+0.2,
+"you"
+],
+[
+"l1",
+"[whispers] Ask him about my socks.",
+0.35,
+"leo"
+],
+[
+"y6",
+"[cheerful] Say hi to your mum for me.",
+0.25,
+"you"
+],
+[
+"s3",
+"[curious] That night, you put Grandpa's candles back in the drawer. The box says one hundred. There are only eighteen left.",
+0.3
+],
+[
+"s4",
+"[whispers] Behind you, the rocking chair moves. [nervous] The window's closed.",
+0.35
+],
+[
+"y1",
+"[scared] Grandpa?",
+0.6,
+"you"
+],
+[
+"o1",
+"[grumpy] Finally! Do you know how hard it is to eat biscuits quietly?",
+0.7,
+"grandpa"
+],
+[
+"y1b",
+"[realizing] The slipper! The milk! That was you?",
+0.95,
+"you"
+],
+[
+"o1b",
+"[proud] I've still got the arm.",
+0.2,
+"grandpa"
+],
+[
+"s5",
+"[shocked] Secret number seven. Your grandpa never went on a cruise. [laughs] He had a birthday!",
+0.3
+],
+[
+"y2",
+"[amazed] How many candles?",
+0.25,
+"you"
+],
+[
+"o2",
+"[proud] Eighty-one! Eighty-one days! How many did you have?",
+0.2,
+"grandpa"
+],
+[
+"y3",
+"[quiet] One.",
+0.3,
+"you"
+],
+[
+"o3",
+"[disappointed] One? Pff. Amateur.",
+0.35,
+"grandpa"
+],
+[
+"y4",
+"[suspicious] Grandpa? Are you wearing trousers?",
+0.7,
+"you"
+],
+[
+"o4",
+"[deadpan] Do not sit in this chair.",
+1.1,
+"grandpa"
+],
+[
+"s6",
+"[playful] So. How many candles would you blow out?",
+1.7
+]
+]

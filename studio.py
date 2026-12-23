@@ -143,7 +143,8 @@ def timing(p):
         real&=os.sep+'voice'+os.sep in f;a=pcm(f);v=np.where(abs(a)>.024*max(1e-6,abs(a).max()))[0];i,j=v[0]/48000,v[-1]/48000
         t+=gap;e=[float(np.sqrt((a[int(q*1600)+int(i*48000):][:1600]**2).mean())) for q in range(int((j-i)*30)+1)];m=max(e) or 1
         o[k]=dict(env=[round(z/m,2) for z in e],s=round(t,3),e=round(t+j-i,3),a=round(i,3),b=round(j,3),f=os.path.relpath(f,p).replace(os.sep,'/'));t+=j-i
-    json.dump(dict(L=o,dur=round(t+2.2,2)),open(P(p,'timing.json'),'w'));print(f'length {t+2.2:.1f} s, voice: '+('real' if real else 'some lines are still the robot voice'))
+    tail=rd(P(p,'look.json')).get('tail',2.2) if os.path.exists(P(p,'look.json')) else 2.2  # seconds after the last word
+    json.dump(dict(L=o,dur=round(t+tail,2)),open(P(p,'timing.json'),'w'));print(f'length {t+tail:.1f} s, voice: '+('real' if real else 'some lines are still the robot voice'))
 # ---------- pictures
 class H(http.server.SimpleHTTPRequestHandler):
     part='';extensions_map={**http.server.SimpleHTTPRequestHandler.extensions_map,'.js':'text/javascript'}

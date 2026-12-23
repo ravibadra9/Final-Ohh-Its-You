@@ -1,0 +1,97 @@
+[
+[
+"d1",
+"[casual] You go to work. Nobody asks where you are. [deadpan] That hurts a little.",
+0.2
+],
+[
+"d1b",
+"[annoyed] In the kitchen, somebody's eating your yogurt. It has your name on it. That's how they always choose it.",
+0.25
+],
+[
+"d2",
+"[whispers] Mister Grant, your boss, closes his door. He checks left. He checks right. [shocked] And he takes off his hair!",
+0.25
+],
+[
+"g1",
+"[tender] Good boy, Steven.",
+0.5,
+"grant"
+],
+[
+"d3",
+"[laughs] Secret number one. It has a name.",
+0.25
+],
+[
+"d4",
+"[serious] Secret number two isn't funny. At eleven o'clock, he shows everybody a brilliant new idea. [quiet] It's yours.",
+0.35
+],
+[
+"g2",
+"[proud] I worked on this all night.",
+0.2,
+"grant"
+],
+[
+"d5",
+"[annoyed] You worked on it for three weeks. He added his name, and a picture of a lion.",
+0.2
+],
+[
+"d6",
+"[mischievous] So you press the button. Next slide. Next slide. All the way to the page he forgot to delete.",
+0.25
+],
+[
+"d7",
+"[whispers] And then, very gently, you pick up Steven.",
+0.5
+],
+[
+"g3",
+"[panicked] Steven! Come back!",
+0.45,
+"grant"
+],
+[
+"d8",
+"[laughs] Secret number one isn't a secret anymore.",
+0.3
+],
+[
+"d9",
+"[soft] Now look over there. That's June. She sits next to the printer. You're the only person in the building who says thank you to it.",
+0.45
+],
+[
+"j1",
+"[worried] Has anybody seen him today?",
+0.25,
+"june"
+],
+[
+"d10",
+"[sad] Eleven people. Nobody even looks up.",
+0.3
+],
+[
+"d11",
+"[curious] So she puts something on your empty desk. A cupcake. [soft] With a candle in it.",
+0.25
+],
+[
+"j2",
+"[quiet] He always holds the door for me.",
+0.3,
+"june"
+],
+[
+"d12",
+"[touched] Secret number three. Somebody knew it was your birthday.",
+0.3
+]
+]

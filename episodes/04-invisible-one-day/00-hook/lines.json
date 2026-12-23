@@ -1,0 +1,67 @@
+[
+[
+"n1",
+"[excited] What if you became invisible for one whole day?",
+0.2
+],
+[
+"n2",
+"[mischievous] Right now, you're sitting in a café with your girlfriend. She's holding hands. [deadpan] Not with you.",
+0.2
+],
+[
+"n3",
+"[serious] That's Leo. Your best friend. And neither of them knows that you're in the third chair.",
+0.25
+],
+[
+"c1",
+"[dreamy] I wish we could just tell him.",
+0.25,
+"chloe"
+],
+[
+"l1",
+"[casual] Relax. He never notices anything.",
+0.15,
+"leo"
+],
+[
+"n4",
+"[deadpan] You could leave. You could cry. [mischievous] Instead, you eat one of his fries.",
+0.3
+],
+[
+"l2",
+"[confused] Did you just eat my fry?",
+0.75,
+"leo"
+],
+[
+"c2",
+"[offended] I don't even like fries!",
+0.12,
+"chloe"
+],
+[
+"n5",
+"[laughs] So you take the whole plate.",
+0.25
+],
+[
+"c3",
+"[scared] Leo... your lunch is leaving.",
+0.7,
+"chloe"
+],
+[
+"n6",
+"[whispers] And this is only secret number four. By midnight, there'll be seven.",
+0.35
+],
+[
+"n7",
+"[mysterious] Number five is about your dad, and a woman in a red hat. And number seven? [whispers] Number seven has been sitting in your kitchen for two months.",
+0.2
+]
+]

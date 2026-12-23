@@ -1,0 +1,125 @@
+[
+[
+"h1",
+"[tense] You stand right behind him. You could touch his ear.",
+0.25
+],
+[
+"d1",
+"[charming] So. Do you come here often?",
+0.3,
+"pa"
+],
+[
+"m1",
+"[flirty] Only on Thursdays. [teasing] Is that a wedding ring?",
+0.2,
+"ma"
+],
+[
+"d2",
+"[nervous] This? It's decorative.",
+0.35,
+"pa"
+],
+[
+"h2",
+"[angry] Decorative? Thirty years they've been married! Thirty years!",
+0.2
+],
+[
+"h3",
+"[mischievous] There's a big bowl of tomato soup on the trolley. You pick it up. You hold it right over his head.",
+0.2
+],
+[
+"m2",
+"[teasing] And what does your wife think you're doing right now?",
+0.35,
+"ma"
+],
+[
+"d3",
+"[amused] Fixing the boiler.",
+0.2,
+"pa"
+],
+[
+"m3",
+"[laughs] And does she believe you?",
+0.2,
+"ma"
+],
+[
+"d4",
+"[warm] Not for one second. She's the smartest woman I've ever met.",
+0.3,
+"pa"
+],
+[
+"h4",
+"[confused] The soup stops.",
+0.4
+],
+[
+"h5",
+"[curious] She takes off the glasses. She takes off the hat. [stunned] It's your mum!",
+0.3
+],
+[
+"h6",
+"[amazed] Every Thursday, your parents go back to the table where they first met. And they pretend they've never seen each other before.",
+0.35
+],
+[
+"m4",
+"[tender] Thirty years. And you still spill the soup.",
+0.35,
+"ma"
+],
+[
+"d5",
+"[confused] I haven't spilled anything.",
+0.3,
+"pa"
+],
+[
+"h7",
+"[deadpan] They both look up.",
+0.8
+],
+[
+"h8",
+"[panicked] You put the soup down! [deadpan] A bit fast.",
+0.7
+],
+[
+"m5",
+"[laughing] There it is!",
+1.0,
+"ma"
+],
+[
+"d6",
+"[soft] You know why I love Thursdays? When you stop looking at somebody, they start to disappear.",
+0.8,
+"pa"
+],
+[
+"m6",
+"[worried] I called him twice today. I don't think anybody at that office even sees him.",
+0.35,
+"ma"
+],
+[
+"d7",
+"[gentle] We see him.",
+0.35,
+"pa"
+],
+[
+"h9",
+"[touched] And you're standing right there.",
+0.5
+]
+]

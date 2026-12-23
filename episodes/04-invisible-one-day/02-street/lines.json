@@ -1,0 +1,67 @@
+[
+[
+"b1",
+"[excited] Eight in the morning, and you're the king of the world! [deadpan] For about nine seconds.",
+0.2
+],
+[
+"b2",
+"[amused] It turns out nobody moves out of the way for somebody who isn't there.",
+0.5
+],
+[
+"b3",
+"[playful] Only the dog looks straight at you. He can smell you. And he has questions.",
+0.3
+],
+[
+"b3b",
+"[tired] So you sit down on a bench. [deadpan] Then a man sits down on the bench. On you.",
+0.35
+],
+[
+"b4",
+"[warm] At the crossing, there's Mrs. Pickle. She's been stopping the traffic here for thirty years.",
+0.95
+],
+[
+"p1",
+"[grumpy] Ooh! Who put a wall here?",
+0.55,
+"pickle"
+],
+[
+"b5",
+"[excited] She drops her sign, and you catch it!",
+0.15
+],
+[
+"b6",
+"[amazed] And for one second, every driver in the street sees a stop sign, floating in the air. [deadpan] They all stop.",
+0.15
+],
+[
+"p2",
+"[proud] Thirty years. And they finally respect me.",
+0.6,
+"pickle"
+],
+[
+"y1",
+"[whispers] Psst. You there, behind the screen. You're the only one who can see me today.",
+0.45,
+"you"
+],
+[
+"y2",
+"[playful] Press subscribe, so I know somebody's really there.",
+0.15,
+"you"
+],
+[
+"y3",
+"[nervous] Thank you. And stop looking at my legs.",
+0.6,
+"you"
+]
+]

@@ -1,0 +1,6 @@
+clang(sh('right behind him')+.3,.03,1900);squeak(sh('its decorative')+.1,.04,700,.2);put(fx,thump(.22,140),sh('decorative')+.02,.3);clang(sh('the trolley')+.4,.10,900);shimmer(sh('tomato soup')+.1,.05)
+note(sh('over his head')+.1,45,.13,2.4);cloth(sh('the glasses')+.3,.07);cloth(sh('the hat')+.2,.10);chime(sh('its your mum')+.05,(60,64,67,72),.12,.09);clang(sh('i havent spilled anything')+.25,.04,1500)
+pop(sh('mum sees it')+.35,.08,300);t=sh('you freeze')
+for i in range(3):heart(t+.05+i*.42,.18)
+s=sh('a bit fast');whoosh(s,.35,900,300,.18);plop(s+.38,.62);t=sh('silence');put(fx,tock(1100,.05,60),t+.55*(E_('silence')-t),.10)
+clang(s+.42,.14,700);note(sh('they disappear')+.1,57,.10,2.6);buzz(sh('i called him twice')+.1,1,.04)

@@ -1,0 +1,50 @@
+[
+[
+"k1",
+"[quiet] Half past eleven. It's still raining. You're almost home.",
+0.25
+],
+[
+"k2",
+"[curious] And there's somebody standing at your door. [surprised] It's June!",
+0.25
+],
+[
+"j1",
+"[shy] Hi. It's June. From the printer. You didn't come to work today, and nobody knew why.",
+0.3,
+"june"
+],
+[
+"j2",
+"[embarrassed] So I called the hospital. And the other hospital. And I brought you another cupcake.",
+0.3,
+"june"
+],
+[
+"k3",
+"[touched] Secret number six. All day long, while you were following everybody else, somebody was looking for you.",
+0.35
+],
+[
+"k4",
+"[nervous] You want to say something. But right now you're a voice in the dark, with no trousers.",
+0.3
+],
+[
+"j3",
+"[sad] Okay. Good night, door.",
+0.45,
+"june"
+],
+[
+"k5",
+"[tense] She turns around. The wind takes the box. It rolls into the road. And she runs after it.",
+0.35
+],
+[
+"k6",
+"[whispers] And the truck driver is looking at his phone.",
+0.25
+]
+]

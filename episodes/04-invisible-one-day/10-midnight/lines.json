@@ -1,0 +1,51 @@
+[
+[
+"r1",
+"[amazed] First, your hands come back. Then your hoodie. Then your face.",
+0.3
+],
+[
+"r2",
+"[deadpan] And then your legs.",
+0.4
+],
+[
+"r3",
+"[laughs] I told you it was going to matter.",
+0.7
+],
+[
+"j1",
+"[giggles] Nice ducks.",
+1.0,
+"june"
+],
+[
+"y1",
+"[embarrassed] It's been a very long day.",
+0.25,
+"you"
+],
+[
+"r4",
+"[warm] So you sit on the kerb, in the rain, and you share one very flat cupcake.",
+0.35
+],
+[
+"y2",
+"[curious] How did you know I was gone?",
+0.35,
+"you"
+],
+[
+"j2",
+"[soft] Nobody said thank you to the printer.",
+0.35,
+"june"
+],
+[
+"r5",
+"[gentle] You spent a whole day finding out who doesn't see you. [soft] It took one minute to find out who does.",
+0.9
+]
+]

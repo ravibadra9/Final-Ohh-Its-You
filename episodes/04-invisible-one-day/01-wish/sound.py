@@ -1,0 +1,6 @@
+clang(sh('last night')+.15,.06,1500);creak(sh('behind you')+.35,.9,.12,120);creak(sh('it does that')+.25,.8,.12,110);put(fx,tock(330,.10),sh('the drawer')+.15,.2)
+buzz(sh('one message')+.05,2);pop(sh('the dentist')+.05,.10,420);exhale(sh('you blow')+.45,.5);shimmer(sh('you blow')+1.0,.06);creak(sh('the chair again')+.2,1.0,.13,115)
+s=sh('a floating toothbrush')
+for i in range(9):put(fx,fade(bp(nz(.09),1400,4200),.02,.03),s+.05+i*.19,.06)
+put(fx,tock(900,.06),sh('wheres my face')+.55,.20);put(fx,tock(700,.06),sh('wheres my face')+.72,.12);whoosh(sh('wheres my face'),.3,400,1600,.12)
+shimmer(sh('it just doesnt show')+.1,.07);put(fx,boing(.30),sh('no trousers')+.25,.12);steps(sh('out of the door')+.1,4,.24);creak(sh('out of the door')+.02,.4,.10,190)

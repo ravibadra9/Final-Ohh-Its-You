@@ -1,0 +1,36 @@
+import kit from './kit.js';
+export default c=>{const K=kit(c);const {driver,wigOn,trio,THREE,V,clamp,lerp,ss,eo,back,mesh,toon,at,box,cyl,ball,tube,C,ST,S,T,L,D,W,sc,gh,face,put,seat,reach,prop,carry,grip,A,sit,run,step,on,two,cm,shot,done,blink,SKY,P,headPos,handPos,post,fin,motes,cam,look,pic,glow,G,rain,splashOn,water,arc,HS,HF,W3,X}=K;
+const SH={open:1.25,bh:1,white:1,mouth:'open',mo:.45,mw:.4},SM={mouth:'smile',bh:.3},SAD={lid:.35,ba:-.6,bh:.1,mouth:'frown'},ANG={ba:.8,lid:.25,mouth:'frown'};
+// your door is at x=-7.2, z=-6.6; the crossing at x=0
+const R=ST.street,N={k:'night'};const clear=()=>R.cars.forEach(q=>q.visible=false);
+const june=(t,x,z,r,f={},box=1)=>{put(C.june,x,.1,z,r,{lid:.12,...f});if(box){C.june.arm(1,-.12,.82,.32,0,.8,0,.6);C.june.arm(0,.12,.82,.32,0,-.8,0,.6);const h=C.june.g.localToWorld(V(0,.82,.40));P.cakebox.visible=true;P.cakebox.position.copy(h).add(V(0,-.08,0));P.cakebox.rotation.set(0,r,0);P.cakebox.scale.setScalar(.95)}return C.june};
+shot(0,'half past eleven','street',(t,u)=>{clear();put(gh,lerp(-1.4,-2.8,u),.1,-4.3,-Math.PI/2,{...SAD,lid:.4});step(gh,t,5,.13);splashOn(gh,t,1);cm(lerp(-.6,-1.8,u),1.7,1.4,-2.6,1.2,-4.6,38)},{...N,water:.5});
+shot(T('k1',.62),'almost home','street',(t,u)=>{clear();put(gh,-3.2,.1,-4.3,-1.0,{lid:.42,mouth:'flat',ly:.2});splashOn(gh,t,1);on(gh,{w:-.35,d:2.0,push:.15},u)},{...N,water:.5,ap:.014});
+shot(T('k2')-.12,'somebody at your door','street',(t,u)=>{clear();june(t,-7.1,-5.5,Math.PI);put(gh,-3.9,.1,-4.4,-1.4,{open:1.1,bh:.5});splashOn(gh,t,1);cm(lerp(-3.2,-3.9,u),1.75,-.8,-6.2,1.35,-5.8,38)},{...N,water:.5});
+shot(T('k2',.62),'its june','street',(t,u)=>{clear();june(t,-7.1,-5.5,.5,{lx:.2,ba:-.4});on(C.june,{w:.35,d:2.0,y:-.16,push:.2},u)},{...N,ap:.014});
+shot(T('j1')-.14,'from the printer','street',(t,u)=>{clear();june(t,-7.0,-5.75,2.75,{ba:-.5,lx:.2,mouth:'smile'});C.june.head.rotation.y=-.35;cm(lerp(-5.15,-5.3,u),1.5,-5.35,-6.95,1.32,-5.85,33)},{...N,ap:.012});
+shot(T('j1',.42),'you didnt come to work','street',(t,u)=>{clear();june(t,-7.0,-5.75,1.55,{ba:-.6,bh:.2,ly:.3});on(C.june,{w:1.0,d:1.9,push:.15},u)},{...N,ap:.016});
+shot(T('j1',.76),'nobody knew why','street',(t,u)=>{clear();put(gh,-5.0,.1,-4.5,-1.0,{ba:-.6,bh:.3,lid:.1,open:1.05});splashOn(gh,t,1);on(gh,{w:-.5,d:1.8,push:.15},u)},{...N,water:.55,ap:.016});
+shot(T('j2')-.12,'the hospital','street',(t,u)=>{clear();june(t,-7.0,-5.75,1.0,{ba:-.5,lx:-.4,sweat:.3});on(C.june,{w:.75,d:1.75,push:.1},u)},{...N,ap:.018});
+shot(T('j2',.32),'the other hospital','street',(t,u)=>{clear();june(t,-7.0,-5.75,1.0,{ba:-.5,lx:.4,mouth:'wavy'});put(gh,-5.4,.1,-4.8,-1.5,{ba:-.5,bh:.3,mouth:'smile',lid:.1});splashOn(gh,t,1);two(C.june,gh,{d:3.0,push:.2,a:.1},u)},{...N,water:.55});
+shot(T('j2',.62),'another cupcake','street',(t,u)=>{clear();june(t,-7.0,-5.75,.6,{ly:.6,mouth:'smile'});cm(-6.2,1.25,-3.95-.1*u,-6.75,1.02,-5.4,31)},{...N,ap:.02});
+shot(T('k3')-.12,'secret six','street',(t,u)=>{clear();june(t,-7.0,-5.75,.9,{ba:-.4,ly:.4});put(gh,-5.75,.1,-5.0,-1.0,{ba:-.5,bh:.3,lid:.1,mouth:'flat'});splashOn(gh,t,1);cm(lerp(-6.0,-6.6,u),1.65,-1.6+.2*u,-6.35,1.25,-5.4,37)},{...N,water:.6});
+// what she did while you were away
+const wm=[1.08,.99,.86];
+shot(T('k3',.36),'june at your desk','office',(t,u)=>{put(C.june,-1.35,0,.55,1.2,{ba:-.5,ly:.3,lid:.1});step(C.june,t,3,.05);cm(lerp(1.0,.6,u),1.6,3.4,-.9,1.1,.5,36)},{gain:wm});
+shot(T('k3',.56),'june on the phone','office',(t,u)=>{at1(t);cm(3.4,1.45,1.75-.1*u,3.85,1.18,-.7,33)},{gain:wm,ap:.012});
+const at1=t=>{seat(C.june,3.9,-.88,0,{ba:-.6,bh:.3,lx:.5*Math.sin(t*2)},.09);C.june.arm(1,-.38,1.18,.12,0,.4,.3,.6);carry(P.callB,C.june,1,.06,Math.PI,.05)};
+shot(T('k3',.76),'june in the rain','street',(t,u)=>{clear();june(t,lerp(-1.5,1.2,u),-4.1,Math.PI/2-.3,{ba:-.5,lx:.6*Math.sin(t*3)});step(C.june,t,7);june(t,lerp(-1.5,1.2,u),-4.1,Math.PI/2-.3,{ba:-.5,lx:.6*Math.sin(t*3)});cm(lerp(-.8,.8,u),1.55,.2,lerp(-.8,.8,u),1.15,-4,37)},{k:'rain',ap:.008});
+shot(T('k4')-.12,'you want to say something','street',(t,u)=>{clear();put(gh,-5.75,.1,-5.0,-.9,{ba:-.5,mouth:u>.35&&u<.6?'open':'flat',mo:.15,mw:.2,bh:.2});gh.arm(0,.10,.95,.38,0,-1,0,.2);splashOn(gh,t,1);on(gh,{w:-.4,d:1.8,push:.15},u)},{...N,water:.6,ap:.016});
+shot(T('k4',.62),'with no trousers','street',(t,u)=>{clear();put(gh,-5.75,.1,-5.0,-.5,{lid:.3,ly:.6,mouth:'wavy'});gh.head.rotation.x=.25;gh.arm(0,.05,.50,.27,0,-.6,0,.3);gh.arm(1,-.05,.46,.29,0,.6,0,.3);splashOn(gh,t,1);cm(-6.3,lerp(.7,1.15,u),-2.1,-5.8,lerp(.55,.95,u),-5,35)},{...N,water:.45});
+shot(T('j3')-.30,'good night, door','street',(t,u)=>{clear();june(t,-7.05,-5.75,2.9,{...SAD,ly:.3});C.june.head.rotation.x=.15;cm(lerp(-5.2,-5.35,u),1.5,-5.3,-7.0,1.32,-5.85,33)},{...N,ap:.012});
+const bx=(x,y,z,r)=>{prop(P.cakebox,x,y,z,r,.3,0)};
+shot(T('k5')-.12,'she turns around','street',(t,u)=>{clear();june(t,lerp(-6.6,-5.2,u),lerp(-5.3,-4.6,u),1.25,{...SAD,lid:.25});step(C.june,t,5.5,.13);june(t,lerp(-6.6,-5.2,u),lerp(-5.3,-4.6,u),1.25,{...SAD,lid:.25});put(gh,-6.9,.1,-5.2,1.2,{ba:-.5,mouth:'flat'});splashOn(gh,t,1);cm(-4.6,1.6,-.9,-5.8,1.15,-4.8,38)},{...N,water:.55});
+shot(T('k5',.26),'the wind takes the box','street',(t,u,d)=>{clear();june(t,-1.6,-3.6,1.1,{...SH},0);A.out(C.june,1,t);const k=u;bx(lerp(-1.2,.6,k),1.1+.9*k-1.75*k*k,lerp(-3.3,-2.0,k),k*7);cm(.3,1.6,1.6,-.6,1.05,-3,38)},{...N,mb:2});
+shot(T('k5',.52),'it rolls into the road','street',(t,u)=>{clear();const k=eo(0,1,u);bx(lerp(.6,1.1,k),.13,lerp(-1.9,.9,k),k*9);cm(2.0,.85,2.9,.9,.25,-.4,36)},{...N,mb:2});
+shot(T('k5',.76),'she runs after it','street',(t,u)=>{clear();bx(1.1,0,.9,0);june(t,lerp(-1.2,.7,u),lerp(-2.8,.35,u),.65,{open:1.1,ly:.5,lx:.2},0);run(C.june,t,14);C.june.g.position.y=0;cm(2.6,1.5,4.1,.3,.85,-.8,38)},{...N,mb:2});
+const tk=(x)=>{R.truck.visible=true;at(R.truck,x,0,1.1)};
+shot(T('k6')-.12,'the truck','street',(t,u)=>{clear();tk(lerp(-19,-14,u));cm(-6.0,1.0,2.6,-12,1.5,.8,38)},{...N});
+shot(T('k6',.48),'looking at his phone','street',(t,u)=>{clear();driver(t,-40,3,2,{ly:.7,lid:.45,mouth:'smile'});C.w1.arm(0,.05,.95,.32,0,-.8,0,.6);const q=handPos(C.w1,0);prop(P.callB,q.x-X.street,q.y+.05,q.z,-.5,Math.PI,0);cm(-39.8,4.35,4.7-.15*u,-40,4.25,1.9,34)},{...N,ap:.012,h:1.2,wet:0});
+shot(T('k6',1)+.10,'she doesnt see it','street',(t,u,d)=>{clear();tk(lerp(-11,-5.5,u));bx(1.1,0,.9,0);june(t,.85,.55,.6,{ly:.6,mouth:'smile',lid:.1},0);C.june.g.position.y=0;C.june.body.rotation.x=.45;reach(C.june,0,1.05,.35,.80,{c:.3});reach(C.june,1,.75,.35,.95,{c:.3});cm(3.4,1.25,2.6,-.6,1.05,.7,38)},{...N});
+return done()};

@@ -1,0 +1,8 @@
+{"chloe":{"name":"Jessica","provider":"elevenlabs_v4","model_id":"eleven_v4","voice_id":"cgSgspJ2msm6clMCkdW9","stability":0.3,"style":0.4,"tempo":1.14,"hole":0.15},
+"leo":{"name":"Chris","provider":"elevenlabs_v4","model_id":"eleven_v4","voice_id":"iP95p4xoKVk53GoZ742B","stability":0.3,"style":0.4,"tempo":1.12,"hole":0.15},
+"june":{"name":"Laura","provider":"elevenlabs_v4","model_id":"eleven_v4","voice_id":"FGY2WhTYpPnrIDTdsKH5","stability":0.35,"style":0.35,"tempo":1.12,"hole":0.15},
+"grant":{"name":"Roger","provider":"elevenlabs_v4","model_id":"eleven_v4","voice_id":"CwhRBWXzGAHq8TQ4Fs17","stability":0.3,"style":0.4,"tempo":1.1,"hole":0.15},
+"pickle":{"name":"Lily","provider":"elevenlabs_v4","model_id":"eleven_v4","voice_id":"pFZP5JQG7iQjIQuC4Bku","stability":0.3,"style":0.5,"tempo":1.08,"hole":0.15},
+"pa":{"name":"Brian","provider":"elevenlabs_v4","model_id":"eleven_v4","voice_id":"nPczCjzI2devNBz1zQrb","stability":0.35,"style":0.35,"tempo":1.12,"hole":0.15},
+"ma":{"name":"Matilda","provider":"elevenlabs_v4","model_id":"eleven_v4","voice_id":"XrExE9yKIg1WjnnlVkGX","stability":0.35,"style":0.35,"tempo":1.12,"hole":0.15},
+"grandpa":{"name":"Bill","provider":"elevenlabs_v4","model_id":"eleven_v4","voice_id":"pqHfZKP75CvOlQylNhV4","stability":0.3,"style":0.4,"tempo":1.1,"hole":0.15}}

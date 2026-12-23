@@ -1,0 +1,107 @@
+[
+[
+"e1",
+"[excited] You run! You've got to tell your girlfriend. One whole day, invisible, together!",
+0.15
+],
+[
+"e2",
+"[serious] She's in the café on the corner. [quiet] And you already know this part.",
+0.25
+],
+[
+"e3",
+"[sad] Secret number four. Chloe and Leo. Since March.",
+0.3
+],
+[
+"c1",
+"[guilty] It was his birthday yesterday, wasn't it?",
+0.35,
+"chloe"
+],
+[
+"l1",
+"[laughs] Was it? Oops.",
+0.15,
+"leo"
+],
+[
+"e4",
+"[mischievous] So you take out your phone, under the table. And you call her.",
+0.8
+],
+[
+"c2",
+"[sweetly] Hi, baby! I'm at my mum's.",
+0.6,
+"chloe"
+],
+[
+"y1",
+"[calm] That's nice. Say hi to Leo for me.",
+0.25,
+"you"
+],
+[
+"c3",
+"[nervous] Who?",
+0.4,
+"chloe"
+],
+[
+"y2",
+"[whispers] The one with ketchup on his chin.",
+0.2,
+"you"
+],
+[
+"e5",
+"[amused] She looks at the phone. She looks at Leo. He's got ketchup on his chin.",
+0.35
+],
+[
+"c4",
+"[terrified] Where are you?",
+0.3,
+"chloe"
+],
+[
+"y3",
+"[cold] Closer than you've been since March.",
+0.45,
+"you"
+],
+[
+"e6",
+"[excited] The ketchup bottle goes up in the air. And slowly, on a very clean tablecloth, it writes two words.",
+0.5
+],
+[
+"l2",
+"[screaming] It's a ghost!",
+2.2,
+"leo"
+],
+[
+"y4",
+"[angry] I'm not a ghost. I'm her ex.",
+0.25,
+"you"
+],
+[
+"e7",
+"[laughs] Leo leaves so fast that his shoes stay.",
+0.4
+],
+[
+"e8",
+"[curious] So, if nobody could see you for one day, who would you follow? Tell me in the comments. And be honest.",
+0.35
+],
+[
+"e9",
+"[sad] You won. So why doesn't it feel like it?",
+0.5
+]
+]

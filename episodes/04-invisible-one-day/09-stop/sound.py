@@ -1,0 +1,7 @@
+rainbed(0,D,.032);b=sh('the brakes');engine(0,b+.2,.06,.20)
+for i in range(4):heart(sh('nobody can see you')+.1+i*.45,.16)
+honk(sh('if you jump in')+.15,.05,-.3);note(sh('mrs pickles sign')+.05,64,.10,1.8);chime(sh('mrs pickles sign')+.1,(76,83),.10,.07)
+clang(sh('you grab it')+.35*(E_('you grab it')-sh('you grab it')),.20,820);steps(sh('you run')+.02,7,.13,.13);whoosh(sh('with both hands')+.05,.4,500,1600,.16);honk(sh('he looks up')+.1,.13);honk(sh('he looks up')+.5,.13)
+screech(b,E_('the brakes')-b+.1,.24);put(fx,thump(.5,85),E_('the brakes')-.05,.6);n=int(.9*SR);x=bp(R.uniform(-1,1,n),900,3600)*np.exp(-np.arange(n)/SR*4);put(fx,x/abs(x).max(),sh('this close')+.5,.10)
+heart(sh('silence')+.05,.20);heart(sh('silence')+.55,.15);shimmer(sh('the rain lands on you')+.4,.08);chime(sh('its you')+.02,(67,72,76),.12,.08)
+clockstrike(sh('midnight')+.56*(E_('midnight')-sh('midnight')),.30);clockstrike(sh('the first strike')+.55,.26)

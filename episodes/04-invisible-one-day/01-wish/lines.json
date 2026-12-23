@@ -1,0 +1,69 @@
+[
+[
+"a1",
+"[warm] It starts last night. It's your birthday. You're twenty-five, and the party is... [deadpan] you.",
+0.3
+],
+[
+"a2",
+"[curious] You're living in your grandpa's flat while he's away on a cruise. You water his plants. You found one old candle in his drawer.",
+0.25
+],
+[
+"a3",
+"[whispers] Behind you, his rocking chair moves a little. It does that. Old building.",
+0.25
+],
+[
+"a4",
+"[hopeful] Your phone lights up. One message! [deadpan] It's from your dentist.",
+0.3
+],
+[
+"y1",
+"[sad] Happy birthday to me.",
+0.35,
+"you"
+],
+[
+"a5",
+"[soft] So you close your eyes, and you make a wish. You want to know what people say when you're not there.",
+0.3
+],
+[
+"a6",
+"[deadpan] Nothing happens. You go to bed.",
+1.1
+],
+[
+"a7",
+"[excited] And in the morning, your toothbrush is cleaning nobody's teeth!",
+0.5
+],
+[
+"y2",
+"[shocked] Where's my face?",
+0.7,
+"you"
+],
+[
+"a8",
+"[amused] It's still there. It just doesn't show.",
+0.2
+],
+[
+"a9",
+"[excited] Here's how it works. Whatever you're wearing disappears too. Whatever you pick up doesn't. And people can still hear you.",
+0.2
+],
+[
+"a10",
+"[mischievous] So you do what anybody would do. [laughs] You don't bother with trousers.",
+0.25
+],
+[
+"a11",
+"[deadpan] Remember that. It's going to matter.",
+0.25
+]
+]

@@ -1,0 +1,93 @@
+[
+[
+"v1",
+"[tired] Ten o'clock. You just want to go home and sit down.",
+0.2
+],
+[
+"v2",
+"[suspicious] But your door's already open. And there's a light moving around in your kitchen.",
+0.25
+],
+[
+"v3",
+"[shocked] It's Chloe! And Leo. [amused] In his socks.",
+0.3
+],
+[
+"c1",
+"[whispers] Hurry up. He could come home any minute.",
+0.25,
+"chloe"
+],
+[
+"l1",
+"[greedy] Where does the old man keep that gold watch?",
+0.15,
+"leo"
+],
+[
+"v4",
+"[angry] Your grandpa's watch! So that's why she wanted a key.",
+0.25
+],
+[
+"v5",
+"[mischievous] Well. They already think you're a ghost.",
+0.3
+],
+[
+"v6",
+"[whispers] You close the door. Very slowly.",
+0.3
+],
+[
+"c2",
+"[scared] Leo? Was that you?",
+0.7,
+"chloe"
+],
+[
+"v7",
+"[excited] You turn on the tap! You open all the cupboards! You make the lamp fly!",
+0.25
+],
+[
+"l2",
+"[terrified] It followed us!",
+0.9,
+"leo"
+],
+[
+"v8",
+"[excited] And then a slipper shoots across the room, and hits Leo right on the head!",
+0.2
+],
+[
+"y1",
+"[laughs] Ha! [confused] Wait. That wasn't me.",
+0.55,
+"you"
+],
+[
+"v9",
+"[nervous] The milk floats out of the fridge. It pours itself a glass. [whispers] And you're on the other side of the room.",
+0.35
+],
+[
+"c3",
+"[screaming] Run!",
+0.8,
+"chloe"
+],
+[
+"v10",
+"[laughs] This time, Leo leaves his socks.",
+0.45
+],
+[
+"v11",
+"[uneasy] The chair rocks. Twice. You look at it for a long time. [unconvinced] Old building.",
+0.5
+]
+]

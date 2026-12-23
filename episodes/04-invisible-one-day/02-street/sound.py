@@ -1,0 +1,11 @@
+birds(sh('king of the world')+.3);steps(sh('king of the world')+.1,5,.34);steps(sh('nine seconds')+.05,6,.18,.12,.4,-.1)
+put(fx,thump(.24,150),sh('bump one')+.02,.5);put(fx,boing(.3),sh('bump one')+.10,.12);put(fx,thump(.22,170),sh('bump two')+.35*(E_('bump two')-sh('bump two')),.42);put(fx,thump(.22,160),sh('bump three')+.3,.4)
+bark(sh('the dog')+.35);bark(sh('the dog')+.58,.15);squeak(sh('he can smell you')+.3,.05,1100,.22);squeak(sh('he has questions')+.2,.05,900,.26)
+put(fx,thump(.22,150),sh('on you')+.35,.5);squeak(sh('on you')+.37,.06,520,.2);put(fx,thump(.20,170),sh('who put a wall here')+.02,.42)
+whoosh(sh('the sign falls')+.1,.35,500,1500,.12);put(fx,tock(620,.09,40),sh('the sign falls')+.48*(E_('the sign falls')-sh('the sign falls')),.24);shimmer(sh('floating stop sign')+.05,.06)
+z=sh('they all stop')
+for i in range(3):screech(z+.02+.12*i,.42,.07)
+honk(z+.55,.07,-.5);honk(z+.75,.06,.5);b=sh('subscribe');w=E_('subscribe')-b
+pop(b+.1,.12)
+for q in(.45,.60,.75):click(b+q*w,.22,1300)
+bell_t=b+.80*w;put(fx,bell(1568,.9),bell_t,.10);steps(sh('walk away')+.05,5,.17,.09)

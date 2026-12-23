@@ -1,0 +1,5 @@
+a=sh('june at your desk');b=sh('june in the rain');rainbed(0,a,.032);rainbed(b,D,.034);rumble(.3,1.8,.10,.3);steps(.1,4,.42,.06)
+chime(sh('its june')+.05,(67,72),.10,.07);ringtone(sh('june on the phone')+.05,1,.05);note(sh('secret six')+.05,60,.10,2.4);put(fx,boing(.28),sh('with no trousers')+.3,.09)
+steps(sh('she turns around')+.05,3,.32,.07);whoosh(sh('the wind takes the box')+.0,.9,400,1500,.20);r=sh('it rolls into the road')
+for i in range(3):put(fx,thump(.14,220-15*i),r+.05+i*.2,.22-.04*i)
+steps(sh('she runs after it')+.02,6,.16,.11);engine(sh('the truck'),D,.02,.13);rumble(sh('she doesnt see it')+.05,1.6,.10)

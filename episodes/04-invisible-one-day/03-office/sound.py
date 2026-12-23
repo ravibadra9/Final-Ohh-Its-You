@@ -1,0 +1,7 @@
+put(fx,tock(520,.09),sh('you go to work')+.2,.12)
+for i in range(6):click(sh('nobody asks')+.1+i*.13+R.uniform(0,.04),.05,1900)
+crunch(sh('your yogurt')+.4,.05);put(fx,thump(.18,200),sh('he closes his door')+.06,.3);w=sh('his hair comes off');pop(w+.35,.22,300);squeak(w+.15,.05,600,.25);put(fx,bell(1760,.7),w+.55,.06)
+for i in range(3):cloth(sh('good boy steven')+.4+i*.35,.06)
+click(sh('you press the button')+.5,.2);d=sh('next slide');click(d+.05,.22);click(d+.5*(E_('next slide')-d),.22);chime(sh('the page he forgot')+.05,(72,76,79),.10,.09)
+squeak(sh('very gently')+.5*(E_('very gently')-sh('very gently')),.05,520,.5);whoosh(sh('steven flies')+.05,.5,500,1700,.16);steps(sh('steven come back')+.05,7,.13,.12)
+put(fx,boing(.3),sh('not a secret')+.15,.12);put(fx,tock(300,.12),sh('thank you, printer')+.5,.10);note(sh('nobody looks up')+.1,55,.11,2.2);put(fx,tock(430,.10),F('d11',.40),.16);shimmer(sh('a candle in it')+.1,.05);exhale(sh('one little flame')+.4*(E_('one little flame')-sh('one little flame')),.4)
