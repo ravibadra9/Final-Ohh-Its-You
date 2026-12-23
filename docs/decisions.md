@@ -17,4 +17,6 @@
 - All other voices were picked by age, accent and pitch because the user said "random voices khud choose kr lena". The library has only 48 voices, listed by `python studio.py voices ""`.
 - Shared sets, cast, shot helpers and sounds of episode 02 are in its `shared/` folder. Files there are found after the part folder and before `engine/`.
 - Publish pack with vidIQ search data and the TOI comparison: `episodes/02-new-girlfriend-every-morning/PUBLISH.md`. Nothing has been uploaded.
-- Next: the user uploads episode 02. Dad Tests is still paused. Ask which episode comes next.
+- Episode 02 is live (YouTube id Pd4Na38NjhQ), published by the user 23 Dec 2026 with their own MON/TUE/WED thumbnail (2D style, bed scene). After 7 h 45 min: 900 impressions, 3.3% click rate, 47 views, average view 0:56 of 11:28. Too little data to judge; the retention graph is still to be looked at.
+- New thumbnail made on request: `THUMBNAIL-DAYS.jpg`, their three-day idea with the real 3D characters at the door.
+- Next: read the retention graph at about 100 views. Dad Tests is still paused. Ask which episode comes next.
