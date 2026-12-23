@@ -1,3 +1,5 @@
+TEMPO=78     # the first version of this film, as it was approved
+VOLUME=-28.5
 # The music plan of episode 01: one slow piece. From this shot on, this mood, until the next line. Moods melt into each other over six seconds.
 # fun, warm, suspense, tension, soar. Keep a mood for a whole scene: the user disliked music that jumps.
 CUES=[

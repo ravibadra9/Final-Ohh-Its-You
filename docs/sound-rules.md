@@ -1,6 +1,6 @@
 # Sound rules
 
-**The user asked for a new look at voice, pace and music on 23 Dec 2026. Read `docs/voice-music-pace.md`; where the two differ, that file is the newer proposal and waits for their yes.**
+**Final since 23 Dec 2026 ("jo tumhe best laga usi ko final krdo"): voices, pace and music follow `docs/voice-music-pace.md`. It replaces rule 4 below: the score is now light, 108 BPM, `VOLUME=-31.5`, and it sinks under jokes with `DIPS`. The old slow score stays only in Dad Tests version 1.**
 
 The user rejected the first mix: "SFX me issue lag raha hai". Measured cause: 221 effects in 56 s, 170 of them on top of the narrator, whooshes at 34 Hz that phones cannot play, harsh 4 to 8 kHz scratching, music all the time.
 

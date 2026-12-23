@@ -52,7 +52,10 @@ v4 par chalne wali jaanchi hui awaazein: Will, Chris, Eric, Callum, Charlie, Bri
 - Bass bahut kam, isliye awaaz saaf rehti hai.
 - **Joke, dialogue ya raaz par music neeche chala jaata hai** (awaaz se 31 se 40 dB neeche), phir laut aata hai. Yahi khaamoshi joke ko bechti hai.
 
-## 5. Ab se rules
+## 5. Ab se rules (FINAL, user ne 23 Dec 2026 ko choice Claude par chhodi)
+
+**Cast:** narrator = Will, hero = Harry, Dad = Brian, Mom = Sarah, sab v4 (`config/voices.json` mein default). Naye kirdaar: Chris, Eric, Callum, Charlie.
+
 1. Narrator aur saare kirdaar **v4** par. Har line ke aage ek emotion tag. Ek line mein zyada se zyada do.
 2. Tag scene ke hisaab se badle: `[excited] [whispers] [deadpan] [laughs] [sighs] [surprised] [curious] [mysterious] [serious]`. Lagataar do line par same tag nahi.
 3. **POORE BADE AKSHAR nahi:** v4 use letter-by-letter padh deta hai.
@@ -64,6 +67,6 @@ v4 par chalne wali jaanchi hui awaazein: Will, Chris, Eric, Callum, Charlie, Bri
 9. Koi shot 0.4 s se chhota nahi (0.37 s ka fast montage theek hai).
 
 ## 6. Kaise karein
-- Episode ke `shared/voices.json` mein awaazein. `tempo` (1.08 se 1.17) aur `hole` (0.15) se `studio.py voice` khud line ke andar ke pause kaatta hai. Asli take `voice/raw` mein rehti hai.
-- Episode ke `shared/score.py` mein `TEMPO`, `VOLUME`, `CUES`, `DIPS`. Kuch na likho to purana approved music hi chalta hai.
+- Default awaazein `config/voices.json` mein hain; episode ke `shared/voices.json` se badal sakte hain. Kisi line ka naya take: `voice/` aur `voice/raw/` dono se file hatao. `tempo` (1.08 se 1.17) aur `hole` (0.15) se `studio.py voice` khud line ke andar ke pause kaatta hai. Asli take `voice/raw` mein rehti hai.
+- Episode ke `shared/score.py` mein `TEMPO`, `VOLUME`, `CUES`, `DIPS`. Kuch na likho to naya halka music (108 BPM) chalta hai.
 - Poora namoona: `samples/v4-hook/`.

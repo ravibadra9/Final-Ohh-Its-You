@@ -48,7 +48,7 @@ def drum(k):
 # ---------- harmony
 # One slow piece for the whole film. Every mood plays on the same beat and over the same eight chords, so any two of them can overlap without a clash.
 _c=open(os.path.join(E,'shared','score.py'),encoding='utf8').read();_o=lambda k,d:float(m.group(1)) if (m:=re.search(rf'^{k}\s*=\s*(-?[0-9.]+)',_c,re.M)) else d  # an episode may set its own TEMPO and VOLUME
-BEAT=60/_o('TEMPO',78);BAR=4*BEAT
+BEAT=60/_o('TEMPO',108);BAR=4*BEAT
 CH=dict(C=(48,52,55),Am=(45,48,52),F=(41,45,48),G=(43,47,50))
 BRIGHT=['C','Am','F','G','C','Am','F','C'];DARK=['Am','Am','F','G','Am','Am','F','Am']
 # Dad's theme, a lullaby
@@ -132,7 +132,7 @@ for p,k,m,*o in CUES:
 short=[b[3] for a,b in zip(cues,cues[1:]) if b[0]-a[0]<15]
 if short:sys.exit('score: a mood needs at least 15 s before the next one: '+', '.join(short))
 ir=np.random.default_rng(5).normal(0,1,(2,int(1.8*SR)))*np.exp(-np.arange(int(1.8*SR))/SR*3.4);ir=np.array([lp(hp(q,250),3400) for q in ir]);ir/=np.sqrt((ir**2).sum(1,keepdims=True))
-LEVEL=_o('VOLUME',-28.5)  # default LOCKED by the user on 23 Dec 2026, together with the slow single flow: do not raise it, do not go back to jumpy moods
+LEVEL=_o('VOLUME',-31.5)  # default LOCKED by the user on 23 Dec 2026, together with the slow single flow: do not raise it, do not go back to jumpy moods
 XF=6.0  # seconds in which the old mood leaves while the new one arrives
 for i,(t,m,o,name) in enumerate(cues):
     first,last=i==0,i==len(cues)-1;a=0 if first else t-XF/2;b=T if last else cues[i+1][0]+XF/2;g=o.pop('g',0);c=Cue(a,b);G[m](c,**o);x=c.b;k=int((b-a)*SR)

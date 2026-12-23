@@ -66,7 +66,7 @@ def voice(a):
     if not a.scratch and not k:print('No voice key on this PC. Using the robot voice for now. To fix: python studio.py key')
     def one(l):
         who=l[3] if len(l)>3 else 'narrator';v=V['voices'].get(who);out=P(p,'voice',l[0]+'.wav')
-        if os.path.exists(out) and os.path.getsize(out)>3000:return l[0],'have it'
+        if any(os.path.exists(x) and os.path.getsize(x)>3000 for x in(out,P(p,'voice','raw',l[0]+'.wav'))):return l[0],'have it'  # for a new take delete the line in voice/ and in voice/raw/
         why='robot voice'
         if k and v:
             import requests
@@ -86,10 +86,13 @@ def voice(a):
         s=P(p,'scratch',l[0]+'.wav')
         if not os.path.exists(s):scratch(l,s)
         return l[0],'ROBOT ('+why+')'
+    new=set()
     with ThreadPoolExecutor(4) as ex:
-        for i,r in ex.map(one,L):print(f'{i:>5}  {r}',flush=True)
+        for i,r in ex.map(one,L):
+            print(f'{i:>5}  {r}',flush=True)
+            if r=='ok':new.add(i);x=P(p,'voice','raw',i+'.wav');os.path.exists(x) and os.remove(x)
     for l in L:
-        if os.path.exists(P(p,'voice',l[0]+'.wav')) or os.path.exists(P(p,'voice','raw',l[0]+'.wav')):tighten(p,l[0],V['voices'].get(l[3] if len(l)>3 else 'narrator'))
+        if l[0] in new or os.path.exists(P(p,'voice','raw',l[0]+'.wav')):tighten(p,l[0],V['voices'].get(l[3] if len(l)>3 else 'narrator'))
     timing(p)
 def tighten(p,i,v):
     """v4 acts, but it also stops to breathe. With "tempo" set on a voice, holes inside a line are cut to "hole" seconds and the line runs that much faster at the same pitch. The untouched take stays in voice/raw."""

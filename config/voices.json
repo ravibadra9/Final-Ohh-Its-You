@@ -1,10 +1,10 @@
 {
   "base": "https://elevenchimetts.com",
   "voices": {
-    "narrator": {"name": "Gentle Boy", "provider": "elevenlabs", "model_id": "eleven_v3", "voice_id": "6889b61c662160e2caad5da3"},
-    "you": {"name": "Gentle Boy", "provider": "elevenlabs", "model_id": "eleven_v3", "voice_id": "6889b61c662160e2caad5da3"},
-    "mom": {"name": "Sarah", "provider": "elevenlabs_v4", "model_id": "eleven_v4", "voice_id": "R8UMJsR87MIxbIqtccnd"},
-    "dad": {"name": "Warm Uncle (middle aged)", "provider": "elevenlabs", "model_id": "eleven_v3", "voice_id": "6889b61b662160e2caad5da1"},
+    "narrator": {"name": "Will", "provider": "elevenlabs_v4", "model_id": "eleven_v4", "voice_id": "bIHbv24MWmeRgasZH58o", "stability": 0.3, "style": 0.4, "tempo": 1.2, "hole": 0.15},
+    "you": {"name": "Harry", "provider": "elevenlabs_v4", "model_id": "eleven_v4", "voice_id": "SOYHLrjzK2X1ezoPC6cr", "stability": 0.35, "style": 0.3, "tempo": 1.08, "hole": 0.15},
+    "mom": {"name": "Sarah", "provider": "elevenlabs_v4", "model_id": "eleven_v4", "voice_id": "R8UMJsR87MIxbIqtccnd", "stability": 0.35, "style": 0.3, "tempo": 1.1, "hole": 0.15},
+    "dad": {"name": "Brian", "provider": "elevenlabs_v4", "model_id": "eleven_v4", "voice_id": "nPczCjzI2devNBz1zQrb", "stability": 0.3, "style": 0.4, "tempo": 1.12, "hole": 0.15},
     "nina": {"name": "Gentle Sister", "provider": "elevenlabs", "model_id": "eleven_v3", "voice_id": "6889b628662160e2caad5dbc"},
     "kowalski": {"name": "Sedate Grandma", "provider": "elevenlabs", "model_id": "eleven_v3", "voice_id": "6889b620662160e2caad5da6"},
     "rosa": {"name": "Elegant Lady", "provider": "elevenlabs", "model_id": "eleven_v3", "voice_id": "6889b621662160e2caad5da8"},
