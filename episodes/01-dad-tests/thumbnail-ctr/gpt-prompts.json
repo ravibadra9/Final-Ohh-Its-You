@@ -1,0 +1,38 @@
+{
+ "common": "CHARACTERS: The attached pictures show the characters of my own animated series, use only their identity. The HERO: a boy of fifteen, completely bald round white head, tan bandage on his cheek, ORANGE hoodie with white strings and purple tips, navy trousers. DAD: messy grey hair, thick grey moustache, round navy glasses, brown jacket with crossed dark collar, a pencil behind his ear.\nART STYLE: glossy modern cartoon thumbnail art, thick clean black outlines, smooth cel shading with shiny highlights, very big expressive eyes, glowing coloured rim light, saturated colours, a simple dark background so the faces pop.\nRULES: funny and warm family adventure, family friendly, nobody is hurt. Very big faces, one clear moment that is understood in one second at phone size. 16:9. No text except what is written above, spelled exactly, in huge very thick letters with an outline. No logo, no watermark, no arrows. Bottom right corner empty. Original design, do not copy any other channel.",
+ "S1": {
+  "refs": [
+   "../THUMBNAIL-FINAL.jpg",
+   "../THUMBNAIL-GPT-A.jpg"
+  ],
+  "prompt": "The secret is found. FRONT, very big, extreme close-up on the left: the HERO holds an open old notebook under his face, golden light shines out of the pages onto his face, one eye huge and round, the other half closed, open wavy mouth, sweat drop, he cannot believe what he reads. The cover of the notebook faces us and says \"TOP SECRET\" in red stamped letters. A thick red double exclamation mark \"!!\" with a white outline above his head, small shock lines. BEHIND him on the right, big, in the dark doorway with a strong red rim light: DAD, caught, pale, sweating, gritted teeth, both hands on his cheeks. Dark purple background with a few floating golden sparks."
+ },
+ "S2": {
+  "refs": [
+   "../THUMBNAIL-FINAL.jpg",
+   "../THUMBNAIL-GPT-A.jpg"
+  ],
+  "prompt": "FRONT, very big, extreme close-up on the left: DAD looks straight into the camera in panic, finger on his lips, huge eyes, many sweat drops, he begs us to keep the secret, his other hand hides a blue notebook behind his back. White speech bubble at the top left: \"SHHH!\" BEHIND him on the right, bright and clear, he does not notice that we see it: the HERO, totally bored with half-closed eyes, holds up a whole shiny blue car above his head with ONE hand, like a tray, while he looks at the phone in his other hand. Golden glow around the car. Dark garage, purple and blue light."
+ },
+ "S3": {
+  "refs": [
+   "../THUMBNAIL-FINAL.jpg",
+   "../THUMBNAIL-GPT-A.jpg"
+  ],
+  "prompt": "Tug of war with gravity. LOWER LEFT: DAD, very big, seen from the front, stands on the floor in total panic, huge eyes behind his glasses, sweat flying, gritted teeth, no nose, only his grey moustache, and pulls down with both hands on the two long stretched strings of an orange hoodie. UPPER RIGHT, with clear empty space between the two of them: the HERO, very big, floats weightless near the ceiling like a balloon on those strings, his body tilted, arms relaxed, totally bored half-closed eyes, looking at us. A slipper, a spoon and a pencil float around him. White speech bubble from DAD at the top left: \"YOU'RE NORMAL!\" Night bedroom, dark purple background, turquoise glow around the hero."
+ },
+ "S4": {
+  "refs": [
+   "../THUMBNAIL-FINAL.jpg",
+   "../THUMBNAIL-GPT-A.jpg"
+  ],
+  "prompt": "Epic and warm. The HERO flies up through the clouds like a rocket at night, very big, one fist forward toward the camera, calm half-closed eyes and for the first time a tiny proud smile, golden energy glow around him. DAD hangs around his neck from behind, very big face next to the hero's face, eyes squeezed shut, screaming with an open mouth, glasses crooked, tears of joy flying away. Below them a round hole punched through dark storm clouds, a huge full moon behind them, strong blue and gold rim light, speed lines. No text at all."
+ },
+ "S5": {
+  "refs": [
+   "../THUMBNAIL-FINAL.jpg",
+   "../THUMBNAIL-GPT-A.jpg"
+  ],
+  "prompt": "FRONT, very big, extreme close-up on the right: the HERO, completely bored, half-closed eyes, holds a torn-off light blue refrigerator door up in one hand, the metal handle is crushed in the shape of his fingers. LEFT, just as big, their faces almost touch: DAD leans in and stares at the crushed handle, one eye huge behind his glasses, jaw dropped, blue with shock, his pencil snaps in two. A thick red double exclamation mark \"!!\" with a white outline between them. White label at the bottom left on a red tag: \"TEST 215\". Dark purple kitchen background with yellow light from the open fridge."
+ }
+}
