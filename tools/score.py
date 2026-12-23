@@ -46,136 +46,59 @@ def drum(k):
     if k=='clap':t=tt(.20);x=sosfilt(butter(2,[900,3800],'band',fs=SR,output='sos'),r.uniform(-1,1,len(t)));return edge(x*(np.exp(-t*24)+.7*(t>.012)*np.exp(-(t-.012)*30)),.001,.03)
     if k=='brush':t=tt(.16);x=sosfilt(butter(2,[1800,6500],'band',fs=SR,output='sos'),r.uniform(-1,1,len(t)));return edge(x*np.exp(-t*26),.004,.03)
 # ---------- harmony
-CH=dict(C=(48,52,55),Am=(45,48,52),F=(41,45,48),G=(43,47,50),Em=(40,43,47),Dm=(38,41,45),E=(40,44,47),Bb=(46,50,53),Fm=(41,44,48),Ab=(44,48,51),Eb=(51,55,58),Cm=(48,51,55),Gm=(43,46,50))
-# Dad's theme. it is only complete in the last bedroom scene
+# One slow piece for the whole film. Every mood plays on the same beat and over the same eight chords, so any two of them can overlap without a clash.
+BEAT=60/78;BAR=4*BEAT
+CH=dict(C=(48,52,55),Am=(45,48,52),F=(41,45,48),G=(43,47,50))
+BRIGHT=['C','Am','F','G','C','Am','F','C'];DARK=['Am','Am','F','G','Am','Am','F','Am']
+# Dad's theme, a lullaby
 TH=[[(0,76,1),(1,79,1),(2,81,1.5),(3.5,79,.5)],[(0,76,1),(1,74,1),(2,72,2)],[(0,77,1),(1,81,1),(2,79,1.5),(3.5,77,.5)],[(0,74,1),(1,76,.5),(1.5,74,2.5)],
-    [(0,76,1),(1,79,1),(2,84,1.5),(3.5,83,.5)],[(0,81,1),(1,79,1),(2,76,2)],[(0,77,1),(1,76,1),(2,74,1),(3,71,1)],[(0,72,4)]]
-THC=['C','Am','F','G','C','Am','F','C']
-class Cue:
-    def __init__(s,d):s.d=d;s.b=np.zeros((2,int((d+4)*SR)))
+    [(0,76,1),(1,79,1),(2,84,1.5),(3.5,83,.5)],[(0,81,1),(1,79,1),(2,76,2)],[(0,77,1),(1,76,1),(2,74,2)],[(0,72,4)]]
+class Cue:  # t is film time, a section only keeps its own window
+    def __init__(s,a,b):s.a=a;s.d=b-a;s.b=np.zeros((2,int((s.d+4)*SR)))
     def put(s,x,t,g=1,p=0):
-        i=int(t*SR)
-        if t>=s.d-.02 or i<0:return
-        n=min(len(x),s.b.shape[1]-i);s.b[0,i:i+n]+=x[:n]*g*np.cos((p+1)*np.pi/4)*1.3;s.b[1,i:i+n]+=x[:n]*g*np.sin((p+1)*np.pi/4)*1.3
-def bars(c,bpm,beats=4):
-    b=60/bpm;n=int(np.ceil(c.d/(b*beats)))
-    return b,[(i,i*b*beats) for i in range(n)]
-hum=lambda:float(R.normal(0,.006))
-def play(c,bpm=108,ch=('C','Am','F','G'),mel=1,lift=0):  # light and cheeky: plucked strings, marimba, brushes
-    b,B=bars(c,bpm);M=[[(0,76),(1.5,79),(2.5,76)],[(.5,72),(1.5,76),(3,74)],[(0,77),(1.5,81),(2.5,77)],[(.5,74),(1,76),(1.5,74),(3,71)],[(0,79),(1.5,84),(2.5,79)],[(.5,81),(1.5,79),(3,76)],[(0,77),(1,76),(2,74)],[(0,79),(.5,77),(1,74),(3,67)]]
-    for i,t in B:
-        q=CH[ch[i%len(ch)]]
-        c.put(bass(q[0]),t,.52);c.put(bass(q[2]-12 if q[2]>50 else q[2]),t+2*b,.42)
-        for k in(1,3):
-            for j,n in enumerate(q):c.put(pizz(n+12),t+k*b+.012*j+hum(),.30,-.35)
-        for k in range(8):c.put(drum('shk'),t+k*b/2,.055+.04*(k%2),.5)
-        for k in(1,3):c.put(drum('brush'),t+k*b,.10,.2)
-        if mel and i%4!=3 or i%8==7:
-            for k,n in M[i%8]:c.put(mar(n+lift),t+k*b+hum(),.34,.3)
-def sneak(c,bpm=92,ch=('Am','Am','Dm','E')):  # something is wrong: tiptoe strings
-    b,B=bars(c,bpm)
-    for i,t in B:
-        q=CH[ch[i%len(ch)]];w=(q[0],q[1],q[2],q[1])
-        for k in range(4):c.put(pizz(w[k]+(0 if q[0]>42 else 12)),t+k*b+hum(),.52,-.2)
-        for k in(1.5,3.5):c.put(pizz(q[2]+24),t+k*b,.18,.4)
-        if i%2:
-            for k,n in((0,q[2]+24),(.5,q[2]+23),(1,q[1]+24)):c.put(mar(n),t+k*b+2*b,.26,.35)
-        if i%4==0:c.put(bow(q[0]+24,3.6*b,.8,1300),t,.07)
-def sport(c,bpm=126,ch=('Am','F','C','G')):
-    b,B=bars(c,bpm)
-    for i,t in B:
-        q=CH[ch[i%len(ch)]]
-        for k in range(8):c.put(bass(q[0]+(12 if k%4==3 else 0),.35),t+k*b/2,.40)
-        for k in(0,2):c.put(drum('kick'),t+k*b,.75)
-        for k in(1,3):c.put(drum('clap'),t+k*b,.30,.1)
-        for k in range(8):c.put(drum('shk'),t+k*b/2,.09,.4)
-        for k in(0,1.5,3):
-            for j,n in enumerate(q):c.put(pluck(n+12,.8,3200,.985),t+k*b+.010*j,.20,-.3)
-        for k,n in(((0,q[2]+24),(1,q[2]+26),(1.5,q[2]+24),(3,q[1]+24)) if i%2 else ((0,q[1]+24),(2,q[2]+24))):c.put(bow(n,.5*b,.03,3000),t+k*b,.15,.25)
-def run(c,bpm=152,ch=('C','G','Am','F')):  # too fast: plucked race
-    b,B=bars(c,bpm)
-    for i,t in B:
-        q=CH[ch[i%len(ch)]];a=[q[0]+12,q[1]+12,q[2]+12,q[0]+24,q[2]+12,q[1]+12,q[2]+12,q[1]+24]
-        for k in range(8):c.put(pizz(a[k]),t+k*b/2,.34,-.3+.08*k)
-        c.put(bass(q[0],.4),t,.5);c.put(bass(q[0],.4),t+2*b,.45)
-        for k in(0,2):c.put(drum('kick'),t+k*b,.5)
-        for k in(1,3):c.put(drum('brush'),t+k*b,.20)
-        for k in range(8):c.put(drum('shk'),t+k*b/2,.07,.4)
-        if i%2==0:
-            for k,n in((0,q[2]+24),(1,q[0]+36),(2,q[2]+24)):c.put(mar(n),t+k*b,.28,.3)
-def tender(c,bpm=66,ch=('Am','F','C','G'),mel=1):  # one piano, a lot of air
-    b,B=bars(c,bpm);M=[[(1,76),(2.5,74)],[(0,72)],[(1,76),(2,79)],[(0,74)],[(1,81),(2.5,79)],[(0,77),(2,76)],[(0,76)],[(1,71),(2,74)]]
-    for i,t in B:
-        q=CH[ch[i%len(ch)]]
-        for k,n in((0,q[0]),(1,q[2]),(2,q[0]+12),(3,q[1]+12)):c.put(piano(n+(12 if q[0]<43 and k else 0)),t+k*b+hum(),.30,-.25)
-        for n in q:c.put(bow(n+12,3.9*b,.9,1200),t,.055,.3)
-        if mel:
-            for k,n in M[i%8]:c.put(piano(n),t+k*b+hum(),.36,.2)
-def theme(c,bpm=72,v='piano',strings=0,start=0):  # Dad's lullaby
-    b,B=bars(c,bpm);I={'piano':piano,'mbox':mbox}[v]
-    for i,t in B:
-        j=(i+start)%8;q=CH[THC[j]]
-        for k,n in((0,q[0]),(1,q[2]),(2,q[1]+12),(3,q[2])):c.put((piano if v=='piano' else mbox)(n+12),t+k*b+hum(),.22 if v=='piano' else .17,-.3)
+        i=int((t-s.a)*SR)
+        if t-s.a>=s.d:return
+        if i<0:x=x[-i:];i=0
+        n=min(len(x),s.b.shape[1]-i)
+        if n>0:s.b[0,i:i+n]+=x[:n]*g*np.cos((p+1)*np.pi/4)*1.3;s.b[1,i:i+n]+=x[:n]*g*np.sin((p+1)*np.pi/4)*1.3
+def bars(c):return [(i,i*BAR) for i in range(max(0,int((c.a-4)/BAR)),int((c.a+c.d)/BAR)+1)]
+hum=lambda:float(R.normal(0,.005))
+def bed(c,q,t,g=.07,cut=1300):  # the soft strings that never stop: they glue the moods together
+    for k,n in enumerate(q):c.put(bow(n+12,BAR+.5,1.1,cut),t-.35,g,-.3+.3*k)
+def fun(c):  # easy and smiling: soft guitar, a few marimba notes, a light shaker
+    M={0:[(1,76),(2.5,79)],1:[(1,76)],2:[(1,77),(2.5,81)],3:[(1.5,74)],4:[(1,79),(2.5,84)],5:[(1.5,79)],6:[(1,77),(2.5,76)],7:[(1,72)]}
+    for i,t in bars(c):
+        j=i%8;q=CH[BRIGHT[j]];bed(c,q,t,.05);a=(q[0]+12,q[2]+12,q[1]+24,q[2]+12,q[0]+24,q[2]+12,q[1]+24,q[2]+12)
+        for k in range(8):c.put(pluck(a[k],1.5,2400,.992),t+k*BEAT/2+hum(),.24 if k%2==0 else .17,-.3+.05*k)
+        c.put(bass(q[0],1.5),t,.40);c.put(bass(q[2],1.2),t+2*BEAT,.26)
+        v=(i//8)%3  # three turns of eight bars, so three minutes do not sound like one loop
+        for k in range(4):c.put(drum('shk'),t+(k+.5)*BEAT,.05 if v!=1 else .025,.4)
+        for k,n in M[j]:c.put(mar(n),t+k*BEAT+hum(),(.26,.0,.14)[v],.3)
+        for k,n,l in TH[j]:c.put(mbox(n),t+k*BEAT+hum(),(.0,.0,.17)[v],.2)
+        if v==1 and j%2:c.put(piano(q[1]+24),t+2*BEAT,.16,.2)
+def warm(c,full=0):  # Dad's lullaby on the piano
+    for i,t in bars(c):
+        j=i%8;q=CH[BRIGHT[j]];bed(c,q,t,.085+.03*full,1500);c.put(bass(q[0],2.0),t,.22+.08*full)
+        for k,n in((0,q[0]+12),(1,q[2]+12),(2,q[1]+24),(3,q[2]+12)):c.put(piano(n),t+k*BEAT+hum(),.19,-.25)
         for k,n,l in TH[j]:
-            c.put(I(n),t+k*b+hum(),.44,.12)
-            if strings>1:c.put(bow(n,l*b,.10,2600),t+k*b,.13,.2)
-        if strings:
-            for n in q:c.put(bow(n+12,3.95*b,.6,1500),t,.08,-.1)
-            c.put(bass(q[0],1.6),t,.30)
-def waltz(c,bpm=132,fast=0):  # the old tape: a music box in three
-    b,B=bars(c,bpm,3);ch=('C','C','G','G','F','C','G','C');M=[[(0,79),(2,76)],[(0,84)],[(0,83),(2,79)],[(0,74)],[(0,81),(1,79),(2,77)],[(0,76)],[(0,74),(1,76),(2,71)],[(0,72)]]
-    for i,t in B:
-        q=CH[ch[i%8]];c.put(mbox(q[0]+12),t,.30,-.2)
-        for k in(1,2):
-            for n in q[1:]:c.put(mbox(n+24),t+k*b+hum(),.11,.2)
-        for k,n in M[i%8]:c.put(mbox(n+(12 if fast else 0)),t+k*b,.40)
-        if fast:
-            for k in range(3):c.put(pizz(q[k]+12),t+k*b,.3,-.3)
-def mist(c,ch=('Am','F','Dm','E'),pulse=0):  # tension: low held strings
-    b=1.0
-    for i in range(int(np.ceil(c.d/4))):
-        q=CH[ch[i%len(ch)]];t=i*4
-        for n in(q[0],q[2],q[0]+12):c.put(bow(n,4.2,1.1,900),t,.15,-.2+.2*(n%3))
-        c.put(piano(q[2]+24),t+1,.16,.4);c.put(piano(q[1]+24),t+2.5,.12,.4)
-        if pulse:
-            for k in range(4):c.put(drum('tom'),t+k,.22)
-def storm(c,bpm=138,ch=('Am','Am','F','E'),grow=1):  # short bows, low drums
-    b,B=bars(c,bpm)
-    for i,t in B:
-        q=CH[ch[i%len(ch)]];u=.75+.35*min(1,t/max(8,c.d))*grow
-        for k in range(8):c.put(bow(q[(0,2,1,2)[k%4]]+12,.20*b*2,.018,2200),t+k*b/2,(.26 if k%4==0 else .17)*u,-.3+.1*(k%3))
-        for k in(0,1.5,2,3.5):c.put(drum('tom'),t+k*b,.36*u)
-        c.put(bass(q[0],1.0),t,.42*u);c.put(bow(q[0]+24,3.9*b,.35,2000),t,.09*u,.25)
-        if i%2:c.put(bow(q[2]+24,1.9*b,.2,2400),t+2*b,.10*u,.3)
-def hero(c,bpm=132,ch=('F','G','Am','C','F','G','C','C')):  # no powers, only a winch
-    b,B=bars(c,bpm)
-    for i,t in B:
-        q=CH[ch[i%len(ch)]];u=min(1.1,.7+.08*i)
-        for k in range(8):c.put(bow(q[k%3]+12,.22*b*2,.018,2600),t+k*b/2,.17*u,-.3)
-        for k in(0,1,2,3):c.put(drum('tom'),t+k*b,(.45 if k%2==0 else .28)*u)
-        c.put(bass(q[0],1.2),t,.45*u)
-        for k,n,l in TH[i%8]:c.put(bow(n-12+(5 if 0 else 0),l*b*.95,.05,3000),t+k*b,.24*u,.15)
-def fly(c,bpm=88,full=1):  # above the clouds: the theme with room to move
-    b,B=bars(c,bpm)
-    for i,t in B:
-        j=i%8;q=CH[THC[j]];a=[q[0]+12,q[2]+12,q[0]+24,q[1]+24,q[2]+24,q[1]+24,q[0]+24,q[2]+12]
-        for k in range(8):c.put(pluck(a[k],1.6,2800,.994),t+k*b/2+hum(),.20,-.35+.1*k)
-        for n in q:c.put(bow(n+12,4*b,.5,1700),t,.10*full,.1)
-        c.put(bass(q[0],1.8),t,.38)
-        for k,n,l in TH[j]:c.put(bow(n,l*b,.09,3000),t+k*b,.20*full,.15);c.put(mbox(n),t+k*b,.22,.2)
-def uke(c,bpm=100,ch=('C','Am','F','G'),mel=0):  # the beach
-    b,B=bars(c,bpm)
-    for i,t in B:
-        q=CH[ch[i%len(ch)]]
-        for k,g in((0,.30),(1,.22),(1.5,.17),(2.5,.17),(3,.24)):
-            for j,n in enumerate((q[0]+24,q[1]+12,q[2]+12,q[1]+24)):c.put(pluck(n,.9,3400,.985),t+k*b+.013*j,g*.8,-.15)
-        c.put(bass(q[0],1.0),t,.34);c.put(bass(q[2],.8),t+2*b,.26)
-        if mel:
-            for k,n,l in TH[i%8]:c.put(whistl(n,l*b*.9),t+k*b,.13,.25)
-def swell(c):  # everything he never said, rising
-    q=(45,52,57,60,64,69,72,76)
-    for i,n in enumerate(q):c.put(bow(n,max(.6,c.d-i*c.d/9),1.0,1400+220*i),i*c.d/9,.12+.012*i,-.4+.1*i)
-    for k in range(int(c.d*3)):c.put(drum('tom'),k/3,.08+.35*k/(c.d*3))
+            c.put(piano(n),t+k*BEAT+hum(),.36,.12)
+            if full:c.put(bow(n,l*BEAT+.15,.14,2300),t+k*BEAT,.10,.2)
+def suspense(c):  # low strings, a quiet pulse, one piano note hanging in the air
+    for i,t in bars(c):
+        j=i%8;q=CH[DARK[j]];bed(c,q,t,.10,950);c.put(bow(q[0],BAR+.5,1.1,700),t-.35,.12)
+        for k in range(4):c.put(pizz(q[0]+12 if k%2==0 else q[2]+12),t+k*BEAT+hum(),.25,-.15)
+        for k,n in(((1.5,q[2]+24),) if j%2==0 else ((2.5,q[1]+24),)):c.put(piano(n),t+k*BEAT,.20,.35)
+def tension(c):  # the bridge: the same pulse, now with bows and soft drums. it grows, it does not jump
+    for i,t in bars(c):
+        j=i%8;q=CH[DARK[j]];bed(c,q,t,.11,1500);c.put(bass(q[0],1.6),t,.40);c.put(bass(q[0],1.0),t+2*BEAT,.28)
+        for k in range(8):c.put(bow(q[(0,2,1,2)[k%4]]+12,.42,.05,1700),t+k*BEAT/2,.15 if k%4==0 else .10,-.25+.07*k)
+        for k,g in((0,.26),(1.5,.13),(2,.22),(3,.13)):c.put(drum('tom'),t+k*BEAT,g)
+        if j%2==0:c.put(bow(q[2]+24,BAR,.9,1800),t,.07,.3)
+def soar(c):  # above the clouds: the lullaby with its wings out
+    for i,t in bars(c):
+        j=i%8;q=CH[BRIGHT[j]];bed(c,q,t,.12,1900);c.put(bass(q[0],2.0),t,.36);a=(q[0]+12,q[2]+12,q[0]+24,q[1]+24,q[2]+24,q[1]+24,q[0]+24,q[2]+12)
+        for k in range(8):c.put(pluck(a[k],1.6,2600,.994),t+k*BEAT/2+hum(),.18,-.35+.1*k)
+        for k,n,l in TH[j]:c.put(bow(n,l*BEAT+.15,.12,2600),t+k*BEAT,.17,.15);c.put(piano(n),t+k*BEAT,.20,.1)
 G=globals()
 # ---------- the episode on one clock
 parts=[p for p in sorted(glob.glob(os.path.join(E,'[0-9]*'))) if os.path.isdir(p)];at={};V=[];T=0;amb=[]
@@ -186,33 +109,37 @@ for p in parts:
     x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',p+'/mix.wav','-ac','2','-ar',str(SR),'-f','f32le','-'],capture_output=True).stdout,np.float32).reshape(-1,2).T
     w=int(round((T+n)*SR))-int(round(T*SR));amb.append(np.pad(x[:,:w],((0,0),(0,max(0,w-x.shape[1])))));T+=n
 film=np.concatenate(amb,1);N=film.shape[1];mu=np.zeros((2,N))
-exec(compile(open(os.path.join(E,'shared','score.py'),encoding='utf8').read(),'score.py','exec'))  # gives CUES: (part, shot, mood or None, options)
+exec(compile(open(os.path.join(E,'shared','score.py'),encoding='utf8').read(),'score.py','exec'))  # gives CUES: (part, shot, mood, options) and DIPS: (from shot), (to shot), dB
 cues=[]
-for p,s,m,*o in CUES:
-    if (p,s) not in at:sys.exit(f'score: no shot "{s}" in part {p}')
-    o=dict(o[0]) if o else {};cues.append((at[p,s]+o.pop('dt',0),m,o,f'{p} {s}'))
-if any(b[0]<=a[0] for a,b in zip(cues,cues[1:])):sys.exit('score: cues are out of order: '+', '.join(b[3] for a,b in zip(cues,cues[1:]) if b[0]<=a[0]))
-ir=np.random.default_rng(5).normal(0,1,(2,int(1.5*SR)))*np.exp(-np.arange(int(1.5*SR))/SR*4.2);ir=np.array([lp(hp(q,250),3800) for q in ir]);ir/=np.sqrt((ir**2).sum(1,keepdims=True))
+for p,k,m,*o in CUES:
+    if (p,k) not in at:sys.exit(f'score: no shot "{k}" in part {p}')
+    cues.append((at[p,k],m,dict(o[0]) if o else {},f'{p} {k}'))
+short=[b[3] for a,b in zip(cues,cues[1:]) if b[0]-a[0]<15]
+if short:sys.exit('score: a mood needs at least 15 s before the next one: '+', '.join(short))
+ir=np.random.default_rng(5).normal(0,1,(2,int(1.8*SR)))*np.exp(-np.arange(int(1.8*SR))/SR*3.4);ir=np.array([lp(hp(q,250),3400) for q in ir]);ir/=np.sqrt((ir**2).sum(1,keepdims=True))
+XF=6.0  # seconds in which the old mood leaves while the new one arrives
 for i,(t,m,o,name) in enumerate(cues):
-    if not m:continue
-    end=cues[i+1][0] if i+1<len(cues) else T;cut=o.pop('cut',0);g=o.pop('g',0);d=end-t;c=Cue(d);G[m](c,**o);x=c.b
-    x=x+.20*np.array([fftconvolve(q,r)[:x.shape[1]] for q,r in zip(x,ir)])
-    f=.10 if cut else min(1.1,d*.3);k=int(d*SR);n=int(f*SR);tail=np.ones(x.shape[1]);tail[k-(0 if cut else n//2):]=0;j=k-(0 if cut else n//2);w=min(n,x.shape[1]-j);tail[j:j+w]=np.linspace(1,0,w)**1.5;x=x*tail
-    a=min(int(.02*SR),x.shape[1]);x[:,:a]*=np.linspace(0,1,a)
-    e=np.sqrt(np.convolve((x[:,:k]**2).mean(0)[::48],np.ones(400)/400,'same'));lev=e[e>e.max()*.2].mean() if e.max()>0 else 1
-    x=x/lev*10**((-24.5+g)/20);x=np.tanh(x/.17)*.17;s=int(t*SR);w=min(x.shape[1],N-s);mu[:,s:s+w]+=x[:,:w]
+    first,last=i==0,i==len(cues)-1;a=0 if first else t-XF/2;b=T if last else cues[i+1][0]+XF/2;g=o.pop('g',0);c=Cue(a,b);G[m](c,**o);x=c.b;k=int((b-a)*SR)
+    x=(x+.26*np.array([fftconvolve(q,r)[:x.shape[1]] for q,r in zip(x,ir)]))[:,:k]
+    e=np.sqrt(np.convolve((x**2).mean(0)[::48],np.ones(3000)/3000,'same'));x=x/np.median(e)*10**((-25.5+g)/20);x=np.tanh(x/.17)*.17
+    f=np.ones(k);n=int((1.0 if first else XF)*SR);f[:n]*=np.sin(np.linspace(0,np.pi/2,n));n=int((3.0 if last else XF)*SR);f[-n:]*=np.cos(np.linspace(0,np.pi/2,n))
+    s_=int(a*SR);w=min(k,N-s_);mu[:,s_:s_+w]+=(x*f)[:,:w]
+# a few big moments breathe out: the music sinks and comes back, it never stops
+dip=np.zeros(N//480+1);tc=np.arange(len(dip))/100
+for (p,k),(q,l),depth in DIPS:
+    a,b=at[p,k],at[q,l];dip=np.maximum(dip,depth*np.clip((tc-a+1.2)/1.2,0,1)*np.clip((b+2.0-tc)/2.0,0,1))
 # ---------- under the voices: down while somebody speaks, up in the gaps, and a small hole where words live
 V.sort();J=[]
 for a,b in V:
-    if J and a-J[-1][1]<.45:J[-1][1]=max(b,J[-1][1])
+    if J and a-J[-1][1]<1.6:J[-1][1]=max(b,J[-1][1])
     else:J.append([a,b])
 q=np.zeros(N//480+1)
-for a,b in J:q[int((a-.10)*100):int((b+.12)*100)]=1
+for a,b in J:q[max(0,int((a-.35)*100)):int((b+.25)*100)]=1
 z=0;g=np.zeros(len(q))
-for i,v in enumerate(q):z+=(v-z)*(.16 if v>z else .035);g[i]=z
+for i,v in enumerate(q):z+=(v-z)*(.045 if v>z else .012);g[i]=z
 g=np.interp(np.arange(N),np.arange(len(g))*480,g)
 mu=np.array([hp(x,70) for x in mu]);mid=np.array([sosfilt(butter(1,[1100,3400],'band',fs=SR,output='sos'),x) for x in mu]);mu=mu-.38*mid*g
-DUCK=6.5;mu=mu*10**(-DUCK*g/20)
+DUCK=5.0;dip=np.convolve(np.pad(dip,50,'edge'),np.hanning(101)/np.hanning(101).sum(),'valid')[:len(dip)];mu=mu*10**(-(DUCK*g+np.interp(np.arange(N),np.arange(len(dip))*480,dip))/20)
 db=lambda x:20*np.log10(max(1e-9,np.sqrt((x**2).mean())))
 sp=g>.9;print(f'voice {db(film[:,sp]):.1f} dB, music under it {db(mu[:,sp]):.1f} dB, music in the gaps {db(mu[:,(g<.2)&(abs(mu).max(0)>1e-4)]):.1f} dB, music on {100*(np.abs(mu).max(0)[::4800]>.002).mean():.0f}% of the film')
 out=film+mu;w=os.path.join(E,'music-mix.wav');src=out.T.astype(np.float32).tobytes()

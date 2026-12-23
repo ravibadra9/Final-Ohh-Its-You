@@ -7,7 +7,7 @@ TOI, measured on 39 s of its biggest hit, is **nearly silent between lines**. Th
 1. One clear sound per visible action. At most about 75 events a minute, counting writing strokes.
 2. Put sounds in the gaps between words. The mixer ducks the rest.
 3. Bodies between 150 Hz and 3.5 kHz. Everything below 85 Hz and above 7.5 kHz is cut.
-4. **Every episode has background music** (the user, 23 Dec 2026: "bgm missing hai uske bina ajeeb sa lag rha hai"). Write the plan in `<episode>/shared/score.py`: from which shot, which mood. `join` composes it with `tools/score.py` and tucks it under the voices, about 14 dB lower while somebody speaks. Change the mood with the scene, keep one theme that returns, and go silent for a punchline, a shock or the biggest line. Not one loop under everything.
+4. **Every episode has background music, and it flows as one slow piece.** The user, 23 Dec 2026: first "bgm missing hai", then, about a score that changed mood every few shots and stopped for jokes, that it jumped and the beat was cut. So: one tempo and one chord loop for the whole film, a mood stays for a whole scene (the tool refuses less than 15 s), moods melt into each other over six seconds, and the music never stops. For a very big moment use `DIPS`, which only lowers it. Write the plan in `<episode>/shared/score.py`; `join` composes it with `tools/score.py` and ducks it slowly under the voices.
 5. One signature sound per episode, and it must pay off at the end.
 6. Real pauses. Leave .4 to 1.0 s after a joke in `lines.json`.
 7. Final loudness -14 to -15 LUFS.
