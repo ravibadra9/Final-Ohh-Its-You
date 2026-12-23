@@ -34,8 +34,8 @@ let hairMesh=null;if(o.hair){hairMesh=mesh(nets(o.hair.f,...o.hair.b),toon(o.hai
 const arms=[1,-1].map(s=>{const u=limb(top,.066,.06),l=limb(top,.06,.064),cuff=mesh(new THREE.CylinderGeometry(.069,.066,.04,20),top,2.6),h=hand(s,skin);body.add(u,l,cuff,h);return{s,u,l,cuff,h}});
 const pant=toon(o.pants||0x2b2f63);const legs=[1,-1].map(s=>{const u=limb(pant,.092,.08),l=limb(pant,.08,.074),sh=new THREE.Group();const m=mesh(nets(sd.uni(.05,sd.ell([0,.05,.05],[.075,.062,.13]),sd.ell([0,.075,-.02],[.066,.07,.075])),[-.1,-.03,-.13],[.1,.17,.21],.012),toon(o.shoe||0xffffff),3);const so=mesh(rbox(.158,.034,.30,.016),toon(o.sole||0x2c67ff),2.6);at(so,0,.006,.042);sh.add(m,so);g.add(u,l,sh);return{s,u,l,sh}});
 const f=face0();let last='';
-const P={hair:hairMesh,g,body,head,hs,arms,legs,f,k,
- drawFace(){const key=JSON.stringify(f)+(o.age||0);if(key===last)return;last=key;drawFace(cv.getContext('2d'),f,o);tx.needsUpdate=true},
+const P={o,hair:hairMesh,g,body,head,hs,arms,legs,f,k,
+ drawFace(){const key=JSON.stringify(f)+(o.age||0)+(o.browW||0);if(key===last)return;last=key;drawFace(cv.getContext('2d'),f,o);tx.needsUpdate=true},
  // targets in body space
  arm(i,tx_,ty,tz,rx=0,ry=0,rz=0,curl=.25,tc=curl,pole=null){const a=arms[i],s=V(a.s*.185,.875,0),[e,w]=ik(s,V(tx_,ty,tz),.215,.215,pole||V(a.s*.7,-.75,-.5));a.u.set(s,e);a.l.set(e,w);const d=w.clone().sub(e).normalize();a.cuff.position.copy(w).addScaledVector(d,-.005);a.cuff.quaternion.setFromUnitVectors(V(0,1,0),d);a.h.position.copy(w).addScaledVector(d,.02);a.h.quaternion.setFromUnitVectors(V(0,-1,0),d).multiply(new THREE.Quaternion().setFromEuler(new THREE.Euler(rx,ry,rz)));a.h.curl(curl,tc)},
  rest(t=0,sw=0){for(const i of[0,1]){const s=arms[i].s;P.arm(i,s*.295,.545+.004*Math.sin(t*2),.04+sw*s,0,-s*.9,0,.35)}},

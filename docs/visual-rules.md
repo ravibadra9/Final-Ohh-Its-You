@@ -1,5 +1,7 @@
 # Visual rules
 
+**New films use Look 2. Read `docs/look2.md` first: flat white characters with a heavy navy line, in front of textured, sunlit, well-filled sets without lines. Its checklist applies to every part.**
+
 ## What beats the competitor
 
 TOI holds the camera still, reuses 5 or 6 angles and cuts to change place. We do this instead:
