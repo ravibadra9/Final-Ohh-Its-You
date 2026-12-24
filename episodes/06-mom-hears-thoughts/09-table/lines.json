@@ -1,0 +1,162 @@
+[
+[
+"n1",
+"[warm] Back in the kitchen, she's still got her coat on. And there's the cake.",
+0.3
+],
+[
+"y1",
+"[sad] I didn't mean it.",
+0.45,
+"you"
+],
+[
+"m1",
+"[gentle] I know.",
+0.25,
+"mom"
+],
+[
+"y2",
+"[curious] How? You weren't listening.",
+0.25,
+"you"
+],
+[
+"m2",
+"[warm] I know what you sound like when you mean it.",
+0.3,
+"mom"
+],
+[
+"m3",
+"[curious] Do you know what I missed most today?",
+0.6,
+"mom"
+],
+[
+"y3",
+"[hopeful] My thoughts?",
+0.25,
+"you"
+],
+[
+"m4",
+"[warm] The noise.",
+0.35,
+"mom"
+],
+[
+"m5",
+"[amused] The toast. The shoes. The dinosaur. That song about the bus. All these years, I've had your head in my kitchen.",
+0.4,
+"mom"
+],
+[
+"y4",
+"[curious] But you could've closed that door any day. Why didn't you?",
+0.4,
+"you"
+],
+[
+"m6",
+"[quiet] Because then I'd be sitting in a quiet kitchen, wondering if you're all right.",
+1.0,
+"mom"
+],
+[
+"n2",
+"[gentle] You haven't said, I love you, out loud since you were seven. It's not that you don't think it. You think it four times a day. When she falls asleep on the sofa. When she waits at the gate. When she gives you the good pancakes, and keeps the burnt ones for herself.",
+0.9
+],
+[
+"n3",
+"[whispers] She heard every single one.",
+0.5
+],
+[
+"y5",
+"[quiet] I love you, Mom.",
+0.8,
+"you"
+],
+[
+"m7",
+"[crying] I heard that one too.",
+0.9,
+"mom"
+],
+[
+"n4",
+"[curious] And then the front door opens. It's your dad. With a second cake.",
+0.8
+],
+[
+"d1",
+"[casual] So. He found out.",
+0.35,
+"dad"
+],
+[
+"y6",
+"[shocked] Dad? Not you too!",
+0.25,
+"you"
+],
+[
+"d2",
+"[amused] Son. How do you think we always know what to get you?",
+0.2,
+"dad"
+],
+[
+"n5",
+"[mysterious] It turns out every parent can hear their children. It's the first rule of being a parent. Nobody ever tells you.",
+0.4
+],
+[
+"d3",
+"[proud] I can also hear the fridge.",
+0.45,
+"dad"
+],
+[
+"d4",
+"[curious] And that dinosaur. He's called Kevin, isn't he?",
+0.7,
+"dad"
+],
+[
+"y7",
+"[embarrassed] Maybe.",
+0.4,
+"you"
+],
+[
+"d5",
+"[serious] Good hat.",
+0.4,
+"dad"
+],
+[
+"n6",
+"[quiet] That night, you fall asleep in the middle of a thought. And the door stays open.",
+0.6
+],
+[
+"n7",
+"[warm] And in the morning, there are pancakes.",
+0.6
+],
+[
+"m8",
+"[deadpan] You're thinking about the cake again.",
+0.7,
+"mom"
+],
+[
+"n8",
+"[amused] You are.",
+0.8
+]
+]

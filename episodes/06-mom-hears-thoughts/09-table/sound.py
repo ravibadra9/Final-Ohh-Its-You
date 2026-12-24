@@ -1,0 +1,6 @@
+put(fx,tock(900,.10,40),sh('two slices')+.7,.09)
+for i in range(3):pop(sh('in my kitchen')+.10+i*(E_('in my kitchen')-sh('in my kitchen'))*.15,.07,420+60*i)
+tick(sh('you dont say it')+.9,.07);tick(sh('asleep on the sofa')+.2,.05);tick(sh('at the gate')+.2,.05);put(fx,tock(900,.10,40),sh('the good pancakes')+.2,.07);tick(sh('i heard that one too')+.1,.08)
+creak(sh('your dad')+.15,.6,.10,190);steps(sh('your dad')+.7,3,.40,.09);tick(sh('what to get you')+.3,.06);whoosh(sh('every parent')+.1,1.8,240,1000,.10);chime(sh('every parent')+1.6,(67,72,76,79),.12,.06)
+x_=tt(max(.5,E_('the fridge')-sh('the fridge')-.1));put(fx,fade(bp(np.sin(2*np.pi*120*x_)+.5*np.sin(2*np.pi*240*x_)+.25*np.sin(2*np.pi*480*x_),100,900),.15,.2),sh('the fridge')+.02,.07)
+pop(sh('hes called kevin')+.12,.10,360);note(sh('the door stays open')+.2,72,.07,3);birds(sh('there are pancakes')+.1,.03);put(fx,tock(900,.10,40),sh('there are pancakes')+.75,.10);tick(sh('the cake again')+.12,.09);chime(sh('end card')+.3,(72,76,79,84),.12,.08);tick(sh('end card')+2.4,.05)

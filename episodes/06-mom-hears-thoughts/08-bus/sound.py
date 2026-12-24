@@ -1,0 +1,4 @@
+put(fx,tock(700,.12,38),sh('under a bowl')+.35,.10);cloth(sh('the note')+.1,.12);note(sh('she turned it off')+.1,48,.10,2.4);note(sh('nothing')+.15,45,.10,2.6)
+clockstrike(sh('she asks')+.02,.05);cloth(sh('your hand goes up')+.1,.10);chime(sh('the ceiling opens')+.3,(72,76,79),.09,.05);steps(sh('the cake')+.02,5,.18,.09);note(sh('her coat is gone')+.05,45,.15,2);steps(sh('you run')+.02,12,.19,.09)
+engine(sh('the bus'),sh('one thing'),.10,.05);whoosh(sh('the bus')+1.5,.5,2400,900,.09);birds(sh('three miles away')+.4,.012);bark(sh('the dog')+.55,.16);bark(sh('the dog')+.85,.12);cloth(sh('she turns around')+.35,.12)
+engine(sh('without her')+.1,E_('without her')-.1,.13,.02);tick(sh('without her')+(E_('without her')-sh('without her'))*.66,.10);chime(sh('without her')+(E_('without her')-sh('without her'))*.74,(67,72,76),.12,.06)

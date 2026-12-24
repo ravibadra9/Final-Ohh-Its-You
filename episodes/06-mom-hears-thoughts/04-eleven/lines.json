@@ -1,0 +1,89 @@
+[
+[
+"n1",
+"[nervous] Three forty. Your teacher, Miss Newman, wants to see your mom. You're not worried. You should be worried.",
+0.25
+],
+[
+"w1",
+"[serious] He's not a bad student. But he's the quietest boy in this school. He's said eleven words this term.",
+0.25,
+"newman"
+],
+[
+"m1",
+"[surprised] Eleven?",
+0.35,
+"mom"
+],
+[
+"w2",
+"[serious] I counted.",
+0.2,
+"newman"
+],
+[
+"m2",
+"[amused] He said more than that on the way here.",
+0.25,
+"mom"
+],
+[
+"w3",
+"[curious] Sometimes I look at him, and I wonder if there's anything in there at all.",
+0.4,
+"newman"
+],
+[
+"n2",
+"[quiet] For a moment, your mother doesn't say anything.",
+0.6
+],
+[
+"m3",
+"[serious] There's a lot in there.",
+0.7,
+"mom"
+],
+[
+"w4",
+"[polite] I'm sure there is.",
+0.45,
+"newman"
+],
+[
+"m4",
+"[proud] He's not lazy. He's thinking about a dinosaur.",
+0.25,
+"mom"
+],
+[
+"y1",
+"[embarrassed] Mom.",
+0.2,
+"you"
+],
+[
+"m5",
+"[gentle] Sorry. A dinosaur with a hat.",
+0.25,
+"mom"
+],
+[
+"n3",
+"[sighs] You've never wanted to be invisible more than right now. And on the way out, you think:",
+0.4
+],
+[
+"t1",
+"[scared] Please don't tell Dad about the dinosaur.",
+0.15,
+"think"
+],
+[
+"m6",
+"[cheerful] Oh, your dad's going to love the dinosaur!",
+0.3,
+"mom"
+]
+]

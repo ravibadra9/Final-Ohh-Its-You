@@ -1,0 +1,77 @@
+[
+[
+"n1",
+"[mischievous] Tuesday night. Your birthday's on Friday. And somewhere in this house, there's a cake.",
+0.25
+],
+[
+"m1",
+"[casual] Don't think about the cake.",
+0.3,
+"mom"
+],
+[
+"y1",
+"[nervous] What cake?",
+0.25,
+"you"
+],
+[
+"m2",
+"[suspicious] You're thinking about the cake.",
+0.25,
+"mom"
+],
+[
+"y2",
+"[nervous] I'm not thinking about anything.",
+0.15,
+"you"
+],
+[
+"m3",
+"[deadpan] You're thinking about it with a fork.",
+0.45,
+"mom"
+],
+[
+"n2",
+"[amused] Here's the problem with your head. The harder you try not to think about something, the louder you think it. So you don't think about the cake. And you really don't think about the hallway cupboard.",
+0.35
+],
+[
+"m4",
+"[casual] It's in the cupboard, in the hall.",
+0.4,
+"mom"
+],
+[
+"y3",
+"[surprised] I didn't say that!",
+0.12,
+"you"
+],
+[
+"m5",
+"[amused] You thought it so loudly, I heard the door.",
+0.15,
+"mom"
+],
+[
+"n3",
+"[whispers] And she's right. Top shelf. Behind the toaster you broke when you were nine, and never told anybody about.",
+0.35
+],
+[
+"m6",
+"[casual] I knew about the toaster.",
+0.55,
+"mom"
+],
+[
+"m7",
+"[amused] And if you touch that cake, I will know before you do.",
+0.45,
+"mom"
+]
+]

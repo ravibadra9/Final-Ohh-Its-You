@@ -1,0 +1,135 @@
+[
+[
+"n1",
+"[quiet] Friday. You're sixteen.",
+0.4
+],
+[
+"n2",
+"[curious] There are pancakes on the table, under a bowl. And there's a note.",
+0.35
+],
+[
+"m1",
+"[gentle] Happy birthday. I'm going to Aunt Delia's tonight, for a few days. You were right. Everybody should have their own head. So I turned it off. Love, Mom. [warm] P.S. Eat something.",
+0.4,
+"mom"
+],
+[
+"t1",
+"[sad] Mom? I'm sorry.",
+0.5,
+"think"
+],
+[
+"n3",
+"[quiet] Nothing.",
+1.1
+],
+[
+"t2",
+"[crying] I'm really sorry.",
+0.4,
+"think"
+],
+[
+"n4",
+"[sad] It's so quiet in there.",
+1.0
+],
+[
+"n5",
+"[curious] In maths, Miss Newman asks a question. You know the answer. You think it as loudly as you can. But nobody's going to say it for you anymore.",
+0.45
+],
+[
+"y1",
+"[nervous] Forty-two?",
+1.0,
+"you"
+],
+[
+"w1",
+"[amazed] Yes. That's right!",
+0.7,
+"newman"
+],
+[
+"n6",
+"[nervous] At half past five, you run home. There's a cake on the table, with your name on it. [scared] And her coat is gone.",
+0.45
+],
+[
+"n7",
+"[excited] The bus leaves at six. You run!",
+0.35
+],
+[
+"n8",
+"[sad] And there she is, at the bus stop. She once heard you from three miles away. Now it's a hundred metres, and she can't hear a thing.",
+0.5
+],
+[
+"t3",
+"[scared] Mom! Wait! Mom!",
+0.3,
+"think"
+],
+[
+"b1",
+"[casual] You getting on, love?",
+0.55,
+"busdriver"
+],
+[
+"n9",
+"[serious] So you do the one thing you've never had to do. You open your mouth.",
+0.45
+],
+[
+"y2",
+"[shouting] Mom!",
+1.0,
+"you"
+],
+[
+"n10",
+"[amazed] The whole street hears it. The dog hears it. And she turns around.",
+0.6
+],
+[
+"m2",
+"[crying] I heard that one.",
+1.0,
+"mom"
+],
+[
+"y3",
+"[crying] I said it with my mouth.",
+0.35,
+"you"
+],
+[
+"m3",
+"[warm] I know. That's twelve words this term.",
+0.35,
+"mom"
+],
+[
+"y4",
+"[proud] Thirteen. I answered a question in maths.",
+0.4,
+"you"
+],
+[
+"m4",
+"[amazed] Out loud?",
+0.4,
+"mom"
+],
+[
+"n11",
+"[warm] And the bus leaves without her.",
+0.55
+]
+]

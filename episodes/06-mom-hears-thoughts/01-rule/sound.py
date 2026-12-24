@@ -1,0 +1,7 @@
+creak(sh('tuesday')+.02,.5,.09,190);steps(sh('tuesday')+.3,3,.36,.08);cloth(sh('four out of twenty')+.05,.14)
+for i in range(3):pop(sh('the lie')+.05+i*(E_('the lie')-sh('the lie'))/3.1,.08,420+60*i)
+clang(sh('the fridge')+.02,.09,300);tick(L['t1']['s']-.10);note(sh('she says it')+.45,45,.14,1.8)
+tick(L['t2']['s']-.10);tick(L['t3']['s']-.10);tick(sh('a sandwich')+.25,.07);put(fx,tock(900,.10,40),sh('a sandwich')+(E_('a sandwich')-sh('a sandwich'))*.7,.10)
+tick(sh('rule one')+.3,.07);cloth(sh('the night off')+.3,.08);cloth(sh('is it wednesday')+.05,.14);tick(sh('is it wednesday')+.1,.05);creak(sh('the door in her head')+.55,.55,.10,260);chime(sh('the door in her head')+1.0,(72,79,84),.10,.05)
+for i in range(4):pop(sh('biscuit')+.05+i*.25,.05,460+40*i)
+put(fx,thump(.16,170),sh('this button')+.85,.26);SB=lambda n:(click(L[n]['s']-.36,.26,520),put(fx,bell(1300,.5),L[n]['s']-.30,.08));SB('m8');SB('m9');SB('m10')

@@ -1,0 +1,90 @@
+[
+[
+"n1",
+"[excited] What if your mom could hear every thought you think?",
+0.15
+],
+[
+"n2",
+"[deadpan] This is breakfast. You look at your plate, and you think:",
+0.15
+],
+[
+"t1",
+"[disappointed] These are the burnt ones.",
+0.15,
+"think"
+],
+[
+"m1",
+"[casual] Those are not the burnt ones.",
+0.5,
+"mom"
+],
+[
+"n3",
+"[surprised] You didn't open your mouth. You didn't move your lips. You just thought it!",
+0.4
+],
+[
+"y1",
+"[confused] I didn't say anything.",
+0.2,
+"you"
+],
+[
+"m2",
+"[amused] You said it very loudly.",
+0.2,
+"mom"
+],
+[
+"y2",
+"[nervous] I was thinking.",
+0.2,
+"you"
+],
+[
+"m3",
+"[warm] I know, sweetheart. You've been thinking since you were two.",
+0.2,
+"mom"
+],
+[
+"n4",
+"[serious] So this is how it works now. You can't hide a single thought. Not the good ones. Not the bad ones. And not the one that goes:",
+0.35
+],
+[
+"t2",
+"[nervous] I hope she doesn't ask about the",
+0.15,
+"think"
+],
+[
+"m4",
+"[casual] How was the maths test?",
+0.08,
+"mom"
+],
+[
+"n5",
+"[deadpan] That one.",
+0.45
+],
+[
+"n6",
+"[mysterious] Your mother has heard every thought you've ever had. And she never told you.",
+0.35
+],
+[
+"n7",
+"[whispers] And tonight, you're going to think something you can't take back.",
+0.25
+],
+[
+"n8",
+"[curious] So what's the one thought you'd never want your mother to hear?",
+0.35
+]
+]

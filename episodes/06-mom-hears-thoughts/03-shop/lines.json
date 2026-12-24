@@ -1,0 +1,110 @@
+[
+[
+"n1",
+"[excited] Wednesday. The supermarket. And for the first time in your life, you're useful.",
+0.25
+],
+[
+"m1",
+"[cheerful] We need six things. You think them, and I push.",
+0.2,
+"mom"
+],
+[
+"t1",
+"[casual] Milk.",
+0.25,
+"think"
+],
+[
+"n2",
+"[amused] She's got the milk.",
+0.15
+],
+[
+"t2",
+"[casual] Eggs.",
+0.2,
+"think"
+],
+[
+"n3",
+"[surprised] She's already holding the eggs.",
+0.15
+],
+[
+"t3",
+"[hopeful] Chocolate.",
+0.2,
+"think"
+],
+[
+"n4",
+"[deadpan] She walks straight past the chocolate.",
+0.4
+],
+[
+"y1",
+"[annoyed] I thought chocolate.",
+0.25,
+"you"
+],
+[
+"m2",
+"[amused] I know. It's not Friday yet.",
+0.2,
+"mom"
+],
+[
+"n5",
+"[curious] On Tuesday, you thought it only worked in the same room. But she hears you from the end of the aisle. And from the car park. And from the other side of the street!",
+0.3
+],
+[
+"c1",
+"[bored] Twelve forty, love.",
+0.35,
+"cashier"
+],
+[
+"t4",
+"[whispers] Ask for the receipt.",
+0.2,
+"think"
+],
+[
+"m3",
+"[casual] He'd like the receipt.",
+0.2,
+"mom"
+],
+[
+"c2",
+"[confused] He didn't say anything.",
+0.45,
+"cashier"
+],
+[
+"m4",
+"[casual] Oh, he never does.",
+0.35,
+"mom"
+],
+[
+"c3",
+"[curious] And them? Which country are they from?",
+0.55,
+"cashier"
+],
+[
+"m5",
+"[cheerful] Write it in the comments. It's for the receipt.",
+0.25,
+"mom"
+],
+[
+"n6",
+"[warm] So now she does the talking for both of you. She says it's the most she's ever heard you.",
+0.35
+]
+]

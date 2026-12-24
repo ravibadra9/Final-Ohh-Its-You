@@ -1,0 +1,64 @@
+[
+[
+"n1",
+"[casual] Thursday. Your mom walks you to school. You asked her not to. She heard that too.",
+0.25
+],
+[
+"n2",
+"[nervous] And there, at the gate, is Mia from maths. You've liked Mia since the fifteenth of September. So you don't look at her. You look at a wall.",
+0.25
+],
+[
+"i1",
+"[warm] Hey! Nice hoodie.",
+0.35,
+"mia"
+],
+[
+"t1",
+"[scared] Don't think about her. Don't think about her. Don't think about",
+0.2,
+"think"
+],
+[
+"m1",
+"[cheerful] Oh! So that is Meea!",
+0.08,
+"mom"
+],
+[
+"n3",
+"[deadpan] You've never moved so fast in your life.",
+0.55
+],
+[
+"i2",
+"[confused] Hi? Is that your mom?",
+0.3,
+"mia"
+],
+[
+"y1",
+"[nervous] No.",
+0.15,
+"you"
+],
+[
+"m2",
+"[cheerful] I'm his mom!",
+0.15,
+"mom"
+],
+[
+"n4",
+"[embarrassed] You go into school with your ears on fire. And behind you, your mother tells the whole gate:",
+0.35
+],
+[
+"m3",
+"[proud] Since the fifteenth of September! Four times a day! She's a very lucky girl.",
+0.25,
+"mom"
+]
+]

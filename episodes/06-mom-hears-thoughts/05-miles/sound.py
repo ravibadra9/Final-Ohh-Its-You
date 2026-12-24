@@ -1,0 +1,2 @@
+tick(L['t1']['s']-.10);phonebuzz(sh('it buzzes')+.05);pop(sh('moms message')+.10,.12,700)
+whoosh(sh('three miles')+.05,2.2,220,1100,.13);chime(sh('three miles')+2.0,(67,72,76,79),.12,.07);note(sh('midnight')+.1,45,.12,2.6);phonebuzz(sh('stop thinking about pizza')-.05,.06);pop(sh('go to sleep')-.02,.07,620);note(sh('something new')+.2,57,.08,2.6);note(sh('she leaves it open')+.1,72,.08,3);note(sh('she leaves it open')+.5,76,.07,3)

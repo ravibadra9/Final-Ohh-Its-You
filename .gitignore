@@ -18,3 +18,4 @@ episodes/*/thumbnail-ctr/gpt/
 episodes/*/thumbnail-ctr/base/
 frames.key
 .venv/
+*.echo

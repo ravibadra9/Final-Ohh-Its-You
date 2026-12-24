@@ -1,0 +1,183 @@
+[
+[
+"n1",
+"[warm] It starts on Tuesday. You've got a maths test in your bag. Four out of twenty.",
+0.25
+],
+[
+"n2",
+"[mischievous] You've already built the lie. The teacher lost it. Somebody stole it. A dog ate it. You haven't decided.",
+0.2
+],
+[
+"n3",
+"[casual] You come in, you open the fridge, and you think:",
+0.25
+],
+[
+"t1",
+"[nervous] If she asks about the test, I'm dead.",
+0.12,
+"think"
+],
+[
+"m1",
+"[deadpan] Four out of twenty.",
+0.75,
+"mom"
+],
+[
+"y1",
+"[shocked] Who told you?",
+0.45,
+"you"
+],
+[
+"m2",
+"[casual] You did. Just now.",
+0.15,
+"mom"
+],
+[
+"y2",
+"[confused] I didn't say anything!",
+0.12,
+"you"
+],
+[
+"m3",
+"[amused] You think in words, sweetheart. Very loud words.",
+0.15,
+"mom"
+],
+[
+"n4",
+"[serious] So you do what any scientist would do. You think of a number.",
+0.3
+],
+[
+"t2",
+"[whispers] Seven.",
+0.2,
+"think"
+],
+[
+"m4",
+"[casual] That's a seven.",
+0.25,
+"mom"
+],
+[
+"t3",
+"[nervous] Nineteen!",
+0.35,
+"think"
+],
+[
+"m5",
+"[curious] Nineteen. Are you feeling all right?",
+0.2,
+"mom"
+],
+[
+"n5",
+"[amused] You think about a sandwich. She makes you a sandwich.",
+0.3
+],
+[
+"n6",
+"[curious] So here are the rules. One. She hears everything you think, in your voice, at your volume.",
+0.35
+],
+[
+"n7",
+"[whispers] Two. Only while you're awake. When you fall asleep, she gets the night off.",
+0.2
+],
+[
+"n8",
+"[amused] Three. Only you. She tried listening to your dad once. All she ever got was:",
+0.25
+],
+[
+"d1",
+"[confused] Is it Wednesday?",
+0.25,
+"dad"
+],
+[
+"m6",
+"[patient] It's Tuesday, dear.",
+0.2,
+"mom"
+],
+[
+"n9",
+"[casual] Four. She can't answer inside your head. She has to say it out loud, like a normal person.",
+0.3
+],
+[
+"n10",
+"[mysterious] And five. There's a door in her head, and she can close it. She never has. Not once, in thirteen years. [warm] She says she likes the noise.",
+0.3
+],
+[
+"y3",
+"[nervous] So you can hear everything? Since when?",
+0.25,
+"you"
+],
+[
+"m7",
+"[warm] Since you were two. You thought biscuit, forty times in a row. Your father was very impressed.",
+0.2,
+"mom"
+],
+[
+"n11",
+"[excited] Oh, and one more thing! Every time somebody presses this button, one of your thoughts falls out of her mouth.",
+0.4
+],
+[
+"m8",
+"[casual] You still sleep with the dinosaur.",
+0.6,
+"mom"
+],
+[
+"y4",
+"[shocked] Mom!",
+0.12,
+"you"
+],
+[
+"m9",
+"[casual] You're failing geography too.",
+0.55,
+"mom"
+],
+[
+"y5",
+"[scared] Stop pressing it!",
+0.12,
+"you"
+],
+[
+"m10",
+"[casual] You've worn those socks for four days.",
+0.55,
+"mom"
+],
+[
+"y6",
+"[angry] Mom!",
+0.12,
+"you"
+],
+[
+"m11",
+"[nervous] Oh. Did I say that out loud?",
+0.4,
+"mom"
+]
+]

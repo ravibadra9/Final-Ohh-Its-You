@@ -1,0 +1,86 @@
+[
+[
+"n1",
+"[serious] Seven o'clock. Dinner.",
+0.3
+],
+[
+"y1",
+"[angry] You said it in front of everybody!",
+0.5,
+"you"
+],
+[
+"m1",
+"[nervous] I only said her name.",
+0.25,
+"mom"
+],
+[
+"y2",
+"[angry] You said it because it was in my head! Everything's in my head, and you're always in my head!",
+0.15,
+"you"
+],
+[
+"m2",
+"[sad] I'm sorry. It's like sitting next to somebody who's singing, all day long. Sometimes it just slips out.",
+0.4,
+"mom"
+],
+[
+"y3",
+"[shouting] Then stop listening!",
+0.2,
+"you"
+],
+[
+"n2",
+"[whispers] And then you think it. So loudly, the plates should shake.",
+0.45
+],
+[
+"t1",
+"[angry] Get out of my head.",
+0.35,
+"think"
+],
+[
+"n3",
+"[sad] Your mother puts down her fork. Very carefully.",
+1.1
+],
+[
+"m3",
+"[gentle] All right, sweetheart.",
+0.8,
+"mom"
+],
+[
+"n4",
+"[whispers] She closes her eyes, just for a second. Like somebody closing a door.",
+0.5
+],
+[
+"n5",
+"[quiet] And for the first time in your life, it's completely quiet.",
+2.3
+],
+[
+"y4",
+"[nervous] Mom?",
+0.8,
+"you"
+],
+[
+"n6",
+"[sad] She doesn't look up.",
+0.8
+],
+[
+"m4",
+"[gentle] Just eat your dinner, sweetheart.",
+0.6,
+"mom"
+]
+]

@@ -1,0 +1,5 @@
+step(sh('breakfast')+.9,.10);put(fx,tock(900,.10,40),sh('breakfast')+1.0,.10)
+for i in range(6):pop(sh('thoughts like weather')+.10+i*.16,.07,420+60*i,-.5+.2*i)
+tick(L['t1']['s']-.12);put(fx,tock(1100,.10,45),sh('two plates')+.05,.08);tick(sh('you said it loudly')+.5,.05)
+for i in range(4):pop(sh('you cant hide')+.05+i*(E_('you cant hide')-sh('you cant hide'))/4.2,.08,430+70*i)
+tick(L['t2']['s']-.10);whoosh(sh('the maths test')-.02,.28,500,1700,.13);note(sh('she never told you')+.05,57,.09,2);note(sh('tonight')+.05,45,.15,2.4);tick(sh('the one thought')+.15,.06)
