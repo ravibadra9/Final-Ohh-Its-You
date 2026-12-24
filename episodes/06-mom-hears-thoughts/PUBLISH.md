@@ -2,9 +2,11 @@
 
 ## Title
 
-**What If Your MOM Could Hear Every Thought You Think... And NEVER Told You?**
+**What If Your MOM Heard Everything You THINK?**
 
-vidIQ title score 98. Shorter spare, 96: "What If Your MOM Could Hear Your THOUGHTS... And NEVER Told You?"
+Chosen by the user on 24 Dec 2026: 44 characters, vidIQ title score 97. The old title (74 characters, score 98) was too long for a phone: "What If Your MOM Could Hear Every Thought You Think... And NEVER Told You?"
+
+Spares: "What If Your MOM Was Always in Your HEAD?" (96), "What If Your MOM Heard Your Thoughts for 13 YEARS?" (94).
 
 **Search data:** "what if your mom" about 580,000 searches a month, up 261% (23 Dec 2026). "hear your thoughts" about 160,000, up 62%, and "what if everyone could hear your thoughts" about 77,000 (24 Dec 2026). The full phrase "what if your mom could hear your thoughts" is about 11,000 with medium competition (56). According to the planning agent's list, at least twelve English cartoons on this idea exist already, most of them under 1,000 views, so the twist and the thumbnail have to win the click. This is demand, not a promise of views.
 
