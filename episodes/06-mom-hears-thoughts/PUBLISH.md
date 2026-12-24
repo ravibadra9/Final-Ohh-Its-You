@@ -10,17 +10,9 @@ vidIQ title score 98. Shorter spare, 96: "What If Your MOM Could Hear Your THOUG
 
 **Our twist:** she has heard you since you were two and never told you; there is a door in her head that she can close; and once she does, you have to say it out loud.
 
-## Thumbnails (third round, 24 Dec 2026, drawn by ChatGPT's image model from our own frames)
+## Thumbnail (final, chosen by the user on 24 Dec 2026)
 
-1. `THUMBNAIL-1-GET-OUT-MOM.jpg`: recommended. Mom lives in your head, with popcorn, and your thoughts are on her television. A picture of the line "You're always in my head" (5:22), not a scene of the film.
-2. `THUMBNAIL-2-NICE-TRY.jpg`: the tin foil helmet that does not help. Also a joke of its own, not a scene of the film.
-3. `THUMBNAIL-3-HE-LOVES-YOU.jpg`: the school gate (4:49).
-
-Use all three in YouTube's "Test & compare".
-
-**Round 1** ("SHE HEARD THAT") was the most common design on this topic. **Round 2** was clear but not funny. **Round 3** takes the idea literally until it is absurd.
-
-**Check:** AI readers saw earlier versions at phone size on a shelf of nine with real rivals. The room in the head was the first click for one of two, the foil helmet was called the funniest by both. These are AI readers, not viewers: only YouTube's test decides.
+`THUMBNAIL-FINAL-SHE-HEARS-ME.jpg`: Mom chases you through the supermarket on a burning trolley. Drawn by ChatGPT's image model from our own frames. The film has the supermarket and the trolley (2:41), but not the chase.
 
 ## Description
 
