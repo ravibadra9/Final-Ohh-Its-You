@@ -1,0 +1,61 @@
+[
+[
+"n1",
+"[excited] What if your grandma was secretly a mafia boss, and she left you in charge?",
+0.15
+],
+[
+"n2",
+"[mischievous] Last night, you said seven little words. [deadpan] I wish I didn't have school tomorrow.",
+0.15
+],
+[
+"n3",
+"[deadpan] This is your school.",
+0.35
+],
+[
+"p1",
+"[shocked] Where's my school?",
+0.8,
+"principal"
+],
+[
+"n4",
+"[serious] Relax. They didn't blow it up. They're not animals. [excited] They moved it! In one night. Forty people. Average age, [deadpan] eighty-one.",
+0.25
+],
+[
+"w1",
+"[proud] It's in a safe place, boss.",
+0.2,
+"walter"
+],
+[
+"y1",
+"[confused] How do you hide a school?",
+0.12,
+"you"
+],
+[
+"w2",
+"[whispers] Behind a bigger one.",
+0.4,
+"walter"
+],
+[
+"n5",
+"[excited] Because from now on, everything you say is an order.",
+0.8
+],
+[
+"n6",
+"[mischievous] You've got four days until Grandma comes home. And here's your problem. [whispers] You talk in your sleep.",
+0.15
+],
+[
+"n7",
+"[mysterious] By Sunday, you'll say one sentence you can't take back. And it'll be about her.",
+0.35
+]
+]

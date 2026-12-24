@@ -1,0 +1,6 @@
+note(sh('grandma, boss')+.02,45,.16,1.8);creak(sh('you, in charge')+.05,.4,.10,150)
+for i in range(3):put(fx,bell(1900,.12),sh('somebody hears')+.25+i*.45,.06)
+creak(sh('where it was')-.75,.7,.09,120);creak(sh('the principal')+.02,.5,.14,190);put(fx,tock(300,.12,38),sh('the principal')+.42,.2)
+a=sh('they moved it');engine(a,sh('average age'),.05,.09);creak(a+.3,1.2,.10,90);engine(sh('average age'),sh('in a safe place'),.06,.03)
+note(sh('walter whispers')+.05,50,.10,1.6);whoosh(sh('behind a bigger one')+.05,.9,300,1300,.17);chime(sh('behind a bigger one')+.75,(67,72,76),.08,.09)
+put(fx,thump(.22,150),sh('an order')+.05,.30);note(sh('one sentence')+.1,57,.09,2);note(sh('about her')+.05,45,.15,2.4)

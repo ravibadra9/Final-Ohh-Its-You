@@ -1,0 +1,120 @@
+[
+[
+"b1",
+"[mischievous] So you try it again. Obviously.",
+0.35
+],
+[
+"y1",
+"[casual] Hi. Could I get a pizza?",
+0.2,
+"you"
+],
+[
+"w1",
+"[serious] Which pizza, boss?",
+0.15,
+"walter"
+],
+[
+"y2",
+"[happy] All of them!",
+0.25,
+"you"
+],
+[
+"b2",
+"[nervous] That was a mistake.",
+0.45
+],
+[
+"b3",
+"[excited] Two hundred and twelve pizzas! And the oven. [deadpan] And Luigi.",
+0.35
+],
+[
+"l1",
+"[polite] Hello. Am I staying long?",
+0.3,
+"luigi"
+],
+[
+"b4",
+"[surprised] And behind Luigi, there are forty old people in sunglasses.",
+0.35
+],
+[
+"w2",
+"[proud] The Thursday Book Club, boss. At your service.",
+0.2,
+"walter"
+],
+[
+"b5",
+"[amused] In eleven years, this book club has never opened a book.",
+0.25
+],
+[
+"d1",
+"[offended] I read a menu once.",
+0.2,
+"doris"
+],
+[
+"b6",
+"[curious] That's Doris. She drives. Nobody's ever told her how to stop.",
+0.35
+],
+[
+"b7",
+"[whispers] And then you turn around. Behind your baby photo, there's another photo.",
+0.35
+],
+[
+"b8",
+"[excited] Your sweet little grandma! [deadpan] With a lion.",
+0.35
+],
+[
+"w3",
+"[serious] For thirty years, she ran this town. Now it's you.",
+0.6,
+"walter"
+],
+[
+"d2",
+"[suspicious] Boss? Who's that?",
+0.55,
+"doris"
+],
+[
+"w4",
+"[serious] They've been watching for two minutes. They know too much.",
+0.2,
+"walter"
+],
+[
+"y3",
+"[nervous] No, no, no! They're with me!",
+0.12,
+"you"
+],
+[
+"w5",
+"[suspicious] Are they subscribed?",
+0.3,
+"walter"
+],
+[
+"y4",
+"[whispers] Please press it. I can't control them.",
+0.9,
+"you"
+],
+[
+"d3",
+"[sweet] Lovely. Welcome to the family.",
+1.1,
+"doris"
+]
+]

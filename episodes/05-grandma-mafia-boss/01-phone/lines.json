@@ -1,0 +1,83 @@
+[
+[
+"a1",
+"[warm] It starts on Wednesday. Your grandma Pearl is going on a cruise. She's seventy-eight, she smells of peppermint, and she's never been late for anything.",
+0.3
+],
+[
+"a2",
+"[curious] But she needs one tiny favour.",
+0.12
+],
+[
+"g1",
+"[sweet] Just look after my phone, darling.",
+0.15,
+"grandma"
+],
+[
+"a3",
+"[deadpan] It's red. It's older than your dad. And it isn't plugged into anything.",
+0.3
+],
+[
+"y1",
+"[confused] What do I say if it rings?",
+0.2,
+"you"
+],
+[
+"g2",
+"[warm] Whatever you like. [serious] But be careful what you like.",
+0.2,
+"grandma"
+],
+[
+"a4",
+"[curious] She kisses your cheek, and she gets in a taxi. [deadpan] The taxi driver bows.",
+0.35
+],
+[
+"a5",
+"[casual] You decide not to think about that.",
+0.25
+],
+[
+"a6",
+"[surprised] And then, it rings!",
+0.9
+],
+[
+"w1",
+"[serious] Boss. The fish is in the bath. What do we do?",
+0.5,
+"walter"
+],
+[
+"a7",
+"[amused] It's obviously a wrong number. So you make a joke.",
+0.2
+],
+[
+"y2",
+"[casual] I don't know. Give it a hat.",
+0.15,
+"you"
+],
+[
+"w2",
+"[serious] Consider it done, boss.",
+0.7,
+"walter"
+],
+[
+"a8",
+"[curious] Nine minutes later, a photo comes under the door.",
+0.35
+],
+[
+"a9",
+"[deadpan] It's a very good hat.",
+1.0
+]
+]

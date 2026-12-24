@@ -1,0 +1,89 @@
+[
+[
+"c1",
+"[serious] So you make one rule. No more jokes. No more wishes. For four days, you say nothing.",
+0.3
+],
+[
+"c2",
+"[amused] It works for almost an hour.",
+0.25
+],
+[
+"y1",
+"[casual] Hm. Needs a bit of salt.",
+0.25,
+"you"
+],
+[
+"c3",
+"[deadpan] The truck arrives at six.",
+0.4
+],
+[
+"c4",
+"[whispers] At eleven, you go to bed. Forty old people tuck you in.",
+0.7
+],
+[
+"w1",
+"[whispers] Good night, boss.",
+0.25,
+"walter"
+],
+[
+"c5",
+"[whispers] And then, almost asleep, with your face in the pillow...",
+0.3
+],
+[
+"y2",
+"[sleepy] I wish I didn't have school tomorrow.",
+0.35,
+"you"
+],
+[
+"c6",
+"[nervous] Walter's hearing aid beeps.",
+0.9
+],
+[
+"w2",
+"[whispers] You heard the boss.",
+0.3,
+"walter"
+],
+[
+"c7",
+"[excited] And forty mobility scooters start at the same time!",
+0.45
+],
+[
+"c8",
+"[deadpan] Which brings us back to your school.",
+0.6
+],
+[
+"y3",
+"[scared] Put it back! Put it back right now!",
+0.35,
+"you"
+],
+[
+"c9",
+"[mysterious] But before anybody can move, the red phone rings. [whispers] And this time, it isn't Walter.",
+0.35
+],
+[
+"v1",
+"[menacing] So. Pearl is on a boat. And a child is sitting in her chair.",
+0.9,
+"vince"
+],
+[
+"v2",
+"[whispers] I'll be there by lunch.",
+0.35,
+"vince"
+]
+]
