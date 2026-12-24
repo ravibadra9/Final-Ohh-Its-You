@@ -1,0 +1,94 @@
+[
+[
+"n1",
+"[warm] Sunday night. The town's back where it was. The door's got a house again.",
+0.25
+],
+[
+"v1",
+"[exhausted] Take it. Please. It never stops ringing.",
+0.3,
+"vince"
+],
+[
+"g1",
+"[sweet] Will you stay for supper, Vince?",
+0.25,
+"grandma"
+],
+[
+"v2",
+"[shy] Can Kevin come?",
+0.7,
+"vince"
+],
+[
+"y1",
+"[curious] Grandma? Why did you give it to me?",
+2.4,
+"you"
+],
+[
+"g2",
+"[warm] Everybody who ever held that phone asked for money. Or cars. Or somebody's house.",
+0.3,
+"grandma"
+],
+[
+"g3",
+"[warm] You gave a fish a hat.",
+0.9,
+"grandma"
+],
+[
+"g4",
+"[mischievous] So, just look after it a little longer, darling.",
+1.5,
+"grandma"
+],
+[
+"y2",
+"[suspicious] How much longer?",
+0.25,
+"you"
+],
+[
+"g5",
+"[sweet] Oh, about thirty years.",
+0.6,
+"grandma"
+],
+[
+"d1",
+"[sweet] Welcome to the family.",
+0.7,
+"doris"
+],
+[
+"n2",
+"[whispers] That night, the house is quiet. You're careful now. You ask, you say please, and you only say what you mean.",
+0.4
+],
+[
+"n3",
+"[deadpan] When you're awake.",
+0.7
+],
+[
+"y3",
+"[sleepy] I don't want it to be Monday.",
+0.45,
+"you"
+],
+[
+"w1",
+"[whispers] You heard the boss.",
+1.0,
+"walter"
+],
+[
+"n4",
+"[whispers] And in the morning, it isn't.",
+0.9
+]
+]

@@ -1,0 +1,26 @@
+import kit from './kit.js';
+export default c=>{const K=kit(c);const {THREE,V,clamp,lerp,ss,eo,back,mesh,toon,at,box,cyl,ball,tube,C,ST,S,T,L,D,W,sc,face,put,seat,reach,prop,carry,grip,A,sit,run,step,on,two,cm,shot,done,blink,SKY,P,headPos,handPos,post,fin,setMB,motes,cam,look,pic,glow,G,arc,HS,car,club,riders,kids,phone,call,polaroid,town,pupils,crowd,hatOn,tears,ride}=K;
+const {you,walter,doris}=C;const SM={mouth:'smile',bh:.3},BIG={open:1.2,bh:.9,mouth:'tiny'},DEAD={lid:.42,mouth:'flat'};const flag=t=>ST.lot.flag(t);const W_=(x,y,z,r,o)=>{walter.cool(0);put(walter,x,y,z,r,o);return walter},Wc=(x,y,z,r,o={})=>{put(walter,x,y,z,r,o);walter.cool(1);return walter};
+const pr=C.principal;const cl=(t,skip=-1)=>pupils(11,i=>{const j=i>=skip&&skip>=0?i+1:i;const s=ST.class.seats[j];return[s[0],0,s[1],-.75]},t);const seatY=[.95+.0,0];
+const me=(o)=>{const s=ST.class.seats[8];put(you,s[0],0,s[1],-.75,o);return you};
+const all=(t)=>pupils(8,i=>{const s=ST.class.seats[i];return[s[0],0,s[1],-.75]},t);
+shot(0,'back at school','both',(t,u)=>{const x=lerp(-3.6,-.6,u);put(you,x*.4,0,lerp(9.5,7.6,u),Math.PI,{});step(you,t,8,.16);town(0,()=>0);cm(1.6,2.1,16-.4*u,.6,4.6,0,46)},{S:18,L:70,ap:0});
+shot(T('n1',.38),'not one word','class',(t,u)=>{all(t);me({lid:.2,lx:.6*Math.sin(t*2),mouth:'flat',bh:.3});for(const i of[0,1])you.arm(i,(i?-1:1)*.07,1.13,.36,0,(i?1:-1)*1.2,0,.2);on(you,{d:2.4,push:.25,a:.02},u)},{ap:.008});
+shot(T('n2')-.10,'quarter past ten','class',(t,u)=>{put(pr,-2.0,0,-1.5,.35,{lid:.25,lx:.4,ba:.4,mouth:'flat'});A.hip(pr,0);pr.arm(1,-.36,.98,.10,0,0,0,.6);all(t);cm(-1.6,1.55,1.9-.2*u,-2.1,1.45,-1.8,40)},{ap:.008});
+shot(T('p1')-.14,'wheres your homework','class',(t,u)=>{put(pr,.35,0,.15,.75,{lid:.28,lx:.3,ly:.5,ba:.5});pr.body.rotation.x=.18;pr.arm(0,.10,.86,.42,-1.3,0,0,.05);on(pr,{d:1.95,push:.15,a:-.35,y:-.04},u)},{ap:.016});
+shot(T('n3')-.10,'youve had gangsters','class',(t,u)=>{all(t);me({open:1.08,lid:.05,lx:-.6*Math.sin(t*2.4),bh:.7,ba:-.4,mouth:'wavy',sweat:.2+.5*u});on(you,{d:2.0,push:.3,a:.2},u)},{ap:.012});
+shot(T('y1')-.14,'a lion ate it','class',(t,u)=>{all(t);me({open:1.05,lid:.12,lx:-.3,bh:.6,ba:-.5});A.shrug(you,ss(.1,.5,u));on(you,{d:1.8,push:.1,a:.15},u)},{ap:.014});
+shot(T('n4')-.14,'the hearing aid','both',(t,u)=>{W_(-3.4,0,-1.55,.55,{lid:.32,lx:.5});walter.beep(u>.45&&Math.sin(t*15)>0);club(5,i=>[-6.6+i*.62,0,-1.7,.3],t);on(walter,{d:2.2,push:.45,a:.35,y:-.08},u)},{S:8,ap:.014});
+shot(T('n4',1)+.10,'the door opens','class',(t,u)=>{ST.class.door.rotation.y=-1.6*ss(.1,.8,u);all(t);cm(-.4,1.35,2.2-.3*u,-.6,1.15,-3,38)},{ap:.006});
+const lion=(x,y,z,r,t,o={})=>{const q=C.lion;prop(q,x,y+.03*Math.abs(Math.sin(t*(o.w||0))),z,0,r,.03*Math.sin(t*(o.w||0)));q.head.rotation.set(o.hx||0,o.hy||0,(o.hz||0)+.04*Math.sin(t*1.8));return q};
+shot(T('n5')-.10,'stop breathing','class',(t,u)=>{ST.class.door.rotation.y=-1.6;all(t);const k=ss(.05,.75,u);lion(lerp(-.6,-.75,k),0,lerp(-3.5,-1.0,k),lerp(0,.35,k),t,{w:k<1?9:0});put(pr,-2.7,0,-1.0,.9,{open:1.25,white:1,bh:1,mouth:'open',mo:.4});A.out(pr,1,t);cm(lerp(-.3,.25,u),1.55,4.4-.2*u,-.1,1.05,-1.2,43)},{ap:.003});
+shot(T('p2')-.40,'is that','class',(t,u)=>{put(pr,-2.4,0,-1.0,.55,{open:1.25,white:1,bh:1,lx:.6});A.cheeks(pr);on(pr,{d:1.8,push:.15,a:-.1,y:-.04},u)},{ap:.014});
+shot(T('y2')-.35,'thats her','class',(t,u)=>{lion(.55,0,.0,1.0,t,{hy:.1});me({lid:.30,lx:-.4,mouth:'flat'});cm(.7,1.4,3.0-.15*u,.95,1.15,.0,37)},{ap:.008});
+const eat=(t,x,y,z)=>{const p=P.paper;prop(p,x,y,z,-.2,0,.3*Math.sin(t*20),1.1)};
+shot(T('n6')-.10,'she eats yours','class',(t,u)=>{lion(.55,0,-.1,.25,t,{hx:.10*Math.sin(t*18)});eat(t,.64,.80,.42);on(C.lion?{g:C.lion,hs:C.lion.head}:0,{d:1.9,w:.25,push:.1,y:-.06},u)},{ap:.012});
+shot(T('n6',.22),'everybodys','class',(t,u,d)=>{lion(lerp(.2,2.6,u),0,-1.0,.9,t,{w:12,hx:.12*Math.sin(t*22)});pupils(8,i=>{const s=ST.class.seats[i+(i>3?4:0)];return s?[s[0],0,s[1],-.75]:null},t);for(let i=0;i<9;i++){const f=G_(i);const k=(u*1.6+i*.11)%1;prop(f,lerp(.2,2.6,u)+Math.cos(i*2.4)*.9*k,1.1+1.1*Math.sin(Math.PI*k),-.7+Math.sin(i*2.4)*.7*k,i+t*4,i*2,t*3,.8)}cm(1.0,1.6,3.6,1.6,1.1,-.6,42);setMB(2)},{ap:.002});
+const papers=[...Array(9)].map(()=>G(box(.26,.33,.008,0xffffff,0,0,0,1.8,.003),box(.18,.02,.012,0x9fb0d8,0,.06,0,0,.001),box(.18,.02,.012,0x9fb0d8,0,0,0,0,.001)));function G_(i){return papers[i]}
+shot(T('n6',.70),'the word maths','class',(t,u)=>{ST.class.door.rotation.y=0;const k=u>.55;ST.class.maths.visible=!k;lion(lerp(-1.95,-1.15,ss(.25,.5,u)),.38,-2.35,.55,t,{hx:k?.12*Math.sin(t*20):-.2,hy:k?.1:.8});cm(-.5,1.65,.6-.2*u,-.95,1.50,-2.8,40)},{ap:.008});
+shot(T('d1')-.14,'good girl susan','class',(t,u)=>{lion(-.45,0,.25,.35,t,{hz:.12});put(doris,.42,0,.25,-.55,{lid:.12,lx:-.4,...SM});reach(doris,1,-.08,1.36,.40,{c:.2});cm(.05,1.3,2.95-.2*u,.0,1.05,.2,36)},{ap:.010});
+shot(T('n7')-.12,'the most popular kid','class',(t,u)=>{put(you,.4,.25,-.4,0,{open:1.05,lid:.25,...SM});you.g.position.y=.30+.10*Math.abs(Math.sin(t*6));A.up(you,.95,t);kids(13,i=>{const a=i/13*Math.PI*1.5-Math.PI*.25;return[.4+Math.cos(a)*(1.35+.35*(i%2)),0,-.5-Math.sin(a)*(1.0+.35*(i%2)),0]},t);lion(-1.9,0,.3,.5,t);put(pr,-3.2,0,-1.2,.8,{lid:.42,mouth:'flat'});for(let i=0;i<9;i++)prop(papers[i],-2.4+i*.7,2.6-((t*.5+i*.31)%1)*1.6,-.2+.3*Math.sin(i*2),t*2+i,i,t+i,.7);cm(.1,1.6,4.6-.3*u,.1,1.2,-.5,43)},{ap:.003});
+return done()};

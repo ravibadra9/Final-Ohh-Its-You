@@ -1,0 +1,98 @@
+[
+[
+"n1",
+"[excited] Sunday. Six o'clock! The ship's coming in, and you've never been so happy to see a boat.",
+0.3
+],
+[
+"n2",
+"[warm] You've bought flowers. You paid for them and everything.",
+0.3
+],
+[
+"n3",
+"[curious] Three hundred people get off. [nervous] And then nobody else gets off.",
+0.45
+],
+[
+"y1",
+"[nervous] She's never late.",
+1.2,
+"you"
+],
+[
+"w1",
+"[sad] She's not late, boss. She's not coming.",
+0.45,
+"walter"
+],
+[
+"w2",
+"[sad] You said it. Last night. Never come back.",
+0.45,
+"walter"
+],
+[
+"y2",
+"[shocked] I didn't mean it!",
+0.3,
+"you"
+],
+[
+"w3",
+"[gentle] We only hear the words, boss.",
+0.4,
+"walter"
+],
+[
+"y3",
+"[scared] Then call her! I'll give a better order!",
+0.2,
+"you"
+],
+[
+"w4",
+"[sad] I tried. She said, whoever has the phone is the boss. And then she said, yes, boss.",
+0.35,
+"walter"
+],
+[
+"n4",
+"[sad] Your grandma. She never took an order in her life. And she took yours.",
+0.7
+],
+[
+"v1",
+"[menacing] So. The chair's empty.",
+0.4,
+"vince"
+],
+[
+"n5",
+"[serious] You look at Vince. You look at the red phone. The whole town's inside it.",
+0.35
+],
+[
+"y4",
+"[serious] Take it. I don't want a town. I want my grandma.",
+0.45,
+"you"
+],
+[
+"n6",
+"[whispers] Thirty years, he's waited for this. He holds it. He looks at it. He looks at you.",
+0.4
+],
+[
+"v2",
+"[angry] Well? What are you standing there for? Go and get her!",
+0.4,
+"vince"
+],
+[
+"v3",
+"[serious] That's an order.",
+0.45,
+"vince"
+]
+]

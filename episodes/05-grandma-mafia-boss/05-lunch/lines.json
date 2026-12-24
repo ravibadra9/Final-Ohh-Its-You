@@ -1,0 +1,129 @@
+[
+[
+"n1",
+"[mysterious] Twelve o'clock. A car as long as a bus. A white suit. White shoes. The most dangerous man in town.",
+0.3
+],
+[
+"n2",
+"[deadpan] Nobody mentions the height.",
+0.75
+],
+[
+"v1",
+"[menacing] Where's my fish?",
+0.45,
+"vince"
+],
+[
+"n3",
+"[surprised] Oh. So that's whose fish it is.",
+0.3
+],
+[
+"y1",
+"[nervous] He's in the bath. He's fine! He's got a hat.",
+0.2,
+"you"
+],
+[
+"v2",
+"[angry] You put a hat on Kevin?",
+0.3,
+"vince"
+],
+[
+"n4",
+"[nervous] Be polite. Be polite. So you say the first polite thing you can think of.",
+0.25
+],
+[
+"y2",
+"[nervous] Um. Nice car.",
+0.2,
+"you"
+],
+[
+"n5",
+"[curious] Walter nods. And outside, very quietly, the car goes away.",
+0.3
+],
+[
+"v3",
+"[shocked] Where's my car?",
+0.25,
+"vince"
+],
+[
+"y3",
+"[scared] No, no! I only said I like it! Like, I like your watch!",
+0.12,
+"you"
+],
+[
+"n6",
+"[deadpan] It was a lovely watch.",
+0.45
+],
+[
+"v4",
+"[scared] Stop liking things!",
+0.25,
+"vince"
+],
+[
+"y4",
+"[nervous] Sorry! Sorry. Great shoes.",
+0.2,
+"you"
+],
+[
+"n7",
+"[amused] And now he's in his socks.",
+0.45
+],
+[
+"n8",
+"[mysterious] And that's when you remember what Grandma said. Be careful what you like.",
+0.35
+],
+[
+"n9",
+"[mischievous] So you lean over the table. And very slowly, you smile.",
+0.3
+],
+[
+"y5",
+"[whispers] I hear you've got a beautiful house, Vince.",
+0.45,
+"you"
+],
+[
+"v5",
+"[scared] Please. Please don't like my house.",
+0.45,
+"vince"
+],
+[
+"n10",
+"[excited] The most dangerous man in town finishes his soup, says thank you, and walks home in his socks!",
+0.3
+],
+[
+"n11",
+"[curious] He only asks for one thing.",
+0.25
+],
+[
+"v6",
+"[crying] Can I see Kevin?",
+0.35,
+"vince"
+],
+[
+"v7",
+"[crying] He looks like my father.",
+0.85,
+"vince"
+]
+]

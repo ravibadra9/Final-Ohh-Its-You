@@ -1,0 +1,86 @@
+[
+[
+"n1",
+"[quiet] And there she is. In the same chair.",
+0.7
+],
+[
+"g1",
+"[gentle] You're all wet, darling.",
+0.45,
+"grandma"
+],
+[
+"y1",
+"[sad] Why didn't you come home?",
+0.45,
+"you"
+],
+[
+"g2",
+"[gentle] Somebody told me not to.",
+0.5,
+"grandma"
+],
+[
+"y2",
+"[crying] I didn't mean it. I was just tired.",
+0.35,
+"you"
+],
+[
+"g3",
+"[sad] I know. But the boss said it. And I made that rule.",
+0.5,
+"grandma"
+],
+[
+"n2",
+"[quiet] You could say, come home. But that's an order. And she's had enough of those.",
+0.35
+],
+[
+"n3",
+"[whispers] So you say the one word that nobody's said to her in thirty years.",
+0.6
+],
+[
+"y3",
+"[quiet] Please.",
+0.7,
+"you"
+],
+[
+"y4",
+"[crying] I'm not the boss. I haven't got the phone. I'm just asking.",
+1.5,
+"you"
+],
+[
+"n4",
+"[whispers] For thirty years, everybody told her, yes, boss. Nobody ever asked.",
+0.55
+],
+[
+"g4",
+"[crying] Well. [warm] Since you ask so nicely.",
+0.6,
+"grandma"
+],
+[
+"n5",
+"[curious] There's just one small problem. The ship's going to Portugal.",
+1.0
+],
+[
+"g5",
+"[sweet] Oh, Captain? I like your ship.",
+0.55,
+"grandma"
+],
+[
+"n6",
+"[deadpan] The ship turns round.",
+1.3
+]
+]

@@ -1,0 +1,82 @@
+[
+[
+"w1",
+"[serious] You can't take back an order, boss. You can only give a better one.",
+0.3,
+"walter"
+],
+[
+"y1",
+"[nervous] Okay! Then I want a school. Here. By nine o'clock.",
+0.2,
+"you"
+],
+[
+"w2",
+"[serious] Which one, boss?",
+0.15,
+"walter"
+],
+[
+"y2",
+"[annoyed] I don't care! Just do it!",
+0.15,
+"you"
+],
+[
+"n1",
+"[mischievous] Never tell forty gangsters that you don't care.",
+0.3
+],
+[
+"n2",
+"[deadpan] By nine o'clock, you've got both.",
+0.35
+],
+[
+"p1",
+"[amazed] I've got an upstairs!",
+0.9,
+"principal"
+],
+[
+"n3",
+"[curious] So that's rule number two. Say exactly what you mean.",
+0.35
+],
+[
+"n4",
+"[nervous] But there's no time to think about it, because it's ten to twelve, and somebody's coming for lunch.",
+0.2
+],
+[
+"w3",
+"[whispers] That's Vince, boss. He's wanted Pearl's chair for thirty years.",
+0.25,
+"walter"
+],
+[
+"y3",
+"[scared] So what do I do?",
+0.15,
+"you"
+],
+[
+"w4",
+"[serious] What Pearl always did. Be polite.",
+0.15,
+"walter"
+],
+[
+"y4",
+"[confused] Polite? That's it?",
+0.15,
+"you"
+],
+[
+"w5",
+"[whispers] You've never seen Pearl be polite.",
+0.35,
+"walter"
+]
+]

@@ -1,0 +1,67 @@
+[
+[
+"n1",
+"[proud] Friday. You go to school, and you don't say one word. Not one!",
+0.3
+],
+[
+"n2",
+"[deadpan] Until quarter past ten.",
+0.25
+],
+[
+"p1",
+"[suspicious] And where's your homework?",
+0.25,
+"principal"
+],
+[
+"n3",
+"[nervous] You haven't done it. You've had gangsters. So you say what everybody says. Nearly.",
+0.2
+],
+[
+"y1",
+"[nervous] A lion ate it.",
+0.45,
+"you"
+],
+[
+"n4",
+"[whispers] And outside the window, a hearing aid beeps.",
+0.7
+],
+[
+"n5",
+"[mysterious] Have you ever heard thirty children stop breathing?",
+1.6
+],
+[
+"p2",
+"[whispers] Is that...",
+0.7,
+"principal"
+],
+[
+"y2",
+"[whispers] That's her.",
+0.15,
+"you"
+],
+[
+"n6",
+"[excited] She eats your homework. She eats everybody's homework! She eats the maths book, and the maths test, and the word maths off the door!",
+0.35
+],
+[
+"d1",
+"[sweet] Good girl, Susan.",
+0.4,
+"doris"
+],
+[
+"n7",
+"[excited] And for one whole morning, you're the most popular kid in two schools!",
+0.35
+]
+]

@@ -1,0 +1,3 @@
+note(sh('without meaning them')+.1,57,.08);put(fx,thump(.12,190),sh('now it is')+.05,.18);squeak(sh('now it is')+.5,.05,1200,.10);creak(sh('hold the door')+.3,.5,.10,170)
+steps(sh('all the way home')+.05,5,.42,.08);whoosh(sh('from the town clock')+.0,.35,900,300,.12);clang(sh('from the town clock')+.42,.18,300);clockstrike(sh('from the town clock')+.46,.12);crowdroar(sh('the town finds out')+.2,2.0,.09)
+steps(sh('he cries')+(E_('he cries')-sh('he cries'))*.55,5,.30,.08);water(sh('on a beach'),E_('on a beach'),.05);cloth(sh('them')+.1,.12);note(sh('write it down')+.05,50,.12,1.6);note(sh('ninety people')+.1,48,.10,2)

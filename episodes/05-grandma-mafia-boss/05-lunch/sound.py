@@ -1,0 +1,4 @@
+engine(sh('twelve oclock'),sh('white shoes'),.12,.03);steps(sh('white shoes')+.05,3,.36,.10);creak(sh('the most dangerous man')+.05,.6,.12,200);note(sh('nobody mentions it')+.65,64,.10)
+plop(sh('so thats whose')+.35,.16);engine(sh('the car goes away')+.05,E_('the car goes away'),.05,.02);chime(sh('a lovely watch')+.15,(79,84),.07,.08);cloth(sh('stop liking things')+.05,.12)
+squeak(sh('in his socks')+.75,.06,800,.12);note(sh('be careful what you like')+.05,45,.15,2);creak(sh('you lean over')+.35,.5,.10,140);note(sh('a beautiful house')+.05,40+12,.13,2);heart(sh('please dont')+.3,.20);heart(sh('please dont')+1.2,.20)
+put(fx,bell(2100,.25),sh('he finishes his soup')+.3,.06);put(fx,bell(2100,.25),sh('he finishes his soup')+.7,.06);cloth(sh('home in his socks')+.3,.06);plop(sh('like my father')+1.0,.14)

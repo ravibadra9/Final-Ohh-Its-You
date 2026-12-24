@@ -1,0 +1,80 @@
+[
+[
+"n1",
+"[whispers] And that's when the red phone rings.",
+0.9
+],
+[
+"g1",
+"[sweet] Hello, darling. How's my phone?",
+1.3,
+"grandma"
+],
+[
+"y1",
+"[angry] You knew! You knew what it does!",
+0.25,
+"you"
+],
+[
+"g2",
+"[gentle] I did say, be careful.",
+0.2,
+"grandma"
+],
+[
+"y2",
+"[angry] I can't talk! I can't sleep! I can't even say I'm hungry! [sad] I'm fifteen, Grandma.",
+0.25,
+"you"
+],
+[
+"g3",
+"[gentle] Darling, I only wanted...",
+0.25,
+"grandma"
+],
+[
+"n2",
+"[sad] And you hang up. On your grandma.",
+0.8
+],
+[
+"n3",
+"[quiet] It's dark. You're so tired. And you say it to nobody.",
+0.35
+],
+[
+"y3",
+"[tired] I wish she'd just never come back.",
+0.45,
+"you"
+],
+[
+"n4",
+"[whispers] But in this house, nobody is forty people.",
+1.1
+],
+[
+"w1",
+"[sad] Boss?",
+0.9,
+"walter"
+],
+[
+"n5",
+"[whispers] But you're already asleep.",
+0.35
+],
+[
+"n6",
+"[sad] Walter stands there for a very long time. And then he takes off his sunglasses, and he picks up the phone.",
+0.6
+],
+[
+"w2",
+"[crying] Pearl? It's Walter. There's an order.",
+0.5,
+"walter"
+]
+]

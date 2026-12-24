@@ -1,0 +1,102 @@
+[
+[
+"n1",
+"[mischievous] By Saturday, you're being so careful. But do you know how many things you say without meaning them?",
+0.25
+],
+[
+"y1",
+"[sighs] I wish this queue was shorter.",
+0.3,
+"you"
+],
+[
+"n2",
+"[deadpan] And now, it is.",
+0.7
+],
+[
+"y2",
+"[casual] Could you hold the door for me?",
+0.35,
+"you"
+],
+[
+"n3",
+"[amused] They hold it for you. All the way home.",
+0.4
+],
+[
+"y3",
+"[tired] Guys, just give me a minute!",
+0.3,
+"you"
+],
+[
+"n4",
+"[deadpan] It's from the town clock.",
+0.8
+],
+[
+"n5",
+"[excited] And then the town finds out! And suddenly, everybody wants you to say something.",
+0.3
+],
+[
+"l1",
+"[hopeful] Please, boss. Say, Luigi can go home.",
+0.2,
+"luigi"
+],
+[
+"y4",
+"[tired] Luigi can go home.",
+0.15,
+"you"
+],
+[
+"n6",
+"[amused] He's been living in your kitchen since Wednesday. He cries. He leaves the oven.",
+0.3
+],
+[
+"p1",
+"[hopeful] Say, the principal needs a holiday.",
+0.25,
+"principal"
+],
+[
+"n7",
+"[deadpan] By four o'clock, he's on a beach.",
+0.55
+],
+[
+"d1",
+"[curious] And boss? Which country are they from?",
+0.35,
+"doris"
+],
+[
+"y5",
+"[confused] Who?",
+0.2,
+"you"
+],
+[
+"d2",
+"[sweet] Them. It's for the Christmas cards.",
+0.35,
+"doris"
+],
+[
+"w1",
+"[serious] Write it down there. She's got forty stamps.",
+0.6,
+"walter"
+],
+[
+"n8",
+"[tired] It's eleven at night. You've talked to ninety people, and you haven't said one normal sentence in three days.",
+0.35
+]
+]

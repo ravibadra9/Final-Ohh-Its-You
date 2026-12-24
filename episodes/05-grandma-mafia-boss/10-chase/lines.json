@@ -1,0 +1,80 @@
+[
+[
+"n1",
+"[excited] The ship leaves at seven. It's six fifty-six!",
+0.2
+],
+[
+"d1",
+"[excited] Get on, boss!",
+0.2,
+"doris"
+],
+[
+"y1",
+"[nervous] I'm not the boss anymore.",
+0.15,
+"you"
+],
+[
+"d2",
+"[happy] Then hold on, darling!",
+0.25,
+"doris"
+],
+[
+"n2",
+"[excited] Down the high street! Through the fish shop! Through Luigi's!",
+0.6
+],
+[
+"l1",
+"[shocked] I just got home!",
+0.35,
+"luigi"
+],
+[
+"n3",
+"[nervous] And at the end of the pier, the ship is already moving.",
+0.25
+],
+[
+"y2",
+"[scared] Doris? Do you know how to stop?",
+0.2,
+"you"
+],
+[
+"d3",
+"[cheerful] No!",
+0.2,
+"doris"
+],
+[
+"y3",
+"[excited] Good! Don't!",
+0.3,
+"you"
+],
+[
+"n4",
+"[whispers] She's eighty-one. That's eleven metres of water.",
+0.35
+],
+[
+"n5",
+"[excited] And she makes it!",
+1.7
+],
+[
+"n6",
+"[deadpan] Into the swimming pool.",
+1.0
+],
+[
+"d4",
+"[amazed] Oh. So that's how you stop.",
+0.9,
+"doris"
+]
+]
