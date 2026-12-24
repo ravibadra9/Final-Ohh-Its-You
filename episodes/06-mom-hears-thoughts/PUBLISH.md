@@ -10,13 +10,19 @@ vidIQ title score 98. Shorter spare, 96: "What If Your MOM Could Hear Your THOUG
 
 **Our twist:** she has heard you since you were two and never told you; there is a door in her head that she can close; and once she does, you have to say it out loud.
 
-## Thumbnails (drawn by ChatGPT's image model from our own 3D frames)
+## Thumbnails (second round, 24 Dec 2026, drawn by ChatGPT's image model from our own frames)
 
-1. `THUMBNAIL-1-SHE-HEARD-THAT.jpg`: recommended.
-2. `THUMBNAIL-2-FOUR-OUT-OF-TWENTY.jpg`
-3. `THUMBNAIL-3-SHE-TURNED-IT-OFF.jpg`
+1. `THUMBNAIL-1-HE-LOVES-YOU.jpg`: recommended. The scene at the school gate (4:49).
+2. `THUMBNAIL-2-AGE-2-AGE-15.jpg`: our twist, she has listened for years and never told you.
+3. `THUMBNAIL-3-GET-OUT-OF-MY-HEAD.jpg`: the dinner (5:22).
 
 Use all three in YouTube's "Test & compare".
+
+**Why the first set was thrown away:** "SHE HEARD THAT" with a glowing thread is what the weak videos on this topic already use (same words on one with 10 views, "I heard THAT" on one with 561). It showed that Mom hears, not what she heard.
+
+**What the winners do:** you read the thought yourself, and you see the trouble it is about to cause ("not the closet..", 132,000 views). Or two ages side by side ("AGE 0 / AGE 14", 5.7 million).
+
+**Check:** AI readers who knew nothing about the film saw the pictures at phone size. On a shelf of nine with real rivals, the earlier version of number 1 was the second click three times out of three, the 4/20 test picture was forgettable twice. These are AI readers, not viewers: only YouTube's test decides.
 
 ## Description
 

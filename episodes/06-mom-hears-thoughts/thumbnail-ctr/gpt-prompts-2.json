@@ -1,0 +1,63 @@
+{
+ "common": "CHARACTERS: The attached pictures show the characters of my own animated series, keep their identity. The HERO: completely bald round white head, tan bandage on his cheek, ORANGE hoodie with white strings. MOM: white round face, red-brown hair in a high bun, GREEN cardigan, cream apron. MIA (only where named): teenage girl, long straight dark brown hair, dark green coat, yellow scarf, everybody fully dressed.\nART STYLE: glossy modern cartoon thumbnail art, thick clean dark navy outlines, smooth cel shading with shiny highlights, very big expressive eyes, saturated colours, bright daylight, a very simple slightly blurred background so the faces pop.\nRULES: family-friendly comedy. Must be understood in one second on a phone, at the size of a stamp: huge faces, only the few objects described, nothing extra. 16:9. No text except what is written above, spelled exactly, huge very thick letters with a dark outline. No glowing thread or beam between heads, no logo, no watermark, no arrows. Bottom right corner empty. Original design, do not copy any other channel.",
+ "A": {
+  "refs": [
+   "base/two.jpg",
+   "base/hears.jpg"
+  ],
+  "prompt": "Split down the middle by a clean white diagonal line, the same yellow kitchen on both sides. LEFT half, label \"AGE 2\" in white at the top: the HERO as a chubby toddler in a tiny orange hoodie sits in a high chair, mouth closed, looking dreamy; a big white thought cloud above him holds one big chocolate chip cookie. MOM, younger, stands behind him, one hand cupped to her ear towards the cloud, smiling secretly, one finger on her lips. RIGHT half, label \"AGE 15\" in yellow at the top: the HERO as a teenager at the table, mouth tightly closed, bored suspicious face; a big white thought cloud above him holds MOM's own face with red devil horns and a tail. MOM stands behind him in exactly the same pose, hand cupped to her ear towards the cloud, finger on her lips, but now one eyebrow is raised and her smile has frozen. He has no idea she is there."
+ },
+ "B": {
+  "refs": [
+   "base/gate.jpg",
+   "base/mia.jpg",
+   "base/two.jpg"
+  ],
+  "prompt": "Sunny school gate, red brick, simple. CENTRE LEFT: the HERO's huge face, mouth pressed shut, eyes gigantic with panic, cheeks deep red, sweating. Above him an enormous white thought cloud with MIA's smiling face inside a big pink heart. RIGHT of him MOM, very big, delighted, shouting happily with a wide open mouth, one hand cupped to her ear towards the cloud, the other arm pointing straight at the real MIA. FAR RIGHT: the real MIA, stunned, blushing, looking at the hero. Text at the top, lower case like a thought: \"don't think about her..\" in white, the word her in yellow."
+ },
+ "C": {
+  "refs": [
+   "base/dinner.jpg",
+   "base/hurt.jpg"
+  ],
+  "prompt": "Family dinner table at night, warm lamp on the left, cold blue on the right. LEFT: the HERO's huge angry face, eyebrows down, mouth tightly CLOSED, arms crossed. Above him a huge dark thought cloud with the words \"GET OUT OF MY HEAD\" in thick white letters. RIGHT: MOM's huge face looking at the words in the cloud, eyes full of tears, hand on her heart, a fork falling from her other hand. Strong emotional contrast. No other text."
+ },
+ "B2": {
+  "refs": [
+   "base/gate.jpg",
+   "base/mia.jpg",
+   "base/two.jpg"
+  ],
+  "prompt": "Sunny school gate, red brick, simple and blurred. LEFT, biggest: the HERO's huge face, lips pressed tightly shut as if glued, eyes gigantic with horror looking sideways at his mother, deep red cheeks, sweat drops. Directly above him a big white thought cloud with small bubbles leading to his head, inside only one big pink heart with MIA's smiling face. CENTRE: MOM, looking like a proud embarrassing mother in green cardigan and cream apron, one hand cupped behind her ear right next to his thought cloud, the other arm pointing at the real MIA, mouth wide open. A big white speech bubble with a tail to MOM's mouth says \"HE LOVES YOU!\" in huge red letters. RIGHT: the real MIA, stunned, blushing. No other text."
+ },
+ "B3": {
+  "refs": [
+   "base/gate.jpg",
+   "base/mia.jpg",
+   "base/two.jpg"
+  ],
+  "prompt": "Sunny school gate, red brick, simple and blurred. LEFT, biggest: the HERO's huge face, lips pressed tightly shut, eyes gigantic with horror, deep red cheeks, sweat. Above him a big white thought cloud with small bubbles leading to his head, inside only one big pink heart with MIA's smiling face. CENTRE: MOM, delighted, leans in with one hand cupped behind her ear touching his thought cloud, the other arm points at the real MIA, mouth wide open. RIGHT: the real MIA, stunned, blushing. Text at the top right, like a panicked thought: \"MOM, NO!!\" gigantic in yellow."
+ },
+ "D": {
+  "refs": [
+   "base/test.jpg",
+   "base/two.jpg",
+   "base/hears.jpg"
+  ],
+  "prompt": "Bright yellow and teal kitchen, simple and blurred. LEFT, biggest: the HERO's huge face with a big fake innocent smile, teeth clenched shut, eyes sliding sideways in panic, sweat drops; behind his back he hides a crumpled paper with a red \"4/20\" that only we can see. Above his head a big white thought cloud with small bubbles, inside exactly the same paper with a huge red \"4/20\". RIGHT: MOM's huge face leaning in very close, one eyebrow up, knowing smile, staring straight at the paper in the cloud, one hand cupped behind her ear, the other hand held out flat, waiting for the paper. Text at the top right: \"I SAID NOTHING\" in white, the word NOTHING in yellow."
+ },
+ "B4": {
+  "refs": [
+   "base/crush.png",
+   "base/mia.jpg"
+  ],
+  "prompt": "Redraw the first picture with the same characters, composition, colours and speech bubble text \"HE LOVES YOU!\", and make exactly these changes: (1) The cream apron has the word \"MOM\" on the chest in big thick red letters, clearly readable. (2) MOM presses her ear and her cupped hand directly against the edge of the boy's thought cloud, as if listening to it, her head tilted towards the cloud; the cloud with the heart is a little larger and clearly comes out of the boy's head. (3) The boy's lips are closed by a small silver zipper, his eyes even bigger with horror. (4) The background is much simpler: plain blurred light blue sky and pale brick, so all three faces pop. Keep the bottom right corner empty."
+ },
+ "A2": {
+  "refs": [
+   "base/ages.png",
+   "base/mia.jpg"
+  ],
+  "prompt": "Redraw the first picture with the same split layout, the same labels \"AGE 2\" and \"AGE 15\", the same characters and kitchen, and make exactly these changes: (1) In the RIGHT half the thought cloud holds a big pink heart with MIA's smiling face instead of the devil. (2) In the RIGHT half the boy blushes and looks away innocently, mouth closed, he does not notice his mother. (3) In BOTH halves MOM presses her cupped hand and ear directly against the thought cloud, listening to it, with exactly the same secret delighted smile and one finger on her lips. In the right half she has a few small wrinkles more. No devil, no horns."
+ }
+}
