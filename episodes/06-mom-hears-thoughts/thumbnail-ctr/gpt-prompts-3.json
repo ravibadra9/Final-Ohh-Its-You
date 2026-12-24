@@ -1,0 +1,45 @@
+{
+ "common": "CHARACTERS: The attached pictures show the characters of my own animated series, keep their identity. The HERO: completely bald round white head, tan bandage on his cheek, ORANGE hoodie with white strings. MOM: white round face, red-brown hair in a high bun, GREEN cardigan, cream apron with the word MOM on it. MIA: teenage girl, long straight dark brown hair, dark green coat, yellow scarf. Everybody fully dressed.\nART STYLE: glossy modern cartoon thumbnail art, thick clean dark navy outlines, smooth cel shading with shiny highlights, very big expressive eyes, saturated colours, bright daylight, a very simple blurred background.\nTONE: absurd, laugh-out-loud visual joke, exaggerated, physical comedy. The one crazy thing must be huge and readable in one second at the size of a stamp.\nRULES: family-friendly, no blood, nothing gross. Few objects. 16:9. No text except what is written above, spelled exactly, huge very thick letters with a dark outline. No logo, no watermark, no arrows. Original design, do not copy any other channel.",
+ "E": {
+  "refs": [
+   "base/crush.png",
+   "base/mia.jpg"
+  ],
+  "prompt": "The HERO's gigantic round head fills the left two thirds of the picture. The top half of his head is open like the lid of a jewellery box on a hinge, clean and cartoonish, and inside is a tiny cosy living room: a red armchair, a small lamp, a rug. In the armchair sits tiny MOM with her feet up, a big bucket of popcorn on her lap, laughing with delight, watching a little old television that shows a pink heart with MIA's face. The HERO below has no idea why his head is noisy: totally deadpan, bored half-closed eyes, mouth shut. On the right the real MIA stares with huge eyes at what is going on inside his open head. Text at the bottom left: \"MOM?!\" gigantic in yellow."
+ },
+ "F": {
+  "refs": [
+   "base/two.jpg",
+   "base/hears.jpg",
+   "base/crush.png"
+  ],
+  "prompt": "Bright kitchen. The HERO sits in the middle with his whole head wrapped in a ridiculous huge shiny tin foil helmet with a metal colander on top and two bent antennas made of forks, only his face visible, very proud and smug, arms crossed, mouth shut, sure that he is safe. MOM stands right behind him, very big, calmly pressing a doctor's stethoscope onto the tin foil, eyes half closed, amused knowing smile. A white speech bubble at her mouth says \"NICE TRY.\" in huge black letters."
+ },
+ "G": {
+  "refs": [
+   "base/crush.png",
+   "base/mia.jpg"
+  ],
+  "prompt": "Sunny school gate, simple. LEFT: the HERO, mouth shut, cool pose, just trying to look relaxed. Above him a big white thought cloud, and out of the cloud MOM is bursting head first like a cuckoo out of a clock, half her body hanging out of the cloud, hair messy, holding a packed sandwich in one hand and waving wildly with the other, shouting with a gigantic open mouth. RIGHT: MIA jumps backwards in shock, hair flying, books in the air. The HERO's eyes are turned up to the cloud in total horror. A white speech bubble at MOM's mouth says \"SAY HI!!\" in huge red letters."
+ },
+ "E2": {
+  "refs": [
+   "base/head.png",
+   "base/mia.jpg"
+  ],
+  "prompt": "Redraw the first picture with the same joke, characters and composition, and make exactly these changes: (1) The room inside the open head is taller and bigger, MOM in the red armchair is about one and a half times larger, laughing, popcorn flying out of the bucket, her cream apron says \"MOM\". The old television is larger and the pink heart with MIA's face on it is easy to recognise. (2) The boy's eyes roll upwards towards the room in his head, annoyed and embarrassed, cheeks red, his mouth is a small shut line that is fully visible. (3) The text is \"GET OUT, MOM!\" in gigantic yellow letters in one line along the very bottom left, over his orange hoodie, not touching his mouth. (4) The background is only plain blurred light blue sky and pale brick. The girl on the right leans in and peeks into his head, amazed. Bottom right corner empty."
+ },
+ "F2": {
+  "refs": [
+   "base/foil.png",
+   "base/mia.jpg"
+  ],
+  "prompt": "Redraw the first picture with the same joke, characters and composition, and make exactly these changes: (1) The speech bubble \"NICE TRY.\" belongs to MOM: put it at the top right, its long tail clearly ends at MOM's open smiling mouth, not at the boy. (2) A white thought cloud squeezes out through the holes of the colander like steam, and inside it is a pink heart with MIA's smiling face. (3) The boy is even more proud and smug, arms crossed, eyes closed, sure he is safe, he does not notice anything. (4) MOM grins at the cloud, stethoscope pressed on the foil. (5) The foil is messier and funnier, with a wooden spoon and a rubber duck stuck in it. (6) Simpler blurred yellow kitchen. Bottom right corner empty."
+ },
+ "E3": {
+  "refs": [
+   "base/head2.png"
+  ],
+  "prompt": "Copy this picture exactly: same joke, same characters, same room in the open head, same faces, same colours, same text \"GET OUT, MOM!\" in the same place. Change only one thing: the girl's dark green coat and body continue solidly all the way down to the bottom edge of the picture, no fading and no transparent part. The bottom right corner shows only her coat and plain brick wall."
+ }
+}
