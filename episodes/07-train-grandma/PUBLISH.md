@@ -8,9 +8,12 @@
 
 **Search data (25 Dec 2026):** "what if your grandma" about 650,000 searches a month, "what if you secretly" about 1,200,000. The trend comes from a French video by TOI with 36 million views in five days. Straight copies of it mostly stayed under 1,000 views, so this film turns the idea round. This is demand, not a promise of views.
 
-## Thumbnail (final, chosen by the user on 25 Dec 2026)
+## Thumbnails (both chosen by the user, 25 and 26 Dec 2026)
 
-`THUMBNAIL-FINAL-DAY1-YEAR10.jpg`: DAY 1, weak Grandma with a puppy, and YEAR 10, Grandma with a cow on her head. Made from our own 3D scenes: `python thumb-scenes/compose.py`. Everything on it is in the film.
+1. `THUMBNAIL-1-DAY1-YEAR10.jpg`: weak Grandma with a puppy, then Grandma with a cow on one hand. Everything on it is in the film.
+2. `THUMBNAIL-2-I-TRAINED-HER.jpg`: Grandma against Magnus. The film has both of them and the arena, but no arm wrestling.
+
+Drawn by ChatGPT's image model from our own 3D scenes. `THUMBNAIL-FINAL-DAY1-YEAR10.jpg` is the first version of number 1, from our own 3D only. Use 1 and 2 in YouTube's "Test & compare".
 
 ## Description
 
@@ -53,5 +56,5 @@ You trained her for ten years and she had no idea. (Or did she? 👀) What did y
 
 - Category: Film & Animation. Video language: English.
 - Audience: you decide in YouTube Studio. Family-friendly, nobody is hurt, written for teens and adults, not made for children.
-- Altered or synthetic content: the voices are AI-generated, the film is clearly cartoon animation. Read YouTube's current question and answer it yourself.
+- Altered or synthetic content: the voices are AI-generated, the thumbnails were drawn with an AI image model, the film is clearly cartoon animation. Read YouTube's current question and answer it yourself.
 - End screen: the last 6 seconds are you with the "puppy" and the red Subscribe button at the top. Put one video on the left and one on the right.

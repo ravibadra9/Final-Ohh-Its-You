@@ -54,5 +54,22 @@
    "base/you.jpg"
   ],
   "prompt": "Redraw the first attached picture as a finished premium thumbnail. Keep its layout exactly: slanted white line, LEFT in pale grey tones the weak sleepy GRANDMA in her armchair with a small brown puppy, RIGHT in explosive orange light the same GRANDMA, happy and calm, holding the full-grown cow BISCUIT high above her head on ONE hand, clearly lifted, the cow looks at us surprised, and next to her the HERO screams with huge eyes and his hands beside his head. Add speed lines, flying books, dust and sparks on the right only. Text on the left: \"DAY 1\" in white. Text on the right: \"YEAR 10!!\" gigantic, slanted, yellow with red edge."
+ },
+ "F3": {
+  "refs": [
+   "base/pick3.jpg",
+   "base/magnus.jpg",
+   "base/bea.jpg",
+   "base/you.jpg"
+  ],
+  "prompt": "Redraw the first attached picture as a finished premium thumbnail, keep its idea and layout: a stadium full of people, an epic arm-wrestling duel on a wooden table that cracks in the middle. RIGHT: the giant MAGNUS, sweating rivers, teeth clenched, panicked eyes, losing. LEFT: tiny GRANDMA with a bored little smile, winning easily, a soup spoon in her free hand. Their two hands are clearly clasped together in the centre, his big hand pressed down by her small one, with sparks, flames and flying splinters exploding from them. Behind GRANDMA on the left, fully visible and big, the HERO screams with huge eyes, his hands beside his head. Low dynamic camera angle, speed lines. Text at the top: \"I TRAINED HER\" gigantic, slanted, yellow with red edge."
+ },
+ "G3": {
+  "refs": [
+   "base/magnus.jpg",
+   "base/bea.jpg",
+   "base/you.jpg"
+  ],
+  "prompt": "Funny friendly arm-wrestling contest in a big sunny stadium full of cheering people. At a wooden table: on the RIGHT the giant MAGNUS, sweating and very surprised, on the LEFT tiny GRANDMA, relaxed with a little smile, holding a soup spoon in her free hand. Their hands are clasped in the middle of the table and GRANDMA is winning. Bright golden sparks and speed lines come from their hands. Behind GRANDMA on the left stands the HERO, big and fully visible, mouth wide open in amazement, hands beside his head. Text at the top: \"I TRAINED HER\" gigantic, slanted, yellow with red edge."
  }
 }
