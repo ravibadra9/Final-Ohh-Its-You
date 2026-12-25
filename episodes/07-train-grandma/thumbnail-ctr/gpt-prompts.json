@@ -46,5 +46,13 @@
    "base/you.jpg"
   ],
   "prompt": "Monster-movie poster, low angle, stormy orange and purple sky with lightning. GRANDMA has become a towering muscular super hero with absurdly gigantic biceps ripping the sleeves of her green cardigan, still with her sweet old face, pink bun, pearls and coral skirt, holding a tiny soup spoon between two fingers. At her feet, big in the foreground, the HERO looks up over his shoulder at us, terrified, holding a childish crayon drawing of a stick-figure grandma lifting a barbell. Text at the bottom: \"WHAT DID I DO?!\" gigantic in yellow with red edge."
+ },
+ "F2": {
+  "refs": [
+   "base/pick2.jpg",
+   "base/cow.jpg",
+   "base/you.jpg"
+  ],
+  "prompt": "Redraw the first attached picture as a finished premium thumbnail. Keep its layout exactly: slanted white line, LEFT in pale grey tones the weak sleepy GRANDMA in her armchair with a small brown puppy, RIGHT in explosive orange light the same GRANDMA, happy and calm, holding the full-grown cow BISCUIT high above her head on ONE hand, clearly lifted, the cow looks at us surprised, and next to her the HERO screams with huge eyes and his hands beside his head. Add speed lines, flying books, dust and sparks on the right only. Text on the left: \"DAY 1\" in white. Text on the right: \"YEAR 10!!\" gigantic, slanted, yellow with red edge."
  }
 }

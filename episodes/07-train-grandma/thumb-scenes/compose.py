@@ -15,7 +15,11 @@ def text(im,s,cx,cy,w,ang=-4,fill=(255,222,20),edge=(224,28,28),sk=.16,maxh=300)
     T=T.transform((T.width+int(T.height*sk),T.height),Image.AFFINE,(1,sk,-T.height*sk,0,1,0),Image.BICUBIC).rotate(-ang,expand=True,resample=Image.BICUBIC);im.paste(T,(int(cx-T.width/2),int(cy-T.height/2)),T);return im
 O=[]
 O.append(text(rays(pop(S[0]),W*.5,H*.6),"SHE'S 82!!",W*.36,925,1150))
-a=S[1].crop((330,0,330+1240,1080));b=pop(S[2]);im=b.copy();im.paste(b,(230,0));im=rays(im,W*.72,H*.6,60,3);M=Image.new('L',(W,H),0);ImageDraw.Draw(M).polygon([(0,0),(790,0),(610,H),(0,H)],fill=255);L=Image.new('RGB',(W,H));L.paste(ImageEnhance.Color(a).enhance(.55),(-260,0));im=Image.composite(L,im,M);ImageDraw.Draw(im).line([(790,-10),(610,H+10)],fill=(255,255,255),width=20)
+a=S[1].crop((330,0,330+1240,1080));b=pop(S[2]);im=b.copy();im.paste(b,(230,0));m=Image.new('L',(180,110),0);ImageDraw.Draw(m).rectangle((26,18,180,92),fill=255);im.paste(im.crop((1560,30,1740,140)),(1740,25),m.filter(ImageFilter.GaussianBlur(9)));g=Image.new('L',(W,H),0);dg=ImageDraw.Draw(g)
+for i in range(26):
+    a0=i/26*6.283;dg.polygon([(1180,520),(1180+2600*math.cos(a0),520+2600*math.sin(a0)),(1180+2600*math.cos(a0+.12),520+2600*math.sin(a0+.12))],fill=95)
+from PIL import ImageChops
+hole=Image.new('L',(W,H),0);ImageDraw.Draw(hole).ellipse((640,-60,1800,1050),fill=255);hole=hole.filter(ImageFilter.GaussianBlur(120));g=ImageChops.subtract(g.filter(ImageFilter.GaussianBlur(2)),hole);im=Image.composite(Image.new('RGB',(W,H),(255,176,30)),im,g);im=rays(im,W*.63,H*.5,90,3,.34,(255,250,210),190);M=Image.new('L',(W,H),0);ImageDraw.Draw(M).polygon([(0,0),(790,0),(610,H),(0,H)],fill=255);L=Image.new('RGB',(W,H));L.paste(ImageEnhance.Color(a).enhance(.55),(-260,0));im=Image.composite(L,im,M);ImageDraw.Draw(im).line([(790,-10),(610,H+10)],fill=(255,255,255),width=20)
 O.append(text(text(im,'DAY 1',330,960,520,-3,(255,255,255),(70,80,130)),'YEAR 10!!',W*.655,945,960))
 O.append(text(rays(pop(S[3]),W*.5,H*.58,80,5),'I TRAINED HER',W*.5,155,1650))
 O.append(text(rays(pop(S[4]),W*.45,H*.6,60,7),"DON'T TELL HER",W*.46,945,1560))

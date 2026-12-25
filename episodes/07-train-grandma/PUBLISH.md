@@ -8,9 +8,9 @@
 
 **Search data (25 Dec 2026):** "what if your grandma" about 650,000 searches a month, "what if you secretly" about 1,200,000. The trend comes from a French video by TOI with 36 million views in five days. Straight copies of it mostly stayed under 1,000 views, so this film turns the idea round. This is demand, not a promise of views.
 
-## Thumbnail
+## Thumbnail (final, chosen by the user on 25 Dec 2026)
 
-Six numbered choices, made from our own 3D scenes (`thumb-scenes/`, `python thumb-scenes/compose.py`). Recommended: 2, DAY 1 and YEAR 10. Everything on it is in the film.
+`THUMBNAIL-FINAL-DAY1-YEAR10.jpg`: DAY 1, weak Grandma with a puppy, and YEAR 10, Grandma with a cow on her head. Made from our own 3D scenes: `python thumb-scenes/compose.py`. Everything on it is in the film.
 
 ## Description
 
