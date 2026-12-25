@@ -1,0 +1,50 @@
+{
+ "common": "CHARACTERS: The attached pictures show the characters of my own animated series, keep their identity. The HERO: completely bald round white head with no hair at all, tan bandage on his cheek, ORANGE hoodie with white strings. GRANDMA: tiny old lady, round white face with small wrinkles, PINK hair in a bun, green cardigan, white pearl necklace, coral red skirt, yellow earrings. MAGNUS (only where named): a giant strongman, white round face, black hair, enormous black moustache, brown leopard-spotted top, big gold belt. BISCUIT (only where named): a black and white cow with a red bow tie. Everybody fully dressed.\nART STYLE: premium glossy cartoon movie-poster quality, thick clean dark navy outlines, rich dramatic lighting, strong depth, big expressive eyes, very saturated colours, dynamic camera angle.\nRULES: family-friendly, nobody is hurt, no blood. One huge idea, readable in one second at the size of a stamp, faces very big. 16:9. No text except what is written above, spelled exactly, huge very thick letters with a dark outline. No logo, no watermark, no arrows, no numbers on weights. Original design, do not copy any other channel.",
+ "T1": {
+  "refs": [
+   "base/bus.jpg",
+   "base/you.jpg"
+  ],
+  "prompt": "High-speed action straight towards the camera, extreme wide-angle perspective, speed lines, sparks and flames. Tiny GRANDMA runs down the middle of the street carrying an entire yellow city bus over her head on ONE hand, a cup of tea in the other hand, completely calm and smiling. The bus wheels are on fire. In front of her, huge in the foreground, the HERO sprints towards us in total panic, mouth wide open screaming, hands on his head. Text: \"SHE'S 82!!\" slanted, gigantic, yellow with red edge."
+ },
+ "T2": {
+  "refs": [
+   "base/cow.jpg",
+   "base/bea.jpg",
+   "base/you.jpg"
+  ],
+  "prompt": "Split picture with a slanted white line in the middle. LEFT, soft grey morning light: weak old GRANDMA sits in a red armchair under a blanket, barely able to hold a tiny brown puppy with a red bow tie. RIGHT, explosive orange light, speed lines and flying furniture: the same GRANDMA stands on one leg and balances the full-grown cow BISCUIT high above her head on one finger, laughing, while the HERO beside her screams with huge eyes. Text on the left: \"DAY 1\" in white. Text on the right: \"YEAR 10\" gigantic in yellow with red edge."
+ },
+ "T3": {
+  "refs": [
+   "base/magnus.jpg",
+   "base/three.jpg",
+   "base/you.jpg"
+  ],
+  "prompt": "Epic arm-wrestling duel, extreme close and low angle, lightning and sparks exploding from the hands, the wooden table cracking in half with splinters flying. On the right the giant MAGNUS, red-faced, sweating rivers, teeth clenched, veins on his forehead, losing. On the left tiny GRANDMA wins easily, bored, stirring her soup with the other hand. Between them in the background the HERO screams with both hands on his head. A roaring stadium behind. Text at the top: \"I TRAINED HER\" gigantic, slanted, yellow with red edge."
+ },
+ "T4": {
+  "refs": [
+   "base/you.jpg",
+   "base/cow.jpg",
+   "base/bea.jpg"
+  ],
+  "prompt": "Secret training camp comedy. The HERO in the foreground is a sports coach with a silver whistle in his mouth and a stopwatch, looking straight at us in panic with one finger on his lips. Behind him, huge and dynamic, GRANDMA happily does a one-arm push-up in the living room with the cow BISCUIT standing on her back, knitting with her other hand, floorboards cracking, books and lamps flying up, dramatic orange light through the window. Text: \"SHE DOESN'T KNOW\" gigantic, slanted, yellow with red edge, the word DOESN'T in white."
+ },
+ "T5": {
+  "refs": [
+   "base/magnus.jpg",
+   "base/bus.jpg",
+   "base/you.jpg"
+  ],
+  "prompt": "Explosive action. GRANDMA in the centre foreground flicks one single finger towards the camera with a sweet smile. From that finger a gigantic shock wave with flames and speed lines blasts MAGNUS backwards through the air, spinning, his arms and legs stretched out, comically shocked face, his gold belt and one shoe flying off, straight through a brick wall with a hole in his exact shape. On the right the HERO's huge face, eyes popping out, jaw dropped. Text: \"OOPS, GRANDMA!\" slanted, gigantic, yellow with red edge."
+ },
+ "T6": {
+  "refs": [
+   "base/tower.jpg",
+   "base/bea.jpg",
+   "base/you.jpg"
+  ],
+  "prompt": "Monster-movie poster, low angle, stormy orange and purple sky with lightning. GRANDMA has become a towering muscular super hero with absurdly gigantic biceps ripping the sleeves of her green cardigan, still with her sweet old face, pink bun, pearls and coral skirt, holding a tiny soup spoon between two fingers. At her feet, big in the foreground, the HERO looks up over his shoulder at us, terrified, holding a childish crayon drawing of a stick-figure grandma lifting a barbell. Text at the bottom: \"WHAT DID I DO?!\" gigantic in yellow with red edge."
+ }
+}

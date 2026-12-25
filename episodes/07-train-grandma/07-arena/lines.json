@@ -1,0 +1,67 @@
+[
+[
+"n1",
+"[serious] So you go to the arena alone. Sixty thousand people! And you have to tell them she isn't coming.",
+0.3
+],
+[
+"p1",
+"[excited] Ladies and gentlemen! The strongest grandma in the world!",
+0.3,
+"principal"
+],
+[
+"n7",
+"[deadpan] And then you walk out. [whispers] Nobody claps.",
+0.4
+],
+[
+"m1",
+"[suspicious] Where is she?",
+0.3,
+"magnus"
+],
+[
+"y1",
+"[sad] She's in her chair.",
+0.25,
+"you"
+],
+[
+"n2",
+"[surprised] Magnus doesn't laugh. He looks sad. [deadpan] He brought his own bowl.",
+0.35
+],
+[
+"m2",
+"[proud] Then I will lift for both of us!",
+0.35,
+"magnus"
+],
+[
+"n3",
+"[excited] He picks up a car! And sixty thousand people jump, all at the same time. [nervous] That's when the big tower starts to lean.",
+0.25
+],
+[
+"n4",
+"[scared] It's solid steel. It's as heavy as ten buses. And it's falling on the front row!",
+0.45
+],
+[
+"n5",
+"[excited] Magnus drops the car. He runs. He catches it!",
+0.2
+],
+[
+"m3",
+"[strained] Run! I can't hold it!",
+0.3,
+"magnus"
+],
+[
+"n6",
+"[serious] Everybody runs away. [whispers] And you run the wrong way.",
+0.35
+]
+]

@@ -1,0 +1,8 @@
+creak(sh('under the steel')+.1,.8,.15,85);creak(sh('you push anyway')+.05,.6,.16,95);creak(sh('the tower goes up')+.05,1.0,.22,120);note(sh('the tower goes up')+.2,60,.12,2)
+creak(sh('a railway')+.05,.8,.12,130);squeak(sh('a sheep, on tiptoe')+.2,.04,700);squeak(sh('a sheep, on tiptoe')+.8,.04,720);baa(sh('a sheep, on tiptoe')+1.1,.10)
+a=sh('slightly bigger');z=sh('who had to carry him')
+for i in range(4):pop(a+i*(z-a)/4,.13,380+70*i)
+moo(z+.3,.16);note(sh('it worked on me')+.02,50,.13,1.8)
+creak(sh('your arms are shaking')+.05,1.1,.18,85);creak(sh('coming down')+.05,1.6,.24,62);h=sh('one hand');put(fx,thump(.35,105),h+.05,.40);creak(h+.1,.8,.18,130);chime(h+.3,(67,72,76,79),.09,.09)
+clang(sh('the spoon')+.15,.10,1200);w=sh('the tower stands up');whoosh(w+.02,.8,250,1100,.26);put(fx,thump(.6,80),w+.45*(sh('so light nowadays')-w),.85);clang(w+.46*(sh('so light nowadays')-w),.18,240);crowdroar(w+.7,3.4,.24)
+cloth(sh('so light nowadays')+.1,.10);cloth(sh('so light nowadays')+.4,.08);put(fx,bell(1900,.5),sh('she winks')+.42*(sh('oh')-sh('she winks')),.13)

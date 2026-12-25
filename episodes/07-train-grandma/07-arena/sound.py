@@ -1,0 +1,6 @@
+crowdroar(sh('the arena')+.02,3.0,.16);steps(sh('you alone')+.2,5,.5,.07);crowdroar(sh('ladies and gentlemen')+1.2,2.4,.13)
+steps(sh('you walk out')+.1,4,.45,.08);put(fx,tock(700,.06,40),sh('nobody claps')+.5,.10);squeak(sh('nobody claps')+.7,.05,800)
+creak(sh('a car')+.2,.7,.16,110);put(fx,thump(.3,110),sh('a car')+.75,.35);crowdroar(sh('everybody jumps')+.02,2.0,.20);rumble(sh('everybody jumps')+.1,1.6,.22)
+creak(sh('the tower leans')+.05,1.5,.24,75);creak(sh('solid steel')+.2,1.6,.22,68);creak(sh('the front row')+.1,1.2,.24,62)
+d=sh('he drops the car');put(fx,thump(.5,90),d+.28,.75);clang(d+.29,.16,330);steps(d+.4,5,.17,.12);k=sh('he catches it');put(fx,thump(.5,85),k+.35,.85);clang(k+.36,.22,210);creak(k+.6,.8,.16,80)
+creak(sh('i cant hold it')+.2,.9,.14,85);steps(sh('everybody runs')+.02,11,.12,.08);steps(sh('the wrong way')+.05,8,.16,.12)

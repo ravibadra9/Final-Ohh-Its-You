@@ -58,5 +58,15 @@
   "style": 0.5,
   "tempo": 1.0,
   "hole": 0.15
+ },
+ "principal": {
+  "name": "Roger",
+  "provider": "elevenlabs_v4",
+  "model_id": "eleven_v4",
+  "voice_id": "CwhRBWXzGAHq8TQ4Fs17",
+  "stability": 0.3,
+  "style": 0.5,
+  "tempo": 1.08,
+  "hole": 0.15
  }
 }

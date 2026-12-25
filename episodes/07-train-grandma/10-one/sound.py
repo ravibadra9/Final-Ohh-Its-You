@@ -1,0 +1,7 @@
+put(fx,tock(700,.06,50),sh('he taps her knee')+.42*(sh('the kick')-sh('he taps her knee')),.30)
+k=sh('the kick');put(fx,thump(.4,110),k+.06,.75);whoosh(k+.08,.8,500,2400,.26);crunch(k+.62,.16);put(fx,thump(.2,130),sh('the neighbours garden')-.35,.20)
+for i in range(4):put(fx,bell(1700+150*(i%2),.2),sh('the neighbours garden')+.1+i*.28,.05)
+clang(sh('he lives in it')+.5,.07,1200);pop(sh('one step away')+.5,.13,420);chimebell(sh('your doorbell rings')+.32*(sh('nobody there')-sh('your doorbell rings')),.26)
+for i in range(3):put(fx,thump(.15,150),sh('a very big box')+.2+i*.5,.22)
+l=sh('the lid');pop(l+.02,.20,360);put(fx,thump(.3,110),l+.32,.40);trumpet(l+.42,.22);creak(sh('light as a feather')+.1,.8,.14,110);squeak(sh('you hold it')+.1,.05,520)
+write(sh('she writes it down')+.05,sh('one')-.05,.14);chime(sh('the end')+.1,(67,72,76,79,84),.10,.11);put(fx,tock(900,.05,60),sh('the end')+.55*(D-sh('the end')),.22)

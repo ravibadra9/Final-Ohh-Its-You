@@ -1,0 +1,78 @@
+[
+[
+"n1",
+"[nervous] You put your hands under the steel. It's a stupid idea. You're fifteen. You push anyway.",
+0.25
+],
+[
+"n2",
+"[whispers] And the tower goes up.",
+0.55
+],
+[
+"m1",
+"[amazed] Who trained you?",
+0.55,
+"magnus"
+],
+[
+"y1",
+"[confused] Nobody!",
+0.25,
+"you"
+],
+[
+"n3",
+"[curious] And then, you think about it. Who dragged a railway through the garden? Who carried a sheep home, at night, on tiptoe? Every year, a slightly bigger Biscuit. [whispers] And who had to carry him?",
+0.4
+],
+[
+"y2",
+"[whispers] Oh no. It worked on me.",
+0.55,
+"you"
+],
+[
+"n4",
+"[excited] But ten buses are still ten buses! Your arms are shaking. Magnus is on his knees. [scared] And the tower is coming down.",
+0.35
+],
+[
+"n5",
+"[whispers] And then, you smell soup.",
+0.6
+],
+[
+"g1",
+"[sweet] Is this yours, love?",
+0.7,
+"grandma"
+],
+[
+"n6",
+"[excited] One hand! She's still holding her spoon in the other one.",
+0.35
+],
+[
+"g2",
+"[warm] Use your legs, darling. Not your back.",
+0.25,
+"grandma"
+],
+[
+"n7",
+"[excited] And all together, you push!",
+0.25
+],
+[
+"g3",
+"[casual] They make these so light nowadays.",
+1.3,
+"grandma"
+],
+[
+"n8",
+"[whispers] And this time, she winks.",
+0.45
+]
+]

@@ -1,0 +1,84 @@
+[
+[
+"y1",
+"[shocked] You knew?",
+0.4,
+"you"
+],
+[
+"n1",
+"[amused] Grandma reaches into her pocket. And she puts on her glasses.",
+0.35
+],
+[
+"y2",
+"[surprised] But I hid those!",
+0.3,
+"you"
+],
+[
+"g1",
+"[amused] I've got two pairs, love.",
+0.2,
+"grandma"
+],
+[
+"y3",
+"[nervous] So you know that Biscuit is a cow.",
+0.35,
+"you"
+],
+[
+"g2",
+"[deadpan] Darling. I've been milking him since March.",
+0.45,
+"grandma"
+],
+[
+"y4",
+"[confused] Since when did you know?",
+1.0,
+"you"
+],
+[
+"g3",
+"[warm] Since the very first Monday. Remote controls can't walk.",
+0.25,
+"grandma"
+],
+[
+"y5",
+"[sad] Why didn't you ever say anything?",
+0.4,
+"you"
+],
+[
+"g4",
+"[tender] Because you came. Every single day. You moved something, and you hid behind the sofa, and you were so proud. [warm] I would have carried ten cows for that.",
+0.45,
+"grandma"
+],
+[
+"n2",
+"[whispers] And then she gives you a list. It isn't yours. It's in her handwriting.",
+0.7
+],
+[
+"y6",
+"[curious] Monday. He stood on his toes, all by himself. One.",
+0.4,
+"you"
+],
+[
+"y7",
+"[surprised] You were training me?",
+0.5,
+"you"
+],
+[
+"g5",
+"[warm] One day I'll really need that chair, love. And I'd like somebody strong to sit next to me.",
+0.5,
+"grandma"
+]
+]

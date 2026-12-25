@@ -20,3 +20,5 @@ frames.key
 .venv/
 *.echo
 *.kid
+episodes/*/thumb-scenes/out*.jpg
+episodes/*/thumb-scenes/sheet.jpg

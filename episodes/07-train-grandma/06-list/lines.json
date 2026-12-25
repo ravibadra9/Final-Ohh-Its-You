@@ -1,0 +1,58 @@
+[
+[
+"n1",
+"[whispers] Sunday morning. Grandma's house is quiet. No TV. No singing. She's in her chair. And the list is in her hands.",
+0.5
+],
+[
+"g1",
+"[serious] The remote. [sad] That was you.",
+0.45,
+"grandma"
+],
+[
+"g2",
+"[sad] The soup. That was you, too.",
+0.4,
+"grandma"
+],
+[
+"g3",
+"[confused] Biscuit four?",
+0.45,
+"grandma"
+],
+[
+"y1",
+"[nervous] He was a very nice goat.",
+0.35,
+"you"
+],
+[
+"n2",
+"[serious] She doesn't laugh. You've had ten years to think of something good to say.",
+0.6
+],
+[
+"y2",
+"[sad] The doctor said you'd never stand up again. I was five. I didn't know what else to do.",
+0.35,
+"you"
+],
+[
+"n3",
+"[serious] She folds the list. Once. Twice. And then she does something much worse than shouting.",
+0.5
+],
+[
+"g4",
+"[quietly] I think I'll stay in my chair today.",
+0.45,
+"grandma"
+],
+[
+"n4",
+"[sad] And for the first time in ten years, she doesn't get up.",
+0.8
+]
+]

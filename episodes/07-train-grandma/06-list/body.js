@@ -1,0 +1,18 @@
+const LQ=(o={})=>{const g=inChair({lid:.44,ly:1.2,mouth:'flat',...o},{free:1});g.arm(0,.16,.80,.36,0,-.8,0,.7);g.arm(1,-.16,.80,.36,0,.8,0,.7);const a=handPos(g,0),b=handPos(g,1);const q=P.list;q.visible=true;q.position.copy(a).lerp(b,.5);q.position.z+=.06;q.position.y-=.0;q.rotation.set(-.25,-.35,0);q.scale.set(.62,.40,.62);return g};
+const off=()=>{loose();prop(P.tv,-1.0,0,-2.55,0,.10);P.tv.scr.visible=false};
+shot(0,'quiet','street',(t,u)=>{hero(-5.9,-4.6,Math.PI-.55,{lid:.3,mouth:'flat'},.10);step(you,t,5,.08);cm(-4.4+.2*u,1.5,-1.4,-6.7,1.35,-6.0,41)},{ap:.004});
+shot(T('n1',.30),'no tv','home',(t,u)=>{off();cm(-1.4+.3*u,1.15,.2-.2*u,-1.0,.95,-2.5,38)},{ap:.012});
+shot(T('n1',.58),'the list is in her hands','home',(t,u)=>{off();LQ();hero(-1.85,-.6,1.25,{open:1.1,lid:.1,lx:.4,bh:.5,ba:-.6,mouth:'tiny'});cm(-1.3,1.5,3.4-.4*u,.35,1.05,-1.0,40)},{ap:.004});
+shot(T('g1')-.14,'that was you','home',(t,u)=>{off();const g=LQ(u>.55?{ly:.2,lx:-.5,lid:.30,ba:-.5}:{ba:-.4});cm(1.45,1.35,.55-.2*u,1.98,1.18,-1.4,33)},{ap:.012});
+shot(T('g2')-.14,'the soup','home',(t,u)=>{off();hero(-.35,-.5,1.1,{open:1.05,lid:.2,lx:.4,ly:.3,ba:-.8,mouth:'wavy'});A.hang(you,0);A.hang(you,1);on(you,{w:.55,d:2.1,push:.25,y:-.08},u)},{ap:.012});
+shot(T('g3')-.14,'biscuit four','home',(t,u)=>{off();LQ({lid:.36,ly:.4,br:.8});cm(1.45,1.35,.35-.1*u,1.98,1.20,-1.4,32)},{ap:.012});
+shot(T('y1')-.12,'a very nice goat','home',(t,u)=>{off();hero(-.35,-.5,1.0,{open:1.05,lid:.1,lx:.45,bh:.4,ba:-.7});A.shrug(you,.5);on(you,{w:.55,d:1.9,push:.15,y:-.06},u)},{ap:.014});
+shot(T('n2')-.12,'she doesnt laugh','home',(t,u)=>{off();LQ({lid:.40,ly:.3,lx:-.5,ba:-.4});hero(.35,-.5,1.35,{lid:.25,lx:.2,ba:-.7,mouth:'wavy'});cm(.2,1.45,2.9-.25*u,1.1,1.10,-1.0,38)},{ap:.006});
+shot(T('n2',.45),'something good to say','home',(t,u)=>{off();hero(-.35,-.5,1.0,{lid:lerp(.2,.4,u),ly:.6*u,lx:.2,ba:-.8,mouth:'tiny'});you.head.rotation.x=.18*u;on(you,{w:.6,d:2.0,push:.3,y:-.06},u)},{ap:.014});
+shot(T('y2')-.12,'i was five','home',(t,u)=>{off();hero(-.35,-.5,.9,{open:1,lid:.15,lx:.4,ly:.1,ba:-1});A.hang(you,0);A.hang(you,1);K.tears(you,t,.9);on(you,{w:.5,d:1.8,push:.25,y:-.04},u)},{k:'cool',sat:.85,ap:.016});
+shot(T('y2',.42),'you at five','home',(t,u)=>{loose();boy(-.65,.55,-.05,{lid:.12,lx:.5,ly:-.2,ba:-.8,mouth:'tiny'});inChair({lid:.42,mouth:'flat'});cm(-1.35,.95,2.5-.2*u,.1,.92,-.6,40)},{k:'cool',ap:.006,sat:.55});
+shot(T('n3')-.12,'she folds it','home',(t,u)=>{off();const g=inChair({lid:.42,ly:.8,mouth:'flat'},{free:1});const k=u<.40?0:u<.58?1:2;const w=.14+.03*Math.abs(Math.sin(t*4));g.arm(0,w,.80,.36,0,-.9,0,.6);g.arm(1,-w,.80,.36,0,.9,0,.6);const a=handPos(g,0),b=handPos(g,1);const q=fold;q.visible=true;q.position.copy(a).lerp(b,.5);q.position.y+=.05;q.position.z+=.05;q.rotation.set(-.35,-.35,0);q.scale.set(1,[1.5,.85,.45][k],1);cm(1.45,1.35,.40-.2*u,1.96,1.10,-1.35,32)},{ap:.014});
+const fold=G(box(.24,.26,.014,0xfffaf0,0,0,0,2,.004),...[0,1,2,3].map(i=>box(.17,.014,.016,[0xe0394f,0x3f6fd0,0x4f9f58,0xe08a2a][i],0,.09-i*.055,.002,0,.002)));
+shot(T('n3',.60),'worse than shouting','home',(t,u)=>{off();hero(-.35,-.5,1.0,{open:1.1,lid:.1,lx:.4,ba:-1,bh:.4,mouth:'wavy'});on(you,{w:.6,d:1.9,push:.35,y:-.04},u)},{ap:.014});
+shot(T('g4')-.14,'in my chair today','home',(t,u)=>{off();const g=inChair({lid:.44,lx:.5,ly:.3,ba:-.5,mouth:'flat'});g.head.rotation.y=.28;cm(1.40,1.35,.55-.25*u,1.98,1.18,-1.4,33)},{k:'cool',sat:.8,ap:.014});
+shot(T('n4')-.30,'she doesnt get up','home',(t,u)=>{off();const g=inChair({lid:.46,ly:.6,ba:-.4,mouth:'flat'});g.head.rotation.x=.12;if(u<.75){hero(lerp(-.2,-2.7,ss(0,.72,u)),lerp(-.3,-1.6,ss(0,.72,u)),-Math.PI/2-.5,{lid:.4,ba:-.8,mouth:'flat'});step(you,t,6,.11)}cm(.2,1.5,lerp(2.6,4.2,u),.45,1.0,-1.1,41)},{k:'cool',sat:.7,ap:.003});

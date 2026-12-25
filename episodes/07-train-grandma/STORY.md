@@ -1,6 +1,6 @@
 # EPISODE SCRIPT: What If YOU Secretly Trained GRANDMA for 10 YEARS?
 
-**Status:** first three minutes (parts 0 to 3). The rest is written after the user has seen them.
+**Status:** complete, 11 parts. The first three minutes (parts 0 to 3) were made and shown first.
 
 **One-line story:** a doctor says Grandma will never leave her chair again, so a five-year-old trains her in secret, with four hundred little lies, until the strongest man in the world knocks at her door.
 
@@ -30,17 +30,22 @@ Two small channels have the same reversed idea. Both hide stones in her handbag 
 | UNCLE ROB | Green jumper, one sore hand | Chris |
 | MAGNUS | The strongest man in the world. Moustache, leopard skin | Brian |
 
-## Plant and payoff map (parts 4 and later are the plan)
+## Plant and payoff map
 
 | Planted | Pays off |
 |---|---|
-| "They make these so light nowadays" (0) | She says it about the last thing she lifts, and winks |
-| The list in crayon (1) | She finds it on Sunday. She has had a copy since the first week |
-| "So she needs bigger legs?" (1) | The last line of the doctor |
-| The remote in the garden (2) | The remote on the stage: the last walk |
-| The spoon nobody else can lift (2, 3) | The contest with Magnus |
-| Biscuit, "light as a feather" (2) | "Darling, I've been milking him since March" |
-| You hid her glasses (2) | She has a second pair |
-| You ring her bell and run (2) | She rings yours |
+| "Is this yours, love?" and "so light nowadays" (0) | The same words under the tower, with a wink (8) |
+| "Oh no. It worked." (0) | "Oh no. It worked on me." (8) |
+| "So, she needs bigger legs?" (1) | "Her legs are fine!" (10) |
+| The remote, one step away (2) | "Remote controls can't walk" (9), Magnus's remote (10) |
+| You at nine drag a railway, carry puppies, swap a sheep (2) | Who trained you? (8) |
+| "Light as a feather" (2) | Your own puppy (10) |
+| You hid her glasses (2) | Two pairs (9) |
+| You ring her bell and run (2) | She rings yours (10) |
+| "One." (2) | The last word of the film (10) |
+| Biscuit is a cow (0, 3) | "I've been milking him since March" (9) |
+| The spoon nobody can lift (3) | She feeds Magnus (4), holds it under the tower (8) |
+| The chair (1) | "I'll stay in my chair today" (6), "One day I'll really need that chair" (9) |
+| Sixty thousand people will ask "Who trained you?" (4) | Magnus asks it, but he asks you (8) |
 
-**The turn at the end:** she knew from the first week. She kept quiet, because the training was the reason you came every day. And in ten years of carrying cows, spoons and remotes behind her back, somebody else got strong too: you.
+**The turn at the end:** she knew from the first Monday and kept quiet, because the training was the reason you came. And whoever carries a slightly bigger Biscuit home every year gets strong too.

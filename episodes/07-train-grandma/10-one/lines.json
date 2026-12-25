@@ -1,0 +1,52 @@
+[
+[
+"n1",
+"[excited] In spring, the doctor comes back to look at her legs. He taps her knee, once.",
+0.6
+],
+[
+"c1",
+"[shouting] Her legs are fine!",
+1.1,
+"doctor"
+],
+[
+"n4",
+"[deadpan] He lands in the neighbour's garden. [amused] That's where he finds the remote.",
+0.35
+],
+[
+"n2",
+"[amused] Magnus won the armchair. He lives in it now. [mischievous] And on Monday, somebody moves his remote. One step away.",
+0.45
+],
+[
+"n3",
+"[curious] And on your birthday, your doorbell rings. There's nobody there. Just a very big box, with a red bow.",
+0.5
+],
+[
+"y1",
+"[excited] Is it a puppy?",
+0.35,
+"you"
+],
+[
+"g1",
+"[sweet] Of course it's a puppy, love.",
+1.1,
+"grandma"
+],
+[
+"y2",
+"[strained] He's as light as a feather!",
+0.55,
+"you"
+],
+[
+"g2",
+"[whispers] One.",
+0.8,
+"grandma"
+]
+]

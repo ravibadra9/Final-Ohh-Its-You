@@ -66,3 +66,5 @@ def baa(t,g=.2,p=0):
 def snore(t,g=.1):
     d=1.0;x=tt(d);y=bp(nz(d),160,900)*(.5+.5*np.sign(np.sin(2*np.pi*26*x)))*np.sin(np.pi*x/d)**1.5;put(fx,y/abs(y).max(),t,g)
 def chimebell(t,g=.24):put(fx,bell(784,1.3),t,g);put(fx,bell(622,1.6),t+.34,g)
+def trumpet(t,g=.2):
+    d=.95;x=tt(d);f=430+330*np.minimum(1,x*4)-120*np.maximum(0,x-.55)+16*np.sin(2*np.pi*17*x);y=bp(np.sign(np.sin(2*np.pi*np.cumsum(f)/SR))+.3*nz(d),420,3000)*np.minimum(1,x*14)*np.minimum(1,(d-x)*6);put(fx,y/abs(y).max(),t,g)

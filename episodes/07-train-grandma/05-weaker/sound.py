@@ -1,0 +1,6 @@
+steps(sh('backwards')+.1,5,.3,.05);pop(sh('on her lap')+.05,.12,420)
+b=sh('one button')+1.15;put(fx,tock(900,.07,55),b,.34);crunch(b+.01,.16)
+u=sh('up it goes');whoosh(u,.22,600,2600,.22);put(fx,tock(620,.10,30),u+.22,.34);boing_=boing(.5);put(fx,boing_,u+.24,.16)
+bark(sh('the first biscuit')+.4,.13);bark(sh('all the others')+.1,.10);baa(sh('all the others')+.6,.12);moo(sh('mom has stopped asking')+.35,.24)
+n=sh('nine seconds');whoosh(n-.28,.5,500,2600,.24);crunch(n+.08,.22);e=n+.52*(sh('again')-n);whoosh(e-.1,.5,2200,500,.16);put(fx,thump(.2,140),e+.33,.30);bark(sh('again')+.15,.15);bark(sh('again')+.5,.13)
+steps(sh('her shopping')+.05,6,.45,.06);steps(sh('she carries you')+.05,5,.4,.07);engine(sh('very good at it'),sh('burn the list'),.03,.03);put(fx,thump(.2,130),sh('under the bed')+.05,.22);note(sh('it isnt there')+.05,46,.16,2.4)

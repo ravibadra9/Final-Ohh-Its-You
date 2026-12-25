@@ -1,0 +1,65 @@
+[
+[
+"m1",
+"[confused] I can lift a truck. I can lift a train. I can't lift soup.",
+0.3,
+"magnus"
+],
+[
+"g1",
+"[sweet] You're just tired, love. Open wide.",
+0.3,
+"grandma"
+],
+[
+"n1",
+"[deadpan] He opens wide. Nobody has fed Magnus since he was two.",
+0.45
+],
+[
+"m4",
+"[quietly] Is there any more?",
+0.6,
+"magnus"
+],
+[
+"m2",
+"[menacing] On Sunday, you will fight me, in the arena. The whole world will watch!",
+0.45,
+"magnus"
+],
+[
+"g2",
+"[casual] Oh, I can't on Sunday. I've got bingo.",
+0.25,
+"grandma"
+],
+[
+"m3",
+"[serious] First prize is a new armchair.",
+0.45,
+"magnus"
+],
+[
+"n2",
+"[nervous] Grandma puts down the spoon.",
+0.35
+],
+[
+"g3",
+"[curious] What colour?",
+1.2,
+"grandma"
+],
+[
+"n3",
+"[serious] So she's going. And if she wins, sixty thousand people will ask her one question. [whispers] Who trained you?",
+0.35
+],
+[
+"y1",
+"[nervous] I've got four days to make her weak again.",
+0.3,
+"you"
+]
+]

@@ -1,0 +1,60 @@
+[
+[
+"n1",
+"[excited] So you do everything backwards! Thursday, you put the remote on her lap.",
+0.2
+],
+[
+"g1",
+"[happy] Oh! How lovely.",
+0.2,
+"grandma"
+],
+[
+"n2",
+"[deadpan] She presses one button. It's now two remotes.",
+0.3
+],
+[
+"n3",
+"[mischievous] You give her a plastic spoon. It weighs nothing. So when she lifts it up to her mouth...",
+0.35
+],
+[
+"g2",
+"[confused] Now, where did it go?",
+0.95,
+"grandma"
+],
+[
+"n4",
+"[curious] Friday, you bring back the first Biscuit. The small one. He's been at your house the whole time, with all the others. [deadpan] Your mom has stopped asking.",
+0.35
+],
+[
+"g3",
+"[loving] Who's a good boy? Up you go!",
+0.25,
+"grandma"
+],
+[
+"n5",
+"[deadpan] He comes down nine seconds later. [amused] He wants to do it again.",
+1.1
+],
+[
+"n8",
+"[excited] So you carry her shopping, so she doesn't have to. She says thank you. [deadpan] And she carries you.",
+0.4
+],
+[
+"n6",
+"[serious] By Saturday, you give up. You've spent ten years making her strong. It turns out, you're very good at it.",
+0.35
+],
+[
+"n7",
+"[nervous] There's only one thing left to do. Burn the list! You look under your bed. [whispers] It isn't there.",
+0.3
+]
+]
