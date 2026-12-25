@@ -1,0 +1,62 @@
+{
+ "grandma": {
+  "name": "Lily",
+  "provider": "elevenlabs_v4",
+  "model_id": "eleven_v4",
+  "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+  "stability": 0.3,
+  "style": 0.5,
+  "tempo": 1.06,
+  "hole": 0.15
+ },
+ "kid": {
+  "name": "Harry",
+  "provider": "elevenlabs_v4",
+  "model_id": "eleven_v4",
+  "voice_id": "SOYHLrjzK2X1ezoPC6cr",
+  "stability": 0.3,
+  "style": 0.4,
+  "tempo": 1.0,
+  "hole": 0.15
+ },
+ "doctor": {
+  "name": "George",
+  "provider": "elevenlabs_v4",
+  "model_id": "eleven_v4",
+  "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+  "stability": 0.3,
+  "style": 0.4,
+  "tempo": 1.1,
+  "hole": 0.15
+ },
+ "busdriver": {
+  "name": "Eric",
+  "provider": "elevenlabs_v4",
+  "model_id": "eleven_v4",
+  "voice_id": "cjVigY5qzO86Huf0OWal",
+  "stability": 0.3,
+  "style": 0.4,
+  "tempo": 1.08,
+  "hole": 0.15
+ },
+ "rob": {
+  "name": "Chris",
+  "provider": "elevenlabs_v4",
+  "model_id": "eleven_v4",
+  "voice_id": "iP95p4xoKVk53GoZ742B",
+  "stability": 0.3,
+  "style": 0.4,
+  "tempo": 1.08,
+  "hole": 0.15
+ },
+ "magnus": {
+  "name": "Brian",
+  "provider": "elevenlabs_v4",
+  "model_id": "eleven_v4",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "stability": 0.3,
+  "style": 0.5,
+  "tempo": 1.0,
+  "hole": 0.15
+ }
+}

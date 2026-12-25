@@ -1,0 +1,51 @@
+[
+[
+"a1",
+"[warm] Ten years ago, you're five. And Grandma Bee lives in a chair.",
+0.3
+],
+[
+"a2",
+"[curious] Not near a chair. In it! She eats there. She sleeps there. [deadpan] She waves at Christmas from there.",
+0.12
+],
+[
+"a3",
+"[serious] Then the doctor comes. He whispers it in the corner, because he thinks children can't hear.",
+0.3
+],
+[
+"c1",
+"[serious] Her legs are giving up. By spring, she won't stand up again.",
+0.25,
+"doctor"
+],
+[
+"k1",
+"[curious] So, she needs bigger legs?",
+0.55,
+"kid"
+],
+[
+"c2",
+"[amused] Well, yes. But she'd have to exercise. [serious] And your grandma hates exercise.",
+0.2,
+"doctor"
+],
+[
+"a4",
+"[amused] That's true. She went to a yoga class once. [deadpan] She left so fast, it was the best exercise she ever had.",
+0.25
+],
+[
+"a5",
+"[mischievous] So that night, you take a crayon, and you make a plan. There's only one rule.",
+0.3
+],
+[
+"k2",
+"[whispers] Grandma must never know.",
+0.3,
+"kid"
+]
+]

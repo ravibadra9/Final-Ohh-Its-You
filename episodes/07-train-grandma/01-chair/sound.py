@@ -1,0 +1,6 @@
+clang(sh('in it')+.25,.05,1200);clang(sh('in it')+.75,.05,1150)
+snore(sh('she sleeps there')+.05,.10)
+for i in range(4):put(fx,bell(1500+120*(i%2),.25),sh('christmas')+.05+i*.16,.05)
+pop(sh('you think')+.35,.10,520);birds(sh('the yoga class')+.05,.03)
+a=sh('she left');steps(a,9,.13,.09);whoosh(a+.1,.9,350,1300,.13)
+write(sh('a crayon')+.1,sh('the plan')-.05,.13);cloth(sh('the plan')+.02,.12);note(sh('she must never know')+.05,52,.10,1.6)

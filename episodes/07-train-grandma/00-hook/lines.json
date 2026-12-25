@@ -1,0 +1,63 @@
+[
+[
+"n1",
+"[excited] What if you secretly trained your grandma for ten years, and she had no idea?",
+0.15
+],
+[
+"g1",
+"[sweet] Is this yours, love?",
+0.3,
+"grandma"
+],
+[
+"d1",
+"[terrified] That's... that's my bus!",
+0.15,
+"busdriver"
+],
+[
+"n2",
+"[deadpan] That is your grandma. She's eighty-two. She dropped a penny under there.",
+0.2
+],
+[
+"g2",
+"[happy] Found it!",
+0.25,
+"grandma"
+],
+[
+"g3",
+"[casual] They make these so light nowadays.",
+0.75,
+"grandma"
+],
+[
+"n3",
+"[amused] Grandma thinks it's the bus. The whole street thinks it's a miracle. [whispers] Only one person knows what really happened.",
+0.3
+],
+[
+"y1",
+"[whispers] Oh no. It worked.",
+0.25,
+"you"
+],
+[
+"n4",
+"[excited] It started with a spoon! Then a TV remote. [deadpan] And then a dog, who isn't really a dog.",
+0.3
+],
+[
+"g4",
+"[loving] Who's a good boy?",
+0.35,
+"grandma"
+],
+[
+"n5",
+"[mysterious] In ten years, you've told her four hundred little lies. You wrote them all down. [whispers] And on Sunday, she finds the list.",
+0.9
+]
+]

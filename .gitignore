@@ -19,3 +19,4 @@ episodes/*/thumbnail-ctr/base/
 frames.key
 .venv/
 *.echo
+*.kid

@@ -1,0 +1,88 @@
+[
+[
+"b1",
+"[excited] Monday! You move the TV remote. One step away from her chair.",
+0.25
+],
+[
+"g1",
+"[annoyed] Who put my remote over there?",
+0.3,
+"grandma"
+],
+[
+"b2",
+"[curious] She gets up. She sits down. [whispers] That's one.",
+0.25
+],
+[
+"b3",
+"[excited] Tuesday, it's two steps. Friday, it's in the kitchen. [deadpan] By Christmas, it's in the neighbour's garden.",
+0.35
+],
+[
+"g2",
+"[annoyed] This family is so messy!",
+0.3,
+"grandma"
+],
+[
+"b4",
+"[mischievous] Next, her soup spoon. Every month, she gets a new one. It looks the same. [whispers] It isn't the same.",
+0.35
+],
+[
+"b5",
+"[deadpan] This one used to be a railway.",
+0.45
+],
+[
+"b6",
+"[warm] And for her birthday, you give her a puppy. His name is Biscuit.",
+0.45
+],
+[
+"g3",
+"[loving] Oh, he's as light as a feather!",
+0.25,
+"grandma"
+],
+[
+"b7",
+"[mischievous] Of course he is. So every year, while she's asleep, you swap him, [whispers] for a slightly bigger Biscuit.",
+0.25
+],
+[
+"b8",
+"[excited] Year three, he's a Labrador! Year six, he's a sheep. [deadpan] You've also hidden her glasses.",
+0.35
+],
+[
+"g4",
+"[loving] Somebody needs a haircut.",
+0.3,
+"grandma"
+],
+[
+"b9",
+"[curious] And on lazy days, you ring her doorbell, and you run. It's that red button.",
+0.45
+],
+[
+"y1",
+"[whispers] Go on. Press it. She'll get up to see who it is.",
+0.25,
+"you"
+],
+[
+"g5",
+"[curious] Hello? Who is it?",
+0.95,
+"grandma"
+],
+[
+"b10",
+"[proud] That was one squat. [deadpan] Her legs say thank you.",
+0.3
+]
+]

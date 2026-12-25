@@ -1,0 +1,72 @@
+[
+[
+"e1",
+"[excited] One remote, one spoon, one Biscuit, every single day, for ten years!",
+0.25
+],
+[
+"e2",
+"[deadpan] And then one Tuesday, you're fifteen, and Grandma closes the fridge.",
+0.2
+],
+[
+"g1",
+"[surprised] Oh! [casual] They don't make them like they used to.",
+1.1,
+"grandma"
+],
+[
+"e3",
+"[nervous] That's when you start to worry. First, it's the jam jar. Then, it's the front door. [deadpan] Then, it's Uncle Rob's hand.",
+0.3
+],
+[
+"r1",
+"[in pain] Nice to see you too, Bee!",
+0.2,
+"rob"
+],
+[
+"e4",
+"[serious] So you decide to stop. No more spoons. No more Biscuits. [nervous] And that's the day she drops a penny under a bus.",
+0.35
+],
+[
+"e5",
+"[whispers] And somebody films it.",
+0.35
+],
+[
+"e6",
+"[excited] By dinner, forty million people have seen your grandma! [serious] And at six o'clock, somebody knocks. [deadpan] The door falls off.",
+0.3
+],
+[
+"m1",
+"[menacing] I am Magnus. The strongest man in the world. Which one of you is Bee?",
+0.7,
+"magnus"
+],
+[
+"g2",
+"[sweet] That's me, love. Would you like some soup?",
+0.4,
+"grandma"
+],
+[
+"e7",
+"[whispers] He sits down. He picks up his spoon. [nervous] He tries to pick up his spoon.",
+0.35
+],
+[
+"m2",
+"[strained] Who on earth... made this spoon?",
+0.6,
+"magnus"
+],
+[
+"e8",
+"[whispers] And Grandma turns around, very slowly, and looks at you.",
+0.7
+]
+]
