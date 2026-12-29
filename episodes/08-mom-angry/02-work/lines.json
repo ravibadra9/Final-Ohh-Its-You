@@ -1,0 +1,116 @@
+[
+[
+"b1",
+"[excited] Wednesday, you open for business! You put the empty milk back in the fridge.",
+0.25
+],
+[
+"m1",
+"[shouting] Who puts back an empty milk?",
+0.25,
+"mom"
+],
+[
+"b2",
+"[happy] Ding!",
+0.35
+],
+[
+"b3",
+"[excited] You say you're not hungry. And then you eat from her plate.",
+0.25
+],
+[
+"m2",
+"[shouting] I asked you! I asked you twice!",
+0.25,
+"mom"
+],
+[
+"b4",
+"[happy] Ding, ding! She said it twice. [excited] In the supermarket, she says you can have one thing. You choose the trolley.",
+0.4
+],
+[
+"m3",
+"[shouting] Put it back! All of it!",
+0.35,
+"mom"
+],
+[
+"b5",
+"[mischievous] And at nine in the evening, you say the six most expensive words in the world.",
+0.4
+],
+[
+"y1",
+"[casual] I need a costume for tomorrow.",
+0.3,
+"you"
+],
+[
+"m4",
+"[shouting] Tomorrow? And you tell me now?",
+0.7,
+"mom"
+],
+[
+"b6",
+"[amazed] Seven thousand dollars! [deadpan] She was still going at midnight.",
+0.45
+],
+[
+"b9",
+"[excited] Thursday, you cut your own hair. [deadpan] You haven't got any hair. She's angry anyway.",
+0.4
+],
+[
+"m6",
+"[shouting] Whose hair is this?",
+0.35,
+"mom"
+],
+[
+"b10",
+"[nervous] That's a good question, actually.",
+0.35
+],
+[
+"b11",
+"[excited] Friday, there's a letter from school! It says you slept through maths, and you snored in tune.",
+0.4
+],
+[
+"m7",
+"[shouting] In tune? You don't even practise the piano!",
+0.35,
+"mom"
+],
+[
+"b12",
+"[deadpan] That one was an accident. [mischievous] You keep the thousand anyway.",
+0.45
+],
+[
+"b7",
+"[mischievous] But there's one sound she hates more than anything. The vacuum cleaner, at six in the morning. It starts with that red button.",
+0.4
+],
+[
+"y2",
+"[whispers] Go on. Press it.",
+0.25,
+"you"
+],
+[
+"m5",
+"[shouting] Who is vacuuming at six in the morning?",
+1.1,
+"mom"
+],
+[
+"b8",
+"[amused] Thank you. We'll split it.",
+0.45
+]
+]

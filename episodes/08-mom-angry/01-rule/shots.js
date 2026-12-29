@@ -1,0 +1,57 @@
+import kit from './kit.js';
+export default c=>{const K=kit(c);const {THREE,V,clamp,lerp,ss,eo,back,mesh,toon,at,box,cyl,ball,tube,C,ST,S,T,L,D,W,sc,face,put,seat,reach,prop,carry,grip,A,sit,run,step,on,two,cm,shot,done,blink,SKY,P,headPos,handPos,post,fin,setMB,motes,cam,look,pic,glow,G,arc,HS,X,W3,town,pupils,busUp,bumper,inChair,overlay,specs,M,bills,crownOn,scrAt,tears}=K;
+const {you,grandma,kid}=C;const SH={open:1.25,bh:1,white:1,mouth:'open',mo:.45,mw:.4},SM={mouth:'smile',bh:.3};
+const gr=(x,z,r,o,y=0)=>{put(grandma,x,y,z,r,o);return grandma};const hero=(x,z,r,o,y=0)=>put(you,x,y,z,r,o);const boy=(x,z,r,o,y=0)=>put(kid,x,y,z,r,o);
+const cowLap=(t,o={})=>{const q=P.cow,r=-.35;q.visible=true;q.position.set(X.home+2.05+Math.sin(r)*.42,.24,-1.55+Math.cos(r)*.42);q.rotation.set(0,r-Math.PI/2+.12,0);q.scale.setScalar(.60);q.go(t,1);q.head.rotation.y+=.75;ST.home.table.visible=false;return q};
+const onHead=p=>{for(const i of[0,1]){const s=i?-1:1;p.arm(i,s*.385,1.20,.13,0,-s*.7,s*.25,.15)}};
+const inBus=(p,a,lx,ly,lz,r,f)=>{const S_=Math.sin(a),C_=Math.cos(a),b=P.bus.position;put(p,b.x-X.street+lx*C_+ly*S_,b.y-lx*S_+ly*C_,b.z+lz,r,f);return p};
+const hold=(t,a,o,k=0)=>{busUp(a);const[bx,by]=bumper(a);gr(bx-.20,1.38,.55,o);grandma.arm(1,-.29,.60,.10,0,.9,0,.4);reach(grandma,0,bx+.06,by-.07,1.10,{c:.0,rx:-1.4});return[bx,by]};
+const noCh=()=>{ST.kitchen.chairs.forEach(q=>q.visible=false);ST.kitchen.pend.visible=ST.kitchen.lamp.visible=false};
+const holeOn=()=>{noCh();ST.kitchen.fridge.visible=false;P.hole.visible=true;P.hole.position.set(X.kitchen+1.62,.0,-2.84)};
+const tableUp=(o)=>{ST.kitchen.pend.visible=ST.kitchen.lamp.visible=false;const m=C.magnus;put(m,-.15,-.10,-.75,.0,o);sit(m,{z:.34,dy:.06});prop(P.bowl2,-.18,.77,.42,0,0,0,1.05);return m};
+const door=(k)=>{ST.home.door.visible=false;const q=P.fdoor;q.visible=true;q.position.set(X.home-2.9,.03,-2.98);q.rotation.set(Math.PI/2*k,0,0);return q};
+const loose=()=>{ST.home.table.visible=false};
+const magnus=()=>C.magnus;const mg=(x,z,r,o,y=0)=>put(C.magnus,x,y,z,r,o);
+// under the tower: d = how far from its foot, everybody at their own height
+const TW=(th,who={})=>{const g=ST.arena;g.lean(th);const y=d=>g.under(th,d),X0=-7.5,Z=-2.66;if(who.m){const m=C.magnus,d=6.2,h=y(d);put(m,X0+d,-(who.kneel||0),Z,who.mr??.15,who.m);reach(m,0,X0+d+.42,h-.10,Z+.10,{c:.0,rx:-1.4});reach(m,1,X0+d-.42,y(d-.42)-.10,Z+.10,{c:.0,rx:-1.4});if(who.kneel)for(const i of[0,1])m.foot(i,(i?-1:1)*.16,who.kneel/m.k,.20)}if(who.y){const p=you,d=4.75;put(p,X0+d,-(who.dip||0),Z+.05,who.yr??.12,who.y);reach(p,0,X0+d+.30,y(d+.30)-.08,Z+.12,{c:.0,rx:-1.4});reach(p,1,X0+d-.30,y(d-.30)-.08,Z+.12,{c:.0,rx:-1.4});if(who.dip)for(const i of[0,1])p.foot(i,(i?-1:1)*.13,who.dip/p.k,.06)}if(who.g){const p=grandma,d=3.75;put(p,X0+d,0,Z+.24,who.gr??.25,who.g);p.arm(1,-.20,.74,.34,0,1.3,0,.95);reach(p,0,X0+d+.22,Math.min(y(d+.22)-.06,1.32),Z-.04,{c:.0,rx:-1.4});const q=P.sp2;q.visible=true;q.position.copy(handPos(p,1));q.position.y+=.10;q.position.x-=.06;q.position.z+=.05;q.rotation.set(-1.05,0,0);q.rotateZ(0);q.rotation.z=.75;q.scale.setScalar(1.55)}};
+const frontRow=(t,n=9,k=1)=>town(n,i=>[-4.6+i*.95,.0,-5.6,0],t*2*k);
+// ---- episode 08
+const {mom,old}=C;const usher=()=>{};
+const MAD={open:1.1,lid:.06,ba:1.1,mouth:'frown',ms:2.0},SAD={lid:.34,ba:-.7,mouth:'flat'};
+const ma=(x,z,r,o,y=0)=>put(mom,x,y,z,r,o);const da=(x,z,r,o,y=0)=>put(C.dad,x,y,z,r,o);
+const rage=(t,p=mom,k=.6)=>{A.up(p,k,t);p.g.position.y+=.022*Math.abs(Math.sin(t*23));p.head.rotation.z+=.04*Math.sin(t*37);if(p===mom&&p.f.mouth==='frown'){p.f.mouth='open';p.f.mw=1;p.f.mo=.28+.42*Math.abs(Math.sin(t*11)*Math.cos(t*4.3))}};
+const hips=p=>{A.hip(p,0);A.hip(p,1)};
+const mouthOf=(p,set)=>{const h=headPos(p);const f=p.g.rotation.y;return[h.x-X[set]+.40*p.k*Math.sin(f),h.y-.12*p.k,h.z+.40*p.k*Math.cos(f)]};
+const mobile=(p,i,k,o={})=>{const m=P.mob;m.show(k);m.visible=true;m.position.copy(handPos(p,i));m.position.y+=(o.y??.10)*p.k;m.position.z+=.03;m.rotation.set(o.rx??-.16,p.g.rotation.y+(o.ry??0)*.3,o.rz||0);m.scale.setScalar(p.k*(o.s||1));return m};
+const inHand=(o,p,i,dy=0,rx=0,ry=0,rz=0,s=1)=>{o.visible=true;o.position.copy(handPos(p,i));o.position.y+=dy;o.rotation.set(rx,ry,rz);o.scale.setScalar(s);return o};
+const inBoth=(o,p,dy=0,dz=0,rx=0,ry=0,s=1)=>{o.visible=true;o.position.copy(handPos(p,0)).lerp(handPos(p,1),.5);o.position.y+=dy;o.position.z+=dz;o.rotation.set(rx,ry,0);o.scale.setScalar(s);return o};
+const stairShoes=(i=2,r=.5)=>{const q=ST.hall.stair(i);prop(P.shoes,q[0],q[1]+.03,q[2]+.22,0,r,0,1.25)};
+const kit0=()=>{ST.kitchen.pend.visible=ST.kitchen.lamp.visible=false};const kitF=()=>{kit0();ST.kitchen.chairs[0].visible=ST.kitchen.chairs[1].visible=false};
+const cardOn=()=>{prop(P.card7,1.72,1.64,-2.115,0,0,-.05,.95);ST.kitchen.note.visible=false};
+// the old man on the bench across the street, looking at the house
+const BX=-6.2;const oldMan=(f={},o={})=>{prop(P.bench,BX,.10,4.0,0,Math.PI,0);const h=.10+.44-.49*old.k+.07;put(old,BX+(o.dx||0),h,3.96,Math.PI+(o.r||0),{lid:.3,mouth:'flat',...f});sit(old,{z:.36,dy:-(h-.10)/old.k});if(!o.free)A.lap(old);const g=P.pigeon;g.visible=true;g.position.set(X.street+BX,.10,2.9);g.children.forEach((b,i)=>{b.position.set(-1.1+i*.55,0,.35*Math.sin(i*2.3));b.rotation.y=i*1.9;b.rotation.x=.35*Math.max(0,Math.sin((o.t||0)*3+i*2))});return old};
+// from behind him: the house shouts
+const house=(t,u,k=1)=>{const s=.02*k*Math.sin(t*46);cm(BX+1.75+s,2.15+s,7.9-.4*u,-6.6+s,2.15,-6,44)};
+const youB=(r,f,free)=>{const h=.10+.44-.49*you.k+.07;put(you,BX-.95,h,3.96,Math.PI+r,f);sit(you,{z:.36,dy:-(h-.10)/you.k});if(!free)A.lap(you);return you};
+M.ev=[[.3,4,0],[T('a2',.18),1004],[T('a4',.04),2004]];
+shot(0,'four dollars','hall',(t,u)=>{hero(lerp(-2.6,-1.55,ss(0,.8,u)),.3,.7,{lid:.32,mouth:'flat'});step(you,t,6,.12);P.bag.visible=true;P.bag.position.copy(you.g.position).add(V(-.12,.62,-.30));P.bag.rotation.set(0,.6,0);cm(-1.2,1.5,3.6-.2*u,-1.5,1.15,-.2,41)},{ap:.004});
+shot(T('a1',.55),'your shoes','hall',(t,u,d)=>{const q=ST.hall.stair(2),k=ss(.0,.45,u);hero(q[0]-.75,-.95,Math.PI-.6,{lid:.35,mouth:'flat'});if(k<1){you.arm(0,.10,.70,.42,0,-.8,0,.6);inHand(P.shoes,you,0,-.06,0,.5,0,1.2)}else stairShoes();cm(.75,1.35,1.9-.2*u,.0,.85,-1.4,41)},{ap:.004});
+shot(T('m1')-.40,'she trips','hall',(t,u,d)=>{stairShoes();const q=ST.hall.stair(3);ma(q[0]-.05,q[2]+.1,-.35,{...MAD},q[1]+.03);const w=Math.exp(-d*1.4);mom.g.rotation.z=.28*Math.sin(t*13)*w;A.out(mom,1,t);if(d>.75)rage(t);bills(d-1.0,mouthOf(mom,'hall'),[-1.2,.9,1.0],20,{v:1.1,gap:.03});cm(.1,1.75,2.0-.2*u,.35,1.75,-1.8,44)},{ap:.004});
+shot(T('a2')-.10,'your phone','hall',(t,u)=>{hero(-1.6,.3,.25,{open:1.15,lid:.05,ly:.5,bh:.7,mouth:'tiny'});you.arm(0,.27,.80,.34,0,-.8,0,.6);A.hang(you,1);mobile(you,0,'pay',{ry:.45});on(you,{w:.25,d:1.9,push:.2,y:-.12},u)},{ap:.010});
+shot(T('a2',.44),'from nobody','hall',(t,u)=>{const m=P.mob;prop(m,-1.6,1.3,.5,-.05,.06*Math.sin(t),0,1.5);m.show(u>.45?'note':'pay');cm(-1.6,1.32,1.75-.15*u,-1.6,1.30,.5,29);M.px=9},{ap:.012});
+shot(T('a2',.80),'again, please','street',(t,u)=>{M.px=undefined;oldMan({},{t});cm(BX+1.5-.3*u,1.85,7.4-.3*u,-6.7,1.9,-6,42)},{S:12,ap:.003});
+shot(T('a3')-.10,'your jacket','hall',(t,u,d)=>{const f=clamp((d-.7)/.35);hero(-1.75,.15,.35,{lid:.28,lx:.3,...SM});if(f<=0){you.arm(0,.34,.90,.20,0,0,0,.7);inHand(P.jacket,you,0,-.16,.2,0,1.3,.9)}else{you.arm(0,.38,.86,.16,-1,0,0,.1);prop(P.jacket,lerp(-1.35,-1.05,f),lerp(.85,.02,f*f),.45,0,.4,lerp(1.2,0,f),1.1)}cm(-1.1,1.35,3.1-.2*u,-1.3,.95,.2,40)},{ap:.004});
+shot(T('m2')-.12,'we have a hook','hall',(t,u,d)=>{prop(P.jacket,-1.75,.02,.55,0,.4,0,1.1);ma(-.55,-.75,-.35,{...MAD});rage(t,mom,.3);mom.arm(1,-.42,1.22,-.05,0,0,0,.95,.9);bills(d-.7,mouthOf(mom,'hall'),[-1.7,.9,1.3],18,{v:1.3,gap:.03});cm(-.95,1.45,2.3-.2*u,-.85,1.35,-.8,40)},{ap:.005});
+shot(T('a4')-.10,'does it work with dad','kitchen',(t,u)=>{kitF();da(.75,-1.35,2.6,{lid:.2});hero(-.75,-.75,.75,{lid:.3,lx:.5,br:.7,mouth:'smile'});you.arm(0,.10,.86,.36,0,-1,0,.5);you.arm(1,-.05,.96,.36,0,1,0,.7);const c7=P.cheese;inHand(c7,you,1,.05,0,.4,0,1);cm(-.35,1.45,2.3-.2*u,-.05,1.2,-.9,41)},{ap:.005});
+shot(T('d1')-.12,'who ate my cheese','kitchen',(t,u)=>{kitF();da(1.05,-1.55,.05,{...MAD});rage(t,C.dad,.5);on(C.dad,{w:.02,d:2.3,push:.25,y:-.10},u)},{ap:.008});
+shot(T('a5')-.45,'dads free','kitchen',(t,u)=>{kitF();da(1.25,-1.45,-.5,{lid:.2,ba:.4,mouth:'frown'});hips(C.dad);hero(-.55,-.45,.15,{lid:.42,ly:.5,mouth:'flat'});you.arm(0,.27,.80,.34,0,-.8,0,.6);mobile(you,0,'none',{ry:.4});cm(-.15,1.4,2.3-.2*u,.1,1.18,-.7,39)},{ap:.006});
+shot(T('a6')-.10,'can she pretend','kitchen',(t,u)=>{kitF();cardOn();hero(-.85,-.55,.65,{open:1.05,lid:.1,lx:.4,bh:.4,mouth:'smile'});you.arm(0,.14,.82,.36,0,-.9,0,.4);you.arm(1,-.14,.82,.36,0,.9,0,.4);ma(.75,-.7,-.55,{lid:.2,lx:-.3,br:.7,mouth:'flat'});hips(mom);cm(-.1,1.45,2.7-.2*u,-.05,1.2,-.6,40)},{ap:.005});
+shot(T('m3')-.12,'grr','kitchen',(t,u)=>{kitF();ma(.75,-.7,-.05,{lid:.42,lx:0,ba:.3,mouth:'flat'});mom.arm(0,.32,.98,.24,-.2,0,0,.55);mom.arm(1,-.32,.98,.24,-.2,0,0,.55);on(mom,{w:0,d:2.0,push:.2,y:-.08},u)},{ap:.010});
+shot(T('a7')-.50,'it has to be real','kitchen',(t,u)=>{kitF();hero(-.55,-.45,.10,{lid:lerp(.42,.25,ss(.5,.7,u)),ly:.5*(1-ss(.5,.7,u)),bh:.5*ss(.5,.7,u),mouth:u>.6?'smile':'flat'});you.arm(0,.27,.80,.34,0,-.8,0,.6);mobile(you,0,'none',{ry:.4});on(you,{w:.1,d:2.0,push:.35,y:-.10},u)},{ap:.010});
+shot(T('a8')-.10,'you feel a bit bad','kitchen',(t,u)=>{kitF();cardOn();hero(.55,-1.25,1.9,{lid:.3,lx:.2,ly:-.3,ba:-.5,mouth:'flat'});cm(.15+.2*u,1.55,.6,1.35,1.42,-2.2,38)},{ap:.006});
+shot(T('a8',.30),'the postcard','kitchen',(t,u)=>{cardOn();cm(1.72,1.64,-1.10-.12*u,1.72,1.64,-2.1,32)},{ap:.012});
+shot(T('a8',.56),'her whole life','kitchen',(t,u)=>{kitF();ma(.95,-1.30,1.95,{open:1.05,lid:.14,ly:-.1,ba:-.3,mouth:'smile'});mom.arm(1,-.12,.80,.34,0,.9,0,.6);mom.arm(0,.12,.76,.34,0,-.9,0,.6);inBoth(P.bmug,mom,.02,.05,0,1.95,1);cm(2.75-.1*u,1.55,-1.15,.95,1.38,-1.32,37)},{ap:.008});
+shot(T('a8',.86),'soon','kitchen',(t,u)=>{kitF();cardOn();ma(1.0,-1.5,.35,{open:.02,ba:-.3,mouth:'smile'});on(mom,{w:.3,d:1.9,push:.2,y:-.06},u)},{ap:.012});
+shot(T('a9')-.10,'then the sea','bed',(t,u)=>{hero(-.5,.35,.1,{lid:.2,lx:.4*Math.sin(t*2),bh:.4,...SM});you.arm(0,.16,.90,.36,0,-.8,0,.6);you.arm(1,-.16,.90,.36,0,.8,0,.6);inBoth(P.card7,you,.10,.04,-.1,.05,.95);on(you,{w:.12,d:2.3,push:.25,y:-.12},u)},{ap:.008});
+shot(T('a9',.60),'a present','bed',(t,u)=>{hero(-.5,.35,.0,{lid:.38,br:.8,mouth:'smile'});A.shrug(you,ss(.3,.5,u));on(you,{w:0,d:1.85,push:.3,y:-.05},u)},{ap:.014});
+return done()};

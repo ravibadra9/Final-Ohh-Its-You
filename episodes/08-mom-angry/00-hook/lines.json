@@ -1,0 +1,45 @@
+[
+[
+"n1",
+"[excited] What if you got a thousand dollars every time your mom got angry?",
+0.15
+],
+[
+"m1",
+"[shouting] Shoes! On the stairs! Again!",
+0.2,
+"mom"
+],
+[
+"n2",
+"[amused] That's your mom. [happy] And that's a thousand dollars.",
+0.55
+],
+[
+"m2",
+"[shouting] How many times have I told you?",
+0.3,
+"mom"
+],
+[
+"y1",
+"[sweet] Could you tell me again?",
+0.35,
+"you"
+],
+[
+"n3",
+"[excited] Two thousand! You leave the milk out. Three thousand! You put a wet towel on her bed. Four thousand!",
+0.6
+],
+[
+"n4",
+"[mischievous] You draw a moustache on her wedding photo. [deadpan] That one's worth five. She keeps starting again.",
+0.25
+],
+[
+"n5",
+"[excited] In thirty days, you'll have a million dollars. [mysterious] And on day thirty-one, you'll find out who's paying. [whispers] And you'll give back every cent.",
+0.35
+]
+]

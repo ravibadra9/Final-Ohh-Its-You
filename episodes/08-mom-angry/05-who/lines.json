@@ -1,0 +1,38 @@
+[
+[
+"f1",
+"[mysterious] That night, your phone goes ding. But it isn't money. It's only a note. [whispers] Why did it stop? Is she all right?",
+0.62
+],
+[
+"f2",
+"[nervous] You've never called the number. You call it now.",
+0.67
+],
+[
+"f3",
+"[whispers] And you hear it ring. [scared] Outside.",
+1.42
+],
+[
+"f4",
+"[curious] There's an old man on the bench across the street. [mysterious] He's been there every day. When she shouted about the shoes. When you came home with the cow.",
+0.72
+],
+[
+"f5",
+"[whispers] He's got an orange scarf. And on his cheek, there's a bandage.",
+0.72
+],
+[
+"f6",
+"[whispers] The same cheek.",
+0.92
+],
+[
+"o1",
+"[warm] You leave your shoes on the stairs until you're thirty, you know.",
+1.02,
+"old"
+]
+]

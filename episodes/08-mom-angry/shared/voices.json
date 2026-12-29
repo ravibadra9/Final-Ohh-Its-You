@@ -1,0 +1,22 @@
+{
+ "old": {
+  "name": "Bill",
+  "provider": "elevenlabs_v4",
+  "model_id": "eleven_v4",
+  "voice_id": "pqHfZKP75CvOlQylNhV4",
+  "stability": 0.3,
+  "style": 0.4,
+  "tempo": 1.04,
+  "hole": 0.15
+ },
+ "dad": {
+  "name": "Brian",
+  "provider": "elevenlabs_v4",
+  "model_id": "eleven_v4",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "stability": 0.3,
+  "style": 0.45,
+  "tempo": 1.1,
+  "hole": 0.15
+ }
+}

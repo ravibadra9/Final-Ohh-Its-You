@@ -22,3 +22,8 @@ frames.key
 *.kid
 episodes/*/thumb-scenes/out*.jpg
 episodes/*/thumb-scenes/sheet.jpg
+bed.wav
+episodes/*/lang/*/raw/
+episodes/*/lang/*/audio.wav
+episodes/*/lang/voice-test/
+episodes/*/lang/bed.wav

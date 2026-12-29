@@ -1,0 +1,71 @@
+[
+[
+"a1",
+"[warm] It starts on a Tuesday. You've got four dollars, and you leave your shoes on the stairs.",
+0.3
+],
+[
+"m1",
+"[shouting] Shoes! Do you want me to break my neck?",
+0.4,
+"mom"
+],
+[
+"a2",
+"[surprised] And your phone goes, ding. One thousand dollars! From, [curious] nobody. There's only a note. [whispers] Again, please.",
+0.55
+],
+[
+"a3",
+"[excited] So you try it again. You drop your jacket on the floor.",
+0.3
+],
+[
+"m2",
+"[shouting] We have a hook! It's right there!",
+0.25,
+"mom"
+],
+[
+"a4",
+"[happy] Ding! [curious] Now, does it work with Dad?",
+0.4
+],
+[
+"d1",
+"[angry] Who ate my cheese?",
+0.25,
+"dad"
+],
+[
+"a5",
+"[deadpan] Nothing. Dad's free.",
+0.7
+],
+[
+"a6",
+"[curious] Can she just pretend?",
+0.3
+],
+[
+"m3",
+"[bored] Grr. I am so angry.",
+0.25,
+"mom"
+],
+[
+"a7",
+"[deadpan] Nothing. It has to be your mom. And it has to be real.",
+0.6
+],
+[
+"a8",
+"[warm] You feel a bit bad. But on the fridge, there's a postcard of the sea. She's wanted to go there her whole life. She always says, soon.",
+0.4
+],
+[
+"a9",
+"[mischievous] So you'll make her a little bit angry, and then you'll take her to the sea. It's not mean. [deadpan] It's a present, with some shouting in it.",
+0.3
+]
+]

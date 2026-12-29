@@ -1,0 +1,6 @@
+steps(sh('your mom')+.1,4,.4,.06);creak(sh('shoes on the stairs')+.05,.3,.08,190)
+put(fx,thump(.3,120),sh('mom shouts')+.02,.35);put(fx,thump(.35,95),sh('thats your mom')+.03,.4)
+under(sh('the wedding photo')+.1,.18);rustle(sh('two thousand')+.1);rustle(sh('a million dollars')+.1)
+note(sh('whos paying')+.05,50,.12,2.2)
+for i in range(5):till(T('n5',.05+.055*i),.09,i)
+whoosh(sh('every cent')+.1,.8,1400,400,.12);till(T('m1',.45));till(T('m2',.55));till(T('n3',.44));till(T('n3',.95));till(T('n4',.72));till(T('n4',.80),.12);till(T('n4',.88),.12)

@@ -76,6 +76,9 @@ def voice(a):
     if os.path.exists(own):V['voices'].update(rd(own))
     os.makedirs(P(p,'voice'),exist_ok=True);os.makedirs(P(p,'scratch'),exist_ok=True);k=None if a.scratch else getkey()
     if not a.scratch and not k:print('No voice key on this PC. Using the robot voice for now. To fix: python studio.py key')
+    import threading;gate=threading.Lock();last=[0.]
+    def pace():  # the service takes 10 requests a minute (29 Dec 2026): record one part at a time, never several at once
+        with gate:w=last[0]+6.4-time.time();w>0 and time.sleep(w);last[0]=time.time()
     def one(l):
         who=l[3] if len(l)>3 else 'narrator';v=V['voices'].get(who);out=P(p,'voice',l[0]+'.wav')
         if any(os.path.exists(x) and os.path.getsize(x)>3000 for x in(out,P(p,'voice','raw',l[0]+'.wav'))):return l[0],'have it'  # for a new take delete the line in voice/ and in voice/raw/
@@ -83,9 +86,11 @@ def voice(a):
         if k and v:
             import requests
             slow=v['provider'].endswith('v4')
-            for i in range(9 if slow else 5):
+            for i in range(14 if slow else 8):
                 try:
+                    pace()
                     r=requests.post(V['base']+'/api/tts',headers={'x-api-key':k},json=dict(provider=v['provider'],voice_id=v['voice_id'],model_id=v['model_id'],text=l[1] if slow else re.sub(r'\[[^\]]*\]\s*','',l[1]),speed=v.get('speed',1.0),stability=v.get('stability',.5),similarity_boost=.75,style=v.get('style',0.0),speaker_boost=True),timeout=110)  # only v4 acts out [excited]; v3 reads the word aloud, so it never gets it
+                    if r.status_code==429:why='rate limit';time.sleep(8);continue
                     if r.status_code in(401,403):return l[0],'KEY REFUSED'
                     u=r.json().get('audio_url') if r.ok else None
                     if u and u.startswith('https://'):

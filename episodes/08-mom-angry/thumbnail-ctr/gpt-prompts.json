@@ -1,0 +1,51 @@
+{
+ "common": "CHARACTERS: The attached pictures show the characters of my own animated series, keep their identity. The HERO: completely bald round white head with no hair at all, tan bandage on his cheek, ORANGE hoodie with white strings. MOM: white round face, red-brown hair in a high bun, GREEN cardigan, cream apron with a small pink pocket. Everybody fully dressed.\nART STYLE: premium glossy cartoon movie-poster quality, thick clean dark navy outlines, rich dramatic lighting, strong depth, big expressive eyes, very saturated colours, dynamic camera angle.\nRULES: funny and family-friendly. One huge idea, readable in one second at the size of a stamp, faces very big. 16:9. ABSOLUTELY NO TEXT, no letters, no numbers, no speech bubbles, no logo, no watermark. Keep the lowest quarter of the picture calm (floor, money, no faces), words are added there later. Original design, do not copy any other channel.",
+ "A": {
+  "refs": [
+   "base/twice.jpg",
+   "base/mom.jpg",
+   "base/you.jpg"
+  ],
+  "prompt": "Hilarious high-energy scene, extreme wide-angle, speed lines. On the left MOM is furious like a dragon, face huge, mouth gigantic and wide open, hair bun shaking, flames behind her. Instead of fire a roaring stream of green banknotes shoots out of her mouth across the whole picture. On the right the HERO, delighted, huge happy grin and sparkling eyes, catches the banknotes in a big open sack like a football goalkeeper. Yellow kitchen behind, plates and pans flying."
+ },
+ "B": {
+  "refs": [
+   "base/rage.jpg",
+   "base/you.jpg",
+   "base/pile.jpg"
+  ],
+  "prompt": "MOM as an erupting money volcano: her giant furious red face fills the middle of the picture, steam blasting out of her ears, and from the top of her head explodes a fountain of green banknotes and gold coins up to the sky. In front, big in the foreground on the right, the HERO sits relaxed on a mountain of cash in sunglasses, turning towards us with a cheeky smile and a finger to his lips. Red and orange light, lightning."
+ },
+ "D": {
+  "refs": [
+   "base/you.jpg",
+   "base/mom.jpg",
+   "base/pile.jpg"
+  ],
+  "prompt": "Extreme action: the HERO surfs down a staircase on a gigantic wave of green banknotes, arms wide, screaming with joy, one red sneaker flying towards the camera. Right behind him MOM chases him, enormous furious face, mouth wide open shouting, one finger pointing, her green cardigan flapping, sparks and speed lines."
+ },
+ "C": {
+  "refs": [
+   "base/mom.jpg",
+   "base/you.jpg",
+   "base/twice.jpg"
+  ],
+  "prompt": "MOM as a living cash machine: her gigantic angry face, mouth wide open shouting, fills the left two thirds, flames behind her head. The HERO, tiny and cheeky, stands on the kitchen table on the right with a big red push-button in front of him that he slams with his whole hand, grinning at the camera, while a tornado of green banknotes swirls around both of them. Bright yellow background, speed lines."
+ },
+ "E": {
+  "refs": [
+   "base/you.jpg",
+   "base/mom.jpg",
+   "base/pile.jpg"
+  ],
+  "prompt": "Funny contrast picture split by a jagged lightning bolt from top to bottom. LEFT half, cold blue grey light: the HERO sits sad and poor with empty turned-out trouser pockets, one small coin on the floor. RIGHT half, blazing gold light: the same HERO wears a golden crown and sunglasses on a throne of banknotes, laughing, while behind him MOM's enormous furious shouting face looms over the throne, steam from her ears."
+ },
+ "F": {
+  "refs": [
+   "base/mom.jpg",
+   "base/you.jpg",
+   "base/twice.jpg"
+  ],
+  "prompt": "The HERO in extreme close-up in the foreground, looking at us with a naughty grin and raised eyebrow, pushes a BLUE MUG with a yellow smiling sun off the edge of a table with one finger; the mug is tipping over in mid-air. Right behind him MOM, huge, dark red light, eyes wide in shock, hands on her cheeks, mouth wide open. Green banknotes already begin to rain from above. Freeze-frame suspense, dramatic light."
+ }
+}

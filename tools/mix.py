@@ -58,6 +58,9 @@ def room(b,w):
     for d,g in((.021,.35),(.037,.28),(.059,.2),(.083,.14),(.127,.08)):k=int(d*SR);o[0,k:]+=b[1,:-k]*g*w;o[1,k:]+=b[0,:-k]*g*w
     return o
 mu=room(mu,.7);fx=room(fx,.12);env=np.clip(np.convolve(np.abs(vo).max(0),np.ones(9600)/9600,'same')/.03,0,1);duck=1-.55*env
-mix=vo+fx*duck*.80+mu*duck*.95;rt_=np.array([sosfilt(butter(1,[120,1400],'band',fs=SR,output='sos'),R.normal(0,1,N)) for _ in(0,1)]);mix+=rt_/np.sqrt((rt_**2).mean())*.0012;k=int(.35*SR);mix[:,-k:]*=np.linspace(1,0,k);mix=np.tanh(mix*1.1)/1.1
+bed=fx*duck*.80+mu*duck*.95;mix=vo+fx*duck*.80+mu*duck*.95;rt_=np.array([sosfilt(butter(1,[120,1400],'band',fs=SR,output='sos'),R.normal(0,1,N)) for _ in(0,1)]);mix+=rt_/np.sqrt((rt_**2).mean())*.0012;k=int(.35*SR);mix[:,-k:]*=np.linspace(1,0,k);mix=np.tanh(mix*1.1)/1.1
 subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-af','loudnorm=I=-14.5:TP=-1.2:LRA=14','-ar','48000',f'{PART}/mix.wav'],input=mix.T.astype(np.float32).tobytes(),check=True)
 print('ok vo %.4f fx %.4f mu %.4f'%tuple(np.sqrt((b**2).mean()) for b in(vo,fx*.80,mu*.95)))
+# the same part without the voices, at the same level: tools/dub.py puts other languages on it
+q=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f'{PART}/mix.wav','-ac','2','-ar',str(SR),'-f','f32le','-'],capture_output=True).stdout,np.float32).reshape(-1,2).T;n_=min(q.shape[1],mix.shape[1]);g_=float((q[:,:n_]*mix[:,:n_]).sum()/(mix[:,:n_]**2).sum())
+subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-c:a','pcm_s16le',f'{PART}/bed.wav'],input=(bed*g_).T.astype(np.float32).tobytes(),check=True)

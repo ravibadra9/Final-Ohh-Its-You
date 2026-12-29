@@ -1,0 +1,122 @@
+# part/line | French | Spanish | Hindi.  ^ = the next acting direction of the English line stands here (the first one is always in front)
+00-hook/n1|Et si tu gagnais mille dollars chaque fois que ta mère se fâche ?|¿Y si ganaras mil dólares cada vez que tu mamá se enoja?|क्या हो अगर मम्मी के हर गुस्से पर तुम्हें एक हज़ार डॉलर मिलें?
+00-hook/m1|Les chaussures ! Dans l'escalier ! Encore !|¡Los zapatos! ¡En la escalera! ¡Otra vez!|जूते! सीढ़ियों पर! फिर से!
+00-hook/n2|Ça, c'est ta mère. ^Et ça, c'est mille dollars.|Esa es tu mamá. ^Y esos son mil dólares.|ये हैं तुम्हारी मम्मी। ^और ये रहे एक हज़ार डॉलर।
+00-hook/m2|Combien de fois je te l'ai dit ?|¿Cuántas veces te lo he dicho?|कितनी बार बोला है मैंने?
+00-hook/y1|Tu peux me le redire ?|¿Me lo dices otra vez?|एक बार फिर बोलोगी?
+00-hook/n3|Deux mille ! Tu laisses le lait dehors. Trois mille ! Ta serviette mouillée sur son lit. Quatre mille !|¡Dos mil! Dejas la leche afuera. ¡Tres mil! Pones una toalla mojada en su cama. ¡Cuatro mil!|दो हज़ार! दूध बाहर छोड़ दिया। तीन हज़ार! गीला तौलिया उनके बिस्तर पर। चार हज़ार!
+00-hook/n4|Tu dessines une moustache sur sa photo de mariage. ^Ça vaut cinq mille. Elle n'arrête pas de recommencer.|Le pintas un bigote a su foto de boda. ^Esa vale cinco mil. No para de volver a empezar.|उनकी शादी की फ़ोटो पर मूँछ बना दी। ^इसके पाँच हज़ार मिले। वो बार-बार शुरू हो जाती हैं।
+00-hook/n5|Dans trente jours, tu auras un million. ^Et le trente et unième, tu sauras qui paie. ^Et tu rendras tout.|En treinta días tendrás un millón. ^Y el día treinta y uno sabrás quién paga. ^Y lo devolverás todo.|तीस दिन में दस लाख डॉलर। ^और इकतीसवें दिन पता चलेगा कि पैसे भेज कौन रहा है। ^और तुम सब लौटा दोगे।
+01-rule/a1|Tout commence un mardi. Tu as quatre dollars, et tu laisses tes chaussures dans l'escalier.|Todo empieza un martes. Tienes cuatro dólares. Dejas los zapatos en la escalera.|मंगलवार। जेब में चार डॉलर, और जूते सीढ़ियों पर।
+01-rule/m1|Tes chaussures ! Tu veux que je me casse le cou ?|¡Los zapatos! ¿Quieres que me rompa el cuello?|जूते! मेरी गर्दन तुड़वाओगे क्या?
+01-rule/a2|Ton téléphone fait ding. Mille dollars ! De… ^personne. Juste un mot. ^Encore, s'il te plaît.|Tu teléfono suena. ¡Mil dólares! De… ^nadie. Una nota. ^Otra vez, por favor.|और फ़ोन बजा, टिंग। एक हज़ार डॉलर! ^किसने भेजे? बस एक पर्ची। ^एक बार और।
+01-rule/a3|Alors tu réessaies. Tu jettes ta veste par terre.|Así que pruebas otra vez. Tiras la chaqueta al suelo.|तो तुम फिर से आज़माते हो। जैकेट ज़मीन पर।
+01-rule/m2|On a un portemanteau ! Il est juste là !|¡Tenemos un perchero! ¡Está ahí mismo!|खूँटी किसलिए है?
+01-rule/a4|Ding ! ^Et avec ton père, ça marche ?|¡Din! ^¿Y funcionará con papá?|टिंग! ^और पापा पर?
+01-rule/d1|Qui a mangé mon fromage ?|¿Quién se comió mi queso?|मेरा चीज़ किसने खाया?
+01-rule/a5|Rien du tout.|Nada.|कुछ नहीं।
+01-rule/a6|Et si elle fait semblant ?|¿Y si solo finge?|और नाटक करें तो?
+01-rule/m3|Grr. Je suis très fâchée.|Grr. Estoy muy enojada.|गर्र। मुझे बहुत गुस्सा आ रहा है।
+01-rule/a7|Rien. Il faut que ce soit ta mère. Et il faut que ce soit vrai.|Nada. Tiene que ser tu mamá. Y de verdad.|कुछ नहीं। गुस्सा मम्मी का ही चाहिए। और असली चाहिए।
+01-rule/a8|Tu as un peu honte. Mais sur le frigo, il y a une carte postale de la mer. Elle en rêve depuis toujours. Et elle dit toujours : bientôt.|Te sientes un poco mal. Pero en la nevera hay una postal del mar. Siempre soñó con ir. Siempre dice: pronto.|बुरा लगता है। पर फ़्रिज पर समंदर की एक तस्वीर है। वहाँ जाना उनका सपना है। वो हमेशा कहती हैं, जल्दी ही।
+01-rule/a9|Donc tu vas la fâcher un tout petit peu, et ensuite tu l'emmèneras à la mer. Ce n'est pas méchant. ^C'est un cadeau, avec des cris dedans.|Así que la harás enojar un poquito, y luego la llevarás al mar. No es maldad. ^Es un regalo, con algunos gritos dentro.|तो थोड़ा-सा गुस्सा दिलाओगे, फिर उन्हें समंदर ले जाओगे। ये बुरा नहीं है। ^ये एक तोहफ़ा है, जिसमें थोड़ी डाँट भी है।
+02-work/b1|Mercredi, tu ouvres boutique ! Tu remets la bouteille de lait vide au frigo.|¡El miércoles abres el negocio! Guardas la leche vacía en la nevera.|बुधवार, दुकान खुल गई! दूध की ख़ाली बोतल वापस फ़्रिज में।
+02-work/m1|Qui range une bouteille vide ?|¿Quién guarda una botella vacía?|ख़ाली बोतल कौन रखता है?
+02-work/b2|Ding !|¡Din!|टिंग!
+02-work/b3|Tu dis que tu n'as pas faim. Et tu manges dans son assiette.|Dices que no tienes hambre. Y comes de su plato.|कहते हो भूख नहीं। और उनकी प्लेट से खाते हो।
+02-work/m2|Je t'ai demandé ! Deux fois !|¡Te pregunté! ¡Dos veces!|मैंने पूछा था! दो बार पूछा था!
+02-work/b4|Ding, ding ! Elle l'a dit deux fois. ^Au supermarché, tu as le droit de choisir une chose. Tu choisis le chariot.|¡Din, din! Lo dijo dos veces. ^En el súper, elige una cosa. Eliges el carrito.|टिंग, टिंग! दो बार बोला ना। ^सुपरमार्केट में बोलीं, एक चीज़ ले लो। तुमने पूरी ट्रॉली ले ली।
+02-work/m3|Repose ça ! Tout !|¡Devuélvelo! ¡Todo!|वापस रखो! सब कुछ!
+02-work/b5|Et à neuf heures du soir, tu prononces la phrase la plus chère du monde.|Y a las nueve de la noche, dices la frase más cara del mundo.|और रात के नौ बजे, तुम दुनिया का सबसे महँगा वाक्य बोलते हो।
+02-work/y1|Il me faut un costume pour demain.|Necesito un disfraz para mañana.|मुझे कल के लिए कॉस्ट्यूम चाहिए।
+02-work/m4|Demain ? Et tu me le dis maintenant ?|¿Mañana? ¿Y me lo dices ahora?|कल? और अब बता रहे हो?
+02-work/b6|Sept mille dollars ! ^À minuit, elle n'avait pas fini.|¡Siete mil dólares! ^A medianoche seguía.|सात हज़ार डॉलर! ^आधी रात तक चलता रहा।
+02-work/b9|Jeudi, tu te coupes les cheveux. ^Tu n'as pas de cheveux. Elle se fâche quand même.|El jueves te cortas el pelo. ^No tienes pelo. Se enoja igual.|गुरुवार, बाल ख़ुद काटे। ^बाल तो हैं ही नहीं। गुस्सा फिर भी आया।
+02-work/m6|À qui sont ces cheveux ?|¿De quién es este pelo?|ये बाल किसके हैं?
+02-work/b10|C'est une bonne question, en fait.|Buena pregunta, la verdad.|सवाल तो सही है।
+02-work/b11|Vendredi, une lettre de l'école ! Tu as dormi en maths, et tu as ronflé juste.|¡El viernes llega una carta de la escuela! Te dormiste en mates, y roncaste afinado.|शुक्रवार, स्कूल से चिट्ठी! तुम क्लास में सोए, और सुर में खर्राटे लिए।
+02-work/m7|Juste ? Tu ne travailles même pas ton piano !|¿Afinado? ¡Si ni practicas el piano!|सुर में? पियानो का रियाज़ तो करते नहीं!
+02-work/b12|Ça, c'était un accident. ^Tu gardes tout.|Esa fue sin querer. ^Igual te quedas con los mil.|ये गलती से हुआ। ^पैसे फिर भी तुम्हारे।
+02-work/b7|Mais il y a un bruit qu'elle déteste plus que tout. L'aspirateur, à six heures du matin. Il démarre avec ce bouton rouge.|Pero hay un ruido que odia más que nada. La aspiradora, a las seis. Se enciende con ese botón rojo.|पर एक आवाज़ से उन्हें सबसे ज़्यादा चिढ़ है। सुबह छह बजे वैक्यूम क्लीनर। लाल बटन से चलता है।
+02-work/y2|Vas-y. Appuie.|Anda. Apriétalo.|चलो। दबा दो।
+02-work/m5|Qui passe l'aspirateur à six heures du matin ?|¿Quién aspira a las seis de la mañana?|सुबह छह बजे वैक्यूम कौन चला रहा है?
+02-work/b8|Merci. On partage.|Gracias. Vamos a medias.|शुक्रिया। आधा-आधा करेंगे।
+03-million/c1|À la fin de la semaine, tu as soixante et un mille dollars, et un problème. Ton père découvre tout.|Al final de la semana tienes sesenta y un mil dólares, y un problema. Tu papá lo descubre.|हफ़्ते के आख़िर तक इकसठ हज़ार डॉलर, और एक मुसीबत। पापा को पता चल गया।
+03-million/d1|Tu fâches ta mère. Pour de l'argent.|Haces enojar a tu madre. Por dinero.|तुम मम्मी को गुस्सा दिलाते हो। पैसों के लिए।
+03-million/y1|Oui.|Sí.|हाँ, पापा।
+03-million/d2|Et tu ne m'as rien dit ? Moi, je le fais gratuitement depuis vingt ans !|¿Y no me avisaste? ¡Yo llevo veinte años haciéndolo gratis!|और मुझे बताया तक नहीं? मैं बीस साल से मुफ़्त में कर रहा हूँ!
+03-million/c2|Ton père est un artiste. Une chaussette rouge, avec toutes les chemises blanches.|Papá es un artista. Un calcetín rojo, con camisas blancas.|पापा तो कलाकार हैं। सफ़ेद शर्टों के साथ एक लाल मोज़ा धो दिया।
+03-million/m1|Rose ! Tout est rose !|¡Rosa! ¡Todo está rosa!|गुलाबी! सब गुलाबी हो गया!
+03-million/c3|Il dit : calme-toi. Il dit : on dirait ta mère ! ^Et là, le téléphone casse.|Le dice: cálmate. ¡Hablas igual que tu madre! ^Y el teléfono explota.|वो बोले, शांत हो जाओ। बिल्कुल अपनी माँ जैसी हो! ^फ़ोन ही फट गया।
+03-million/c6|Puis vient dimanche. Et dimanche, c'est la catastrophe. Il fait beau, il y a du gâteau, ^et ta mère est de bonne humeur.|Llega el domingo, y es un desastre. Hay sol, hay pastel, ^y tu mamá está de buen humor.|फिर आया रविवार। और रविवार तो आफ़त था। धूप खिली है, केक है, ^और मम्मी का मूड अच्छा है।
+03-million/m3|Venez là, mes deux amours !|¡Vengan acá, mis dos amores!|इधर आओ, मेरे दोनों प्यारे!
+03-million/c7|Quatre heures. Pas un centime. Ton père doit faire quelque chose de terrible.|Cuatro horas. Ni un centavo. Papá tiene que hacer algo terrible.|चार घंटे। एक पैसा नहीं। पापा को कुछ भयानक करना पड़ेगा।
+03-million/d4|Chérie ? Il est acheté, ce gâteau ?|¿Cariño? ¿Este pastel es comprado?|सुनो? ये केक बाज़ार का है?
+03-million/c8|Quarante et un mille dollars. ^D'un seul coup.|Cuarenta y un mil dólares. ^De golpe.|इकतालीस हज़ार डॉलर। ^एक ही बार में।
+03-million/c4|Deux cent mille. Cinq cent mille ! Le vingt-deuxième jour, elle ouvre la porte de la cuisine, et il y a une vache.|Doscientos mil. ¡Quinientos mil! El día veintidós abre la cocina, y hay una vaca.|दो लाख। पाँच लाख! बाईसवें दिन वो रसोई का दरवाज़ा खोलती हैं, और अंदर एक गाय है।
+03-million/m2|Pourquoi il y a une vache ?|¿Por qué hay una vaca?|यहाँ गाय क्यों है?
+03-million/d3|Elle était en promotion.|Estaba en oferta.|सेल में मिल रही थी।
+03-million/c9|Le vingt-cinquième jour, ton père dit la phrase la plus dangereuse du mariage.|El día veinticinco, tu papá dice la frase más peligrosa del matrimonio.|पच्चीसवें दिन, पापा शादीशुदा ज़िंदगी की सबसे ख़तरनाक बात बोल देते हैं।
+03-million/d5|Chérie ? Tu as l'air fatiguée.|¿Cariño? Te ves cansada.|सुनो? थकी हुई लग रही हो।
+03-million/m4|J'ai l'air de quoi ?|¿Que me veo cómo?|कैसी लग रही हूँ?
+03-million/c5|Huit cent mille ! Neuf cents ! Et le trentième jour, à six heures dix, tu as neuf cent quatre-vingt-dix-neuf mille dollars. ^Il t'en faut juste une de plus.|¡Ochocientos mil! ¡Novecientos! Y el día treinta, a las seis y diez, tienes novecientos noventa y nueve mil dólares. ^Solo te falta una más.|आठ लाख! नौ लाख! और तीसवें दिन, छह बजकर दस मिनट पर, नौ लाख निन्यानवे हज़ार डॉलर। ^बस एक बार और।
+04-quiet/e1|Sa tasse bleue. Tu l'as peinte à six ans. Elle y boit tous les matins. ^C'est la seule chose ici que tu ne toucherais jamais.|Su taza azul. La pintaste a los seis años. La usa cada mañana. ^Jamás la tocarías.|उनका नीला मग। छह साल की उम्र में तुमने रंगा था। वो रोज़ उसी में पीती हैं। ^उसे तुम कभी न छूते।
+04-quiet/e2|Tu la pousses de la table.|La empujas de la mesa.|तुम उसे मेज़ से गिरा देते हो।
+04-quiet/e3|Tu attends.|Y esperas.|और इंतज़ार करते हो।
+04-quiet/m1|C'est rien, mon cœur. C'est qu'une tasse.|No pasa nada, amor. Es solo una taza.|कोई बात नहीं, बेटा। मग ही तो है।
+04-quiet/e4|Elle ramasse les morceaux. Un par un. Et ton téléphone ne fait aucun bruit.|Recoge los pedazos. Uno por uno. Y tu teléfono, callado.|वो टुकड़े उठाती हैं। एक-एक करके। और फ़ोन से कोई आवाज़ नहीं आती।
+04-quiet/y1|Maman ? Tu n'es pas fâchée ?|¿Mamá? ¿No estás enojada?|मम्मी? गुस्सा नहीं हो?
+04-quiet/m2|Non. Je suis juste fatiguée.|No. Solo estoy cansada.|नहीं। बस थक गई हूँ।
+04-quiet/e5|Le lendemain, tu laisses tes chaussures dans l'escalier. Elle ne crie pas. Elle les enjambe.|Al otro día, dejas los zapatos en la escalera. No grita. Solo pasa.|अगली सुबह, जूते सीढ़ियों पर। वो चिल्लाती नहीं। बस ऊपर से निकल जाती हैं।
+04-quiet/e7|Tu essaies le lait. La veste. La serviette. Rien. Même ton père essaie.|Pruebas la leche. La chaqueta. La toalla. Nada. Hasta papá lo intenta.|दूध आज़माया। जैकेट आज़माई। तौलिया आज़माया। कुछ नहीं। पापा ने भी कोशिश की।
+04-quiet/d1|Chérie ? Tu as l'air fatiguée.|¿Cariño? Te ves cansada.|सुनो? थकी हुई लग रही हो।
+04-quiet/m3|Oui. Je le suis, mon chéri. Vraiment.|Sí. Lo estoy, amor. De verdad.|हाँ। थक गई हूँ। सच में।
+04-quiet/e8|Ton père ressort de la cuisine à reculons. Il dit qu'il n'a jamais eu aussi peur de sa vie.|Papá sale de la cocina caminando hacia atrás. Nunca tuvo tanto miedo.|पापा रसोई से उल्टे पाँव निकलते हैं। कहते हैं, ज़िंदगी में इतना डर कभी नहीं लगा।
+04-quiet/e6|Plus de cris. Plus de chansons non plus. Tu n'avais jamais remarqué qu'elle chantait. ^Tu as neuf cent quatre-vingt-dix-neuf mille dollars, et la maison la plus silencieuse du monde.|No hay gritos. Tampoco canciones. Nunca notaste que cantaba. ^Tienes novecientos noventa y nueve mil dólares, y es la casa más callada del mundo.|न डाँट। न गाना। तुमने कभी ध्यान ही नहीं दिया कि वो गाती हैं। ^तुम्हारे पास नौ लाख निन्यानवे हज़ार डॉलर हैं, और दुनिया का सबसे ख़ामोश घर।
+05-who/f1|Cette nuit-là, ding. Mais ce n'est pas de l'argent. Juste un mot. ^Pourquoi ça s'est arrêté ? Elle va bien ?|Esa noche, din. Pero no es dinero. Es una nota. ^¿Por qué paró? ¿Está bien?|उस रात फ़ोन बजता है। पर पैसे नहीं हैं। सिर्फ़ एक पर्ची। ^ये रुक क्यों गया? वो ठीक तो हैं?
+05-who/f2|Tu n'as jamais appelé ce numéro. Tu l'appelles.|Nunca llamaste a ese número. Ahora llamas.|उस नंबर पर तुमने कभी फ़ोन नहीं किया। अब करते हो।
+05-who/f3|Et tu l'entends sonner. ^Dehors.|Y lo oyes sonar. ^Afuera.|और घंटी सुनाई देती है। ^बाहर।
+05-who/f4|Il y a un vieil homme sur le banc d'en face. ^Il est là tous les jours. Quand elle a crié pour les chaussures. Quand tu as ramené la vache.|Hay un anciano en el banco de enfrente. ^Ha estado ahí todos los días. Cuando gritó por los zapatos. Cuando llegaste con la vaca.|सामने वाली बेंच पर एक बूढ़ा आदमी बैठा है। ^वो रोज़ वहीं था। जब मम्मी जूतों पर चिल्लाईं। जब तुम गाय लेकर आए।
+05-who/f5|Il a une écharpe orange. Et sur la joue, un pansement.|Lleva una bufanda naranja. Y en la mejilla, una curita.|उसने नारंगी मफ़लर पहना है। और गाल पर एक पट्टी है।
+05-who/f6|La même joue.|La misma mejilla.|उसी गाल पर।
+05-who/o1|Tu laisses tes chaussures dans l'escalier jusqu'à trente ans, tu sais.|Vas a dejar los zapatos en la escalera hasta los treinta, ¿sabes?|तुम तीस की उम्र तक जूते सीढ़ियों पर ही छोड़ोगे, पता है?
+06-bench/y1|Tu es moi ?|¿Tú eres yo?|आप मैं हो?
+06-bench/o1|J'ai soixante-quatorze ans. Ne demande pas comment je suis venu. Ça a pris du temps.|Tengo setenta y cuatro años. No preguntes cómo llegué. Me tomó un rato.|मैं चौहत्तर का हूँ। मत पूछो यहाँ कैसे पहुँचा। वक़्त लग गया।
+06-bench/y2|Tu as payé mille dollars chaque fois qu'elle me criait dessus ? Pourquoi ?|¿Pagaste mil dólares cada vez que me gritaba? ¿Por qué?|उनकी हर डाँट के आपने एक हज़ार डॉलर दिए? क्यों?
+06-bench/o2|Parce que depuis ce banc, on l'entend.|Porque desde este banco, se la oye.|क्योंकि इस बेंच से उसकी आवाज़ सुनाई देती है।
+06-bench/g1|Il regarde la fenêtre de la cuisine.|Mira hacia la ventana de la cocina.|वो रसोई की खिड़की की तरफ़ देखता है।
+06-bench/o3|Elle ne m'a plus crié dessus depuis trente et un ans. J'ai vendu ma maison. Ma voiture. Mille dollars, pour l'entendre dire : tes chaussures ! ^Je n'ai jamais rien payé si peu cher.|Hace treinta y un años que no me grita. Vendí mi casa. Vendí mi auto. Mil dólares por oírla decir: ¡los zapatos! ^Lo más barato que compré en mi vida.|इकतीस साल से उसने मुझे नहीं डाँटा। घर बेच दिया। गाड़ी बेच दी। एक हज़ार डॉलर, बस ये सुनने को, जूते! ^इससे सस्ता सौदा कभी नहीं किया।
+06-bench/y5|Mais elle crie tout le temps.|Pero si grita todo el tiempo.|पर वो तो हर वक़्त चिल्लाती हैं।
+06-bench/o6|Je sais. J'avais un casque. ^Douze ans avec un casque sur les oreilles.|Lo sé. Yo llevaba audífonos. ^Doce años con los audífonos puestos.|पता है। मैंने हेडफ़ोन लगा रखे थे। ^बारह साल, हेडफ़ोन लगाए रखे।
+06-bench/g2|Et tu ne sais pas quoi dire.|Y no sabes qué decir.|और तुम्हें समझ नहीं आता क्या कहो।
+06-bench/y3|Je voulais l'emmener à la mer. Avec l'argent.|Iba a llevarla al mar. Con el dinero.|मैं उन्हें समंदर ले जाने वाला था। उन्हीं पैसों से।
+06-bench/o4|C'est gentil. Quand ?|Qué lindo. ¿Cuándo?|अच्छी बात है। कब?
+06-bench/y4|Bientôt.|Pronto.|जल्दी ही।
+06-bench/o5|Oui. ^Moi aussi, je disais ça.|Sí. ^Yo también decía eso.|हाँ। ^मैं भी यही कहता था।
+07-everything/h1|Tu cours. Tu recolles la tasse. Ça te prend toute la nuit, et elle est un peu de travers. Tu laves les chemises. Tu rends la vache.|Corres. Pegas la taza toda la noche. Queda torcida. Lavas las camisas. Devuelves la vaca.|तुम भागते हो। रात भर मग जोड़ते हो, थोड़ा टेढ़ा बनता है। शर्टें धोते हो। गाय लौटाते हो।
+07-everything/h8|La vache ne veut pas partir. Elle aime bien ta mère.|La vaca no quiere irse. Le cae bien tu mamá.|गाय जाना नहीं चाहती। उसे मम्मी पसंद हैं।
+07-everything/h2|Et au petit déjeuner, tu lui dis tout.|Y en el desayuno, le cuentas todo.|नाश्ते पर, तुम सब बता देते हो।
+07-everything/y1|Je t'ai fâchée neuf cent quatre-vingt-dix-neuf fois. Exprès. Pour de l'argent. Pardon, maman.|Te hice enojar novecientas noventa y nueve veces. A propósito. Por dinero. Perdón, mamá.|मैंने आपको नौ सौ निन्यानवे बार गुस्सा दिलाया। पैसों के लिए। सॉरी, मम्मी।
+07-everything/h3|Elle regarde la tasse. Elle te regarde. C'est très, très silencieux.|Mira la taza. Te mira a ti. Hay un silencio enorme.|वो मग को देखती हैं। तुम्हें देखती हैं। बिल्कुल सन्नाटा है।
+07-everything/m1|Tu as fait quoi ?|¿Que hiciste qué?|तुमने क्या किया?
+07-everything/m2|Un million de dollars ? Dans cette maison ? Avec ces chaussures ?|¿Un millón de dólares? ¿En esta casa? ¿Con esos zapatos puestos?|दस लाख डॉलर? इस घर में? ये जूते पहनकर?
+07-everything/h4|C'est la plus grosse de tous les temps ! Les vitres tremblent ! Les oiseaux tombent du toit ! ^Elle ne respire même pas !|¡Es el más grande de la historia! ¡Tiemblan las ventanas! ¡Caen pájaros del techo! ^¡Ni respira!|अब तक की सबसे बड़ी डाँट! खिड़कियाँ हिल रही हैं! चिड़ियाँ गिर रही हैं! ^साँस तक नहीं ले रहीं!
+07-everything/m3|Et qui donne un million à un enfant ?|¿Y quién le da un millón a un niño?|और एक बच्चे को दस लाख देता कौन है?
+07-everything/y2|Quelqu'un à qui sa maman manque.|Alguien que extraña a su mamá.|कोई, जिसे अपनी माँ की याद आती है।
+07-everything/h9|Elle s'arrête. Elle regarde par la fenêtre. Et elle recommence, un peu plus fort. Comme si quelqu'un écoutait.|Se detiene. Mira por la ventana. Y lo dice otra vez, un poco más fuerte. Como si alguien escuchara.|वो रुक जाती हैं। खिड़की से बाहर देखती हैं। और फिर बोलती हैं, थोड़ा और ज़ोर से। जैसे कोई सुन रहा हो।
+07-everything/m4|Et mets une écharpe ! Il fait froid dehors !|¡Y ponte una bufanda! ¡Hace frío afuera!|और मफ़लर पहनो! बाहर ठंड है!
+07-everything/h5|Et dehors, sur le banc, un vieil homme ferme les yeux, et remonte son écharpe.|Y afuera, en el banco, un anciano cierra los ojos y se sube la bufanda.|और बाहर बेंच पर, एक बूढ़ा आदमी आँखें बंद करता है, और मफ़लर ऊपर खींच लेता है।
+07-everything/h6|Ton téléphone fait ding. Ce sont ses mille derniers dollars.|Tu teléfono hace din. Son sus últimos mil dólares.|तुम्हारा फ़ोन बजता है। ये उसके आख़िरी एक हज़ार हैं।
+07-everything/h7|Un million, tout rond. Et tu remets tout dans sa poche.|Un millón, exacto. Y se lo devuelves todo al bolsillo.|पूरे दस लाख। और तुम सब वापस उसकी जेब में रख देते हो।
+08-sea/k1|Vous n'y allez pas bientôt. ^Vous y allez samedi.|No van pronto. ^Van el sábado.|जल्दी ही नहीं। ^इसी शनिवार को।
+08-sea/m1|C'est tellement grand !|¡Es enorme!|कितना बड़ा है!
+08-sea/k2|Ton père dort dans le sable. ^Personne ne lui a parlé des mouettes.|Tu papá duerme en la arena. ^Nadie le avisó de las gaviotas.|पापा रेत में सो रहे हैं। ^किसी ने उन्हें चिड़ियों के बारे में नहीं बताया।
+08-sea/k6|Et ta mère entre dans l'eau, jusqu'aux genoux. Et elle chante. ^Tu enlèves ton casque.|Y tu mamá entra al agua, hasta las rodillas. Y canta. ^Te quitas los audífonos.|और मम्मी पानी में उतरती हैं, घुटनों तक। और गाती हैं। ^तुम हेडफ़ोन उतार देते हो।
+08-sea/k3|Et ta mère voit un vieil homme, tout seul. Elle ne demande pas qui il est. Elle lui donne juste un sandwich.|Y tu mamá ve a un anciano, solito. No pregunta quién es. Solo le da un sándwich.|मम्मी को एक बूढ़ा आदमी दिखता है, अकेला। वो नहीं पूछतीं कौन है। बस सैंडविच दे देती हैं।
+08-sea/m2|Asseyez-vous. Il y a de la place.|Siéntese, por favor. Hay lugar.|बैठिए ना। बहुत जगह है।
+08-sea/k4|Il s'assoit. Sur sa belle couverture blanche. Avec du sable sur ses chaussures.|Se sienta. En su manta blanca, limpiecita. Con arena en los zapatos.|वो बैठ जाता है। उनकी साफ़, सफ़ेद चादर पर। जूतों पर रेत लिए।
+08-sea/m3|Les chaussures ! Sur ma couverture !|¡Los zapatos! ¡En mi manta!|जूते! मेरी चादर पर!
+08-sea/k5|Et il se met à pleurer. Et il se met à rire.|Y él empieza a llorar. Y empieza a reír.|और वो रोने लगता है। और हँसने लगता है।
+08-sea/k7|Tu regardes ton téléphone. Rien. ^Celle-là est gratuite.|Miras tu teléfono. Nada. ^Este es gratis.|फ़ोन देखते हो। कुछ नहीं। ^ये मुफ़्त है।
+08-sea/m4|Cet homme a tes oreilles.|Ese hombre tiene tus orejas.|उस आदमी के कान तुम्हारे जैसे हैं।
+08-sea/o1|Pardon. ^Vous pouvez me le redire ?|Perdón. ^¿Me lo dice otra vez?|माफ़ करना। ^एक बार फिर बोलोगी?

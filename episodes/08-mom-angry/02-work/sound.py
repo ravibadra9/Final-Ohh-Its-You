@@ -1,0 +1,6 @@
+put(fx,thump(.2,130),sh('open for business')+.6,.22);till(T('b2',.05));crunch(sh('not hungry')+1.1,.12);till(T('b4',.03));till(T('b4',.14));creak(sh('the trolley')+.05,.6,.08,260);till(T('m3',.6))
+note(sh('six words')+.05,48,.12,2);till(T('m4',.45))
+for i in range(6):till(T('b6',.12)+i*.13,.12,i%4)
+clang(sh('you cut your hair')+.2,.08,1500);clang(sh('you cut your hair')+.7,.08,1450);till(T('m6',.6));snore(sh('you snored in tune')+.2,.10);note(sh('you snored in tune')+.3,72,.06,.6);note(sh('you snored in tune')+.7,76,.06,.6);till(T('m7',.4))
+pop(sh('pressed')+.25,.18,420);vacu(sh('pressed')+.28,sh('who is vacuuming')+.4,.10);till(T('m5',.7));rustle(sh('split it')+.2)
+cloth(sh('an accident')+.5,.05)

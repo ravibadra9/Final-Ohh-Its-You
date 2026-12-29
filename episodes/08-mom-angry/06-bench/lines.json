@@ -1,0 +1,78 @@
+[
+[
+"y1",
+"[shocked] You're me?",
+0.72,
+"you"
+],
+[
+"o1",
+"[amused] I'm seventy-four. Don't ask how I got here. It took a while.",
+0.62,
+"old"
+],
+[
+"y2",
+"[confused] You paid a thousand dollars, every time she shouted at me? Why?",
+0.62,
+"you"
+],
+[
+"o2",
+"[tender] Because from this bench, you can hear it.",
+1.02,
+"old"
+],
+[
+"g1",
+"[whispers] He looks up at the kitchen window.",
+0.72
+],
+[
+"o3",
+"[quietly] She hasn't shouted at me for thirty-one years. I sold my house. I sold my car. A thousand dollars, to hear her say, shoes! [warm] Cheapest thing I ever bought.",
+0.82,
+"old"
+],
+[
+"y5",
+"[confused] But she shouts all the time.",
+0.67,
+"you"
+],
+[
+"o6",
+"[amused] I know. I had headphones on. [sad] Twelve years, I had headphones on.",
+0.67,
+"old"
+],
+[
+"g2",
+"[sad] And you don't know what to say.",
+1.12
+],
+[
+"y3",
+"[quietly] I was going to take her to the sea. With the money.",
+0.67,
+"you"
+],
+[
+"o4",
+"[warm] That's nice. When?",
+0.62,
+"old"
+],
+[
+"y4",
+"[sad] Soon.",
+0.82,
+"you"
+],
+[
+"o5",
+"[sad] Yes. [whispers] I said that, too.",
+1.12,
+"old"
+]
+]

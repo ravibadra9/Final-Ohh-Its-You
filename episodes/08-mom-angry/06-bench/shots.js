@@ -1,0 +1,54 @@
+import kit from './kit.js';
+export default c=>{const K=kit(c);const {THREE,V,clamp,lerp,ss,eo,back,mesh,toon,at,box,cyl,ball,tube,C,ST,S,T,L,D,W,sc,face,put,seat,reach,prop,carry,grip,A,sit,run,step,on,two,cm,shot,done,blink,SKY,P,headPos,handPos,post,fin,setMB,motes,cam,look,pic,glow,G,arc,HS,X,W3,town,pupils,busUp,bumper,inChair,overlay,specs,M,bills,crownOn,scrAt,tears}=K;
+const {you,grandma,kid}=C;const SH={open:1.25,bh:1,white:1,mouth:'open',mo:.45,mw:.4},SM={mouth:'smile',bh:.3};
+const gr=(x,z,r,o,y=0)=>{put(grandma,x,y,z,r,o);return grandma};const hero=(x,z,r,o,y=0)=>put(you,x,y,z,r,o);const boy=(x,z,r,o,y=0)=>put(kid,x,y,z,r,o);
+const cowLap=(t,o={})=>{const q=P.cow,r=-.35;q.visible=true;q.position.set(X.home+2.05+Math.sin(r)*.42,.24,-1.55+Math.cos(r)*.42);q.rotation.set(0,r-Math.PI/2+.12,0);q.scale.setScalar(.60);q.go(t,1);q.head.rotation.y+=.75;ST.home.table.visible=false;return q};
+const onHead=p=>{for(const i of[0,1]){const s=i?-1:1;p.arm(i,s*.385,1.20,.13,0,-s*.7,s*.25,.15)}};
+const inBus=(p,a,lx,ly,lz,r,f)=>{const S_=Math.sin(a),C_=Math.cos(a),b=P.bus.position;put(p,b.x-X.street+lx*C_+ly*S_,b.y-lx*S_+ly*C_,b.z+lz,r,f);return p};
+const hold=(t,a,o,k=0)=>{busUp(a);const[bx,by]=bumper(a);gr(bx-.20,1.38,.55,o);grandma.arm(1,-.29,.60,.10,0,.9,0,.4);reach(grandma,0,bx+.06,by-.07,1.10,{c:.0,rx:-1.4});return[bx,by]};
+const noCh=()=>{ST.kitchen.chairs.forEach(q=>q.visible=false);ST.kitchen.pend.visible=ST.kitchen.lamp.visible=false};
+const holeOn=()=>{noCh();ST.kitchen.fridge.visible=false;P.hole.visible=true;P.hole.position.set(X.kitchen+1.62,.0,-2.84)};
+const tableUp=(o)=>{ST.kitchen.pend.visible=ST.kitchen.lamp.visible=false;const m=C.magnus;put(m,-.15,-.10,-.75,.0,o);sit(m,{z:.34,dy:.06});prop(P.bowl2,-.18,.77,.42,0,0,0,1.05);return m};
+const door=(k)=>{ST.home.door.visible=false;const q=P.fdoor;q.visible=true;q.position.set(X.home-2.9,.03,-2.98);q.rotation.set(Math.PI/2*k,0,0);return q};
+const loose=()=>{ST.home.table.visible=false};
+const magnus=()=>C.magnus;const mg=(x,z,r,o,y=0)=>put(C.magnus,x,y,z,r,o);
+// under the tower: d = how far from its foot, everybody at their own height
+const TW=(th,who={})=>{const g=ST.arena;g.lean(th);const y=d=>g.under(th,d),X0=-7.5,Z=-2.66;if(who.m){const m=C.magnus,d=6.2,h=y(d);put(m,X0+d,-(who.kneel||0),Z,who.mr??.15,who.m);reach(m,0,X0+d+.42,h-.10,Z+.10,{c:.0,rx:-1.4});reach(m,1,X0+d-.42,y(d-.42)-.10,Z+.10,{c:.0,rx:-1.4});if(who.kneel)for(const i of[0,1])m.foot(i,(i?-1:1)*.16,who.kneel/m.k,.20)}if(who.y){const p=you,d=4.75;put(p,X0+d,-(who.dip||0),Z+.05,who.yr??.12,who.y);reach(p,0,X0+d+.30,y(d+.30)-.08,Z+.12,{c:.0,rx:-1.4});reach(p,1,X0+d-.30,y(d-.30)-.08,Z+.12,{c:.0,rx:-1.4});if(who.dip)for(const i of[0,1])p.foot(i,(i?-1:1)*.13,who.dip/p.k,.06)}if(who.g){const p=grandma,d=3.75;put(p,X0+d,0,Z+.24,who.gr??.25,who.g);p.arm(1,-.20,.74,.34,0,1.3,0,.95);reach(p,0,X0+d+.22,Math.min(y(d+.22)-.06,1.32),Z-.04,{c:.0,rx:-1.4});const q=P.sp2;q.visible=true;q.position.copy(handPos(p,1));q.position.y+=.10;q.position.x-=.06;q.position.z+=.05;q.rotation.set(-1.05,0,0);q.rotateZ(0);q.rotation.z=.75;q.scale.setScalar(1.55)}};
+const frontRow=(t,n=9,k=1)=>town(n,i=>[-4.6+i*.95,.0,-5.6,0],t*2*k);
+// ---- episode 08
+const {mom,old}=C;const usher=()=>{};
+const MAD={open:1.1,lid:.06,ba:1.1,mouth:'frown',ms:2.0},SAD={lid:.34,ba:-.7,mouth:'flat'};
+const ma=(x,z,r,o,y=0)=>put(mom,x,y,z,r,o);const da=(x,z,r,o,y=0)=>put(C.dad,x,y,z,r,o);
+const rage=(t,p=mom,k=.6)=>{A.up(p,k,t);p.g.position.y+=.022*Math.abs(Math.sin(t*23));p.head.rotation.z+=.04*Math.sin(t*37);if(p===mom&&p.f.mouth==='frown'){p.f.mouth='open';p.f.mw=1;p.f.mo=.28+.42*Math.abs(Math.sin(t*11)*Math.cos(t*4.3))}};
+const hips=p=>{A.hip(p,0);A.hip(p,1)};
+const mouthOf=(p,set)=>{const h=headPos(p);const f=p.g.rotation.y;return[h.x-X[set]+.40*p.k*Math.sin(f),h.y-.12*p.k,h.z+.40*p.k*Math.cos(f)]};
+const mobile=(p,i,k,o={})=>{const m=P.mob;m.show(k);m.visible=true;m.position.copy(handPos(p,i));m.position.y+=(o.y??.10)*p.k;m.position.z+=.03;m.rotation.set(o.rx??-.16,p.g.rotation.y+(o.ry??0)*.3,o.rz||0);m.scale.setScalar(p.k*(o.s||1));return m};
+const inHand=(o,p,i,dy=0,rx=0,ry=0,rz=0,s=1)=>{o.visible=true;o.position.copy(handPos(p,i));o.position.y+=dy;o.rotation.set(rx,ry,rz);o.scale.setScalar(s);return o};
+const inBoth=(o,p,dy=0,dz=0,rx=0,ry=0,s=1)=>{o.visible=true;o.position.copy(handPos(p,0)).lerp(handPos(p,1),.5);o.position.y+=dy;o.position.z+=dz;o.rotation.set(rx,ry,0);o.scale.setScalar(s);return o};
+const stairShoes=(i=2,r=.5)=>{const q=ST.hall.stair(i);prop(P.shoes,q[0],q[1]+.03,q[2]+.22,0,r,0,1.25)};
+const kit0=()=>{ST.kitchen.pend.visible=ST.kitchen.lamp.visible=false};const kitF=()=>{kit0();ST.kitchen.chairs[0].visible=ST.kitchen.chairs[1].visible=false};
+const cardOn=()=>{prop(P.card7,1.72,1.64,-2.115,0,0,-.05,.95);ST.kitchen.note.visible=false};
+// the old man on the bench across the street, looking at the house
+const BX=-6.2;const oldMan=(f={},o={})=>{prop(P.bench,BX,.10,4.0,0,Math.PI,0);const h=.10+.44-.49*old.k+.07;put(old,BX+(o.dx||0),h,3.96,Math.PI+(o.r||0),{lid:.3,mouth:'flat',...f});sit(old,{z:.36,dy:-(h-.10)/old.k});if(!o.free)A.lap(old);const g=P.pigeon;g.visible=true;g.position.set(X.street+BX,.10,2.9);g.children.forEach((b,i)=>{b.position.set(-1.1+i*.55,0,.35*Math.sin(i*2.3));b.rotation.y=i*1.9;b.rotation.x=.35*Math.max(0,Math.sin((o.t||0)*3+i*2))});return old};
+// from behind him: the house shouts
+const house=(t,u,k=1)=>{const s=.02*k*Math.sin(t*46);cm(BX+1.75+s,2.15+s,7.9-.4*u,-6.6+s,2.15,-6,44)};
+const youB=(r,f,free)=>{const h=.10+.44-.49*you.k+.07;put(you,BX-.95,h,3.96,Math.PI+r,f);sit(you,{z:.36,dy:-(h-.10)/you.k});if(!free)A.lap(you);return you};
+const N={k:'night',S:8};const both=(fo={},fy={},t=0,o={})=>{oldMan(fo,{t,r:o.ro??.30,free:o.free});youB(o.ry??-.35,fy)};const wide=(u,d=3.0)=>cm(BX-.35,1.35,4-d+.25*u,BX-.45,1.12,4,38);
+shot(0,'youre me','street',(t,u)=>{both({lid:.2,lx:.3,...SM},{open:1.2,white:1,lx:-.5,bh:.9},t);wide(u,2.7)},{...N,ap:.006});
+shot(T('o1')-.12,'seventy-four','street',(t,u)=>{both({lid:.22,lx:.3},{},t);you.g.visible=false;A.shrug(old,.35);on(old,{w:Math.PI+.15,d:1.9,push:.2,y:-.05},u)},{...N,ap:.014});
+shot(T('y2')-.12,'you paid','street',(t,u)=>{both({},{open:1.05,lid:.1,lx:-.4,ba:-.5},t);old.g.visible=false;on(you,{w:Math.PI-.25,d:1.9,push:.25,y:-.05},u)},{...N,ap:.014});
+shot(T('o2')-.45,'you can hear it','street',(t,u)=>{both({open:1,lid:.25,lx:0,ly:-.5,ba:-.4,mouth:'smile'},{lid:.2,lx:-.4,ba:-.4,mouth:'flat'},t,{ro:.05});old.head.rotation.x=-.14;on(old,{w:Math.PI+.05,d:2.0,push:.3,y:-.03},u)},{...N,ap:.014});
+shot(T('g1')-.14,'the kitchen window','street',(t,u)=>{both({},{},t);cm(BX+.9,1.75,7.0-.3*u,-7.0,3.0,-6,40)},{...N,S:12,ap:.002});
+shot(T('o3')-.12,'thirty-one years','street',(t,u)=>{both({open:.95,lid:.36,lx:.1,ly:.2,ba:-.8},{},t,{ro:.1});you.g.visible=false;on(old,{w:Math.PI+.1,d:1.95,push:.25,y:-.04},u)},{...N,ap:.016});
+shot(T('o3',.30),'my house, my car','street',(t,u)=>{both({lid:.35,ly:.4,ba:-.5},{lid:.25,lx:-.4,ba:-.7,mouth:'flat'},t);A.shrug(old,.3);wide(u,2.9)},{...N,ap:.006});
+shot(T('o3',.60),'cheapest thing','street',(t,u)=>{both({open:1,lid:.15,lx:.2,ba:-.5,bh:.2,mouth:'smile'},{},t,{ro:.05});you.g.visible=false;tears(old,t,.8);on(old,{w:Math.PI+.08,d:1.75,push:.3,y:-.03},u)},{...N,ap:.018});
+shot(T('y5')-.12,'all the time','street',(t,u)=>{both({},{open:1.05,lid:.15,lx:-.4,ba:-.3},t);old.g.visible=false;on(you,{w:Math.PI-.25,d:1.9,push:.2,y:-.05},u)},{...N,ap:.014});
+shot(T('o6')-.12,'headphones','street',(t,u)=>{both({lid:.3,lx:.35,mouth:'smile'},{},t,{ro:.35});you.g.visible=false;on(old,{w:Math.PI+.2,d:1.8,push:.2,y:-.04},u)},{...N,ap:.016});
+shot(T('o6',.42),'twelve years','hall',(t,u)=>{hero(-1.9,.4,.2,{lid:.42,mouth:'flat'});step(you,t,6,.10);crownOn(you,P.heads,.02);ma(-.35,-.75,-.8,{open:1,ba:-.4,lx:-.3,mouth:'open',mo:.3+.3*Math.abs(Math.sin(t*9))});mom.arm(1,-.30,.92,.30,-1,0,0,.1);A.hang(mom,0);cm(-1.2,1.5,3.6-.3*u,-1.2,1.22,-.2,40)},{k:'cool',sat:.45,ap:.005});
+shot(T('g2')-.50,'nothing to say','street',(t,u)=>{both({lid:.35,ly:.5,ba:-.5,mouth:'flat'},{lid:.32,ly:.6,ba:-.9,mouth:'flat'},t,{ro:0,ry:0});wide(u,3.6)},{...N,ap:.005});
+shot(T('y3')-.12,'to the sea','street',(t,u)=>{both({},{open:.95,lid:.25,ly:.2,lx:-.2,ba:-.7},t,{ry:-.15});old.g.visible=false;on(you,{w:Math.PI-.1,d:1.9,push:.2,y:-.05},u)},{...N,ap:.014});
+shot(T('o4')-.12,'when','street',(t,u)=>{both({open:1,lid:.15,lx:.4,bh:.3},{},t,{ro:.35});you.g.visible=false;on(old,{w:Math.PI+.22,d:1.8,push:.15,y:-.04},u)},{...N,ap:.016});
+shot(T('y4')-.40,'soon','street',(t,u)=>{both({},{open:.9,lid:.34,ly:.5,ba:-.9},t,{ry:0});old.g.visible=false;you.head.rotation.x=.10;on(you,{w:Math.PI,d:1.7,push:.15,y:-.03},u)},{...N,ap:.018});
+shot(T('o5')-.65,'i said that too','street',(t,u)=>{both({open:.95,lid:lerp(.2,.40,u),lx:.1,ba:-.9},{},t,{ro:.05});you.g.visible=false;tears(old,t,.8);on(old,{w:Math.PI+.05,d:1.7,push:.25,y:-.02},u)},{...N,ap:.018});
+shot(T('o5',1)+.30,'two on a bench','street',(t,u)=>{both({lid:.35,ly:-.1,ba:-.5,mouth:'flat'},{lid:.1,lx:-.1,ba:-.7,mouth:'flat'},t,{ro:0,ry:0});cm(BX+.3,1.7,lerp(1.0,-1.2,ss(0,1,u)),BX-.45,1.2,4,40)},{...N,S:12,ap:.002});
+return done()};

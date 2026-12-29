@@ -1,0 +1,83 @@
+[
+[
+"h1",
+"[serious] You run. You glue the mug. It takes you all night, and it's a bit crooked. You wash the shirts. You take back the cow.",
+0.57
+],
+[
+"h8",
+"[deadpan] The cow doesn't want to go. The cow likes your mom.",
+0.57
+],
+[
+"h2",
+"[nervous] And at breakfast, you tell her everything.",
+0.57
+],
+[
+"y1",
+"[nervous] I made you angry nine hundred and ninety-nine times. On purpose. For money. I'm sorry, Mom.",
+0.57,
+"you"
+],
+[
+"h3",
+"[whispers] She looks at the mug. She looks at you. It's very, very quiet.",
+0.82
+],
+[
+"m1",
+"[shouting] You did what?",
+1.72,
+"mom"
+],
+[
+"m2",
+"[shouting] A million dollars? In this house? With those shoes on?",
+0.67,
+"mom"
+],
+[
+"h4",
+"[excited] It's the biggest one of all time! The windows shake! Birds fall off the roof! [laughs] She doesn't even stop to breathe!",
+0.52
+],
+[
+"m3",
+"[shouting] And who gives a million dollars to a child?",
+0.57,
+"mom"
+],
+[
+"y2",
+"[quietly] Somebody who misses his mom.",
+0.67,
+"you"
+],
+[
+"h9",
+"[tender] She stops. She looks out of the window. And then she says it again, a little louder. As if somebody was listening.",
+0.92
+],
+[
+"m4",
+"[shouting] And put a scarf on! It's cold out there!",
+0.72,
+"mom"
+],
+[
+"h5",
+"[tender] And outside, on the bench, an old man closes his eyes, and pulls up his scarf.",
+0.82
+],
+[
+"h6",
+"[whispers] Your phone goes ding. It's his last thousand dollars.",
+1.12
+],
+[
+"h7",
+"[warm] One million, exactly. And you put every cent back in his pocket.",
+0.72
+]
+]

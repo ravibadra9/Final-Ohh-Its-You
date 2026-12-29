@@ -1,0 +1,18 @@
+const N={k:'night',S:8};const both=(fo={},fy={},t=0,o={})=>{oldMan(fo,{t,r:o.ro??.30,free:o.free});youB(o.ry??-.35,fy)};const wide=(u,d=3.0)=>cm(BX-.35,1.35,4-d+.25*u,BX-.45,1.12,4,38);
+shot(0,'youre me','street',(t,u)=>{both({lid:.2,lx:.3,...SM},{open:1.2,white:1,lx:-.5,bh:.9},t);wide(u,2.7)},{...N,ap:.006});
+shot(T('o1')-.12,'seventy-four','street',(t,u)=>{both({lid:.22,lx:.3},{},t);you.g.visible=false;A.shrug(old,.35);on(old,{w:Math.PI+.15,d:1.9,push:.2,y:-.05},u)},{...N,ap:.014});
+shot(T('y2')-.12,'you paid','street',(t,u)=>{both({},{open:1.05,lid:.1,lx:-.4,ba:-.5},t);old.g.visible=false;on(you,{w:Math.PI-.25,d:1.9,push:.25,y:-.05},u)},{...N,ap:.014});
+shot(T('o2')-.45,'you can hear it','street',(t,u)=>{both({open:1,lid:.25,lx:0,ly:-.5,ba:-.4,mouth:'smile'},{lid:.2,lx:-.4,ba:-.4,mouth:'flat'},t,{ro:.05});old.head.rotation.x=-.14;on(old,{w:Math.PI+.05,d:2.0,push:.3,y:-.03},u)},{...N,ap:.014});
+shot(T('g1')-.14,'the kitchen window','street',(t,u)=>{both({},{},t);cm(BX+.9,1.75,7.0-.3*u,-7.0,3.0,-6,40)},{...N,S:12,ap:.002});
+shot(T('o3')-.12,'thirty-one years','street',(t,u)=>{both({open:.95,lid:.36,lx:.1,ly:.2,ba:-.8},{},t,{ro:.1});you.g.visible=false;on(old,{w:Math.PI+.1,d:1.95,push:.25,y:-.04},u)},{...N,ap:.016});
+shot(T('o3',.30),'my house, my car','street',(t,u)=>{both({lid:.35,ly:.4,ba:-.5},{lid:.25,lx:-.4,ba:-.7,mouth:'flat'},t);A.shrug(old,.3);wide(u,2.9)},{...N,ap:.006});
+shot(T('o3',.60),'cheapest thing','street',(t,u)=>{both({open:1,lid:.15,lx:.2,ba:-.5,bh:.2,mouth:'smile'},{},t,{ro:.05});you.g.visible=false;tears(old,t,.8);on(old,{w:Math.PI+.08,d:1.75,push:.3,y:-.03},u)},{...N,ap:.018});
+shot(T('y5')-.12,'all the time','street',(t,u)=>{both({},{open:1.05,lid:.15,lx:-.4,ba:-.3},t);old.g.visible=false;on(you,{w:Math.PI-.25,d:1.9,push:.2,y:-.05},u)},{...N,ap:.014});
+shot(T('o6')-.12,'headphones','street',(t,u)=>{both({lid:.3,lx:.35,mouth:'smile'},{},t,{ro:.35});you.g.visible=false;on(old,{w:Math.PI+.2,d:1.8,push:.2,y:-.04},u)},{...N,ap:.016});
+shot(T('o6',.42),'twelve years','hall',(t,u)=>{hero(-1.9,.4,.2,{lid:.42,mouth:'flat'});step(you,t,6,.10);crownOn(you,P.heads,.02);ma(-.35,-.75,-.8,{open:1,ba:-.4,lx:-.3,mouth:'open',mo:.3+.3*Math.abs(Math.sin(t*9))});mom.arm(1,-.30,.92,.30,-1,0,0,.1);A.hang(mom,0);cm(-1.2,1.5,3.6-.3*u,-1.2,1.22,-.2,40)},{k:'cool',sat:.45,ap:.005});
+shot(T('g2')-.50,'nothing to say','street',(t,u)=>{both({lid:.35,ly:.5,ba:-.5,mouth:'flat'},{lid:.32,ly:.6,ba:-.9,mouth:'flat'},t,{ro:0,ry:0});wide(u,3.6)},{...N,ap:.005});
+shot(T('y3')-.12,'to the sea','street',(t,u)=>{both({},{open:.95,lid:.25,ly:.2,lx:-.2,ba:-.7},t,{ry:-.15});old.g.visible=false;on(you,{w:Math.PI-.1,d:1.9,push:.2,y:-.05},u)},{...N,ap:.014});
+shot(T('o4')-.12,'when','street',(t,u)=>{both({open:1,lid:.15,lx:.4,bh:.3},{},t,{ro:.35});you.g.visible=false;on(old,{w:Math.PI+.22,d:1.8,push:.15,y:-.04},u)},{...N,ap:.016});
+shot(T('y4')-.40,'soon','street',(t,u)=>{both({},{open:.9,lid:.34,ly:.5,ba:-.9},t,{ry:0});old.g.visible=false;you.head.rotation.x=.10;on(you,{w:Math.PI,d:1.7,push:.15,y:-.03},u)},{...N,ap:.018});
+shot(T('o5')-.65,'i said that too','street',(t,u)=>{both({open:.95,lid:lerp(.2,.40,u),lx:.1,ba:-.9},{},t,{ro:.05});you.g.visible=false;tears(old,t,.8);on(old,{w:Math.PI+.05,d:1.7,push:.25,y:-.02},u)},{...N,ap:.018});
+shot(T('o5',1)+.30,'two on a bench','street',(t,u)=>{both({lid:.35,ly:-.1,ba:-.5,mouth:'flat'},{lid:.1,lx:-.1,ba:-.7,mouth:'flat'},t,{ro:0,ry:0});cm(BX+.3,1.7,lerp(1.0,-1.2,ss(0,1,u)),BX-.45,1.2,4,40)},{...N,S:12,ap:.002});

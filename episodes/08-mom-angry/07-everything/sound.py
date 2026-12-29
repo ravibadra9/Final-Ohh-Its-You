@@ -1,0 +1,5 @@
+steps(sh('you run')+.03,7,.17,.12);clang(sh('you glue the mug')+.5,.05,1000);water(sh('the shirts')+.05,sh('the cow')-.1,.04);moo(sh('the cow likes your mom')+.2,.24)
+for i in range(4):put(fx,tock(1100,.03,90),sh('very quiet')+.05+i*.32,.07)
+put(fx,thump(.6,85),sh('you did what')+.03,.6);clang(sh('in this house')+.3,.05,1200);rumble(sh('the biggest one')+.05,2.2,.28);creak(sh('the biggest one')+.2,1.4,.14,140)
+for i in range(3):squeak(sh('the biggest one')+.4+i*.35,.05,1500)
+cloth(sh('he closes his eyes')+1.2,.10);till(T('h6',.18),.20,0);rustle(sh('every cent')+.3)

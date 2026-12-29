@@ -1,0 +1,72 @@
+[
+[
+"e1",
+"[serious] Her blue mug. You painted it when you were six. She drinks from it every morning. [whispers] It's the one thing in this house you'd never touch.",
+0.72
+],
+[
+"e2",
+"[quietly] You push it off the table.",
+0.62
+],
+[
+"e3",
+"[whispers] You wait for it.",
+1.32
+],
+[
+"m1",
+"[tired] It's all right, love. It's only a mug.",
+1.12,
+"mom"
+],
+[
+"e4",
+"[whispers] She picks up the pieces. One by one. And your phone doesn't make a sound.",
+0.72
+],
+[
+"y1",
+"[nervous] Mom? Aren't you angry?",
+0.67,
+"you"
+],
+[
+"m2",
+"[tired] No. I'm just tired.",
+0.62,
+"mom"
+],
+[
+"e5",
+"[serious] The next morning, you leave your shoes on the stairs. She doesn't shout. She just steps over them.",
+0.92
+],
+[
+"e7",
+"[nervous] You try the milk. You try the jacket. You try the towel. Nothing. Even your dad tries.",
+0.62
+],
+[
+"d1",
+"[nervous] Honey? You look tired.",
+0.57,
+"dad"
+],
+[
+"m3",
+"[tired] Yes. I am, love. I really am.",
+0.67,
+"mom"
+],
+[
+"e8",
+"[scared] Your dad comes out of the kitchen backwards. He says he's never been so frightened in his life.",
+0.67
+],
+[
+"e6",
+"[sad] No shouting. No singing, either. You never noticed that she sings. [whispers] You've got nine hundred and ninety-nine thousand dollars, and it's the quietest house in the world.",
+0.67
+]
+]

@@ -1,0 +1,67 @@
+[
+[
+"k1",
+"[warm] You don't go soon. [happy] You go on Saturday.",
+0.62
+],
+[
+"m1",
+"[amazed] It's so big!",
+1.02,
+"mom"
+],
+[
+"k2",
+"[amused] Your dad is asleep in the sand. [deadpan] Nobody has told him about the seagulls.",
+0.62
+],
+[
+"k6",
+"[tender] And your mom walks into the water, up to her knees. And she sings. [whispers] You take your headphones out.",
+0.72
+],
+[
+"k3",
+"[curious] And your mom sees an old man, all alone. She doesn't ask who he is. She just gives him a sandwich.",
+0.67
+],
+[
+"m2",
+"[warm] Sit down, love. There's plenty of room.",
+0.57,
+"mom"
+],
+[
+"k4",
+"[whispers] He sits down. On her clean, white blanket. With sand on his shoes.",
+0.67
+],
+[
+"m3",
+"[shouting] Shoes! On my blanket!",
+1.12,
+"mom"
+],
+[
+"k5",
+"[tender] And he starts to cry. And he starts to laugh.",
+0.82
+],
+[
+"k7",
+"[amused] You check your phone. Nothing. [warm] This one's free.",
+0.82
+],
+[
+"m4",
+"[whispers] That man's got your ears.",
+0.82,
+"mom"
+],
+[
+"o1",
+"[tender] I'm sorry. [happy] Could you tell me again?",
+1.12,
+"old"
+]
+]
