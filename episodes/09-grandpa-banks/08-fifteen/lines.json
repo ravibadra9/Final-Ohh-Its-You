@@ -1,0 +1,68 @@
+[
+[
+"m1",
+"[happy] So you fill it. There's a cake from a petrol station. The guard sings. [amused] He's terrible.",
+0.78
+],
+[
+"m2",
+"[warm] Detective Plum puts her handcuffs in the jar. She says she's finished looking.",
+0.88
+],
+[
+"m3",
+"[tender] And your grandpa writes the label. It takes him a long time.",
+0.98
+],
+[
+"g1",
+"[tender] Fifteen today. Came to find me.",
+1.08,
+"gp"
+],
+[
+"m4",
+"[warm] Some mornings, he doesn't know the house. Some mornings, he doesn't know you. So you open a jar. And you tell him the one with the shed.",
+2.78
+],
+[
+"g2",
+"[curious] Did you land on me?",
+0.98,
+"gp"
+],
+[
+"y1",
+"[laughs] On your back.",
+0.78,
+"you"
+],
+[
+"g3",
+"[happy] Good.",
+0.88,
+"gp"
+],
+[
+"m6",
+"[warm] And some mornings, he knows everything. He knows the cake, and the hiccups, and the feather. And he tells you the one you'd forgotten.",
+1.08
+],
+[
+"m5",
+"[happy] And the bank gave him box fourteen. For free. For ever. He's got his own key, and he can use the front door, like everybody else.",
+1.18
+],
+[
+"b1",
+"[amused] Good evening, sir.",
+1.48,
+"barry"
+],
+[
+"g4",
+"[whispers] Shh. Not so loud. I'm a plant.",
+1.18,
+"gp"
+]
+]
