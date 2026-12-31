@@ -1,0 +1,55 @@
+[
+[
+"f1",
+"[serious] And then it's your birthday. You're fifteen. And at ten past eight, his chair is empty.",
+0.68
+],
+[
+"f2",
+"[scared] The door's open. And the paper bag's gone.",
+0.88
+],
+[
+"f3",
+"[excited] You run! Past the shop, past the school, all the way to the oldest bank in town. The very first pin on the map.",
+0.73
+],
+[
+"f4",
+"[amused] And there he is. In his pyjamas, in the middle of the bank. [warm] He's taken a number.",
+0.88
+],
+[
+"b1",
+"[whispers] He says he's got an appointment.",
+0.88,
+"barry"
+],
+[
+"f5",
+"[serious] And next to him, there's Detective Plum. She's waited ten years for this.",
+0.88
+],
+[
+"p1",
+"[quietly] Sir. What did you come here to steal?",
+0.98,
+"plum"
+],
+[
+"g1",
+"[sad] I don't know. I'm so sorry. I came for something. And I can't remember what.",
+1.28,
+"gp"
+],
+[
+"f6",
+"[quietly] She's got the handcuffs in her hand. [warm] She puts them away.",
+1.18
+],
+[
+"f7",
+"[curious] But there's something in his pocket. It's a key. A very small one. [whispers] And there's a number on it. Fourteen.",
+0.88
+]
+]
