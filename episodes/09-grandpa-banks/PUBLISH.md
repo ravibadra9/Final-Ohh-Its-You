@@ -2,7 +2,7 @@
 
 One video, four languages. YouTube Studio > Languages: add French, Spanish and Hindi, each with title, description, thumbnail, audio and subtitles.
 
-**Thumbnail:** six choices in `thumbnail-ctr/sheet.jpg`. Number 1, "IT'S YOU?!", is in the folders until the user picks. Drawn by ChatGPT's image model from our own scenes, the words are set by `thumbnail-ctr/compose.py`.
+**Thumbnail:** six choices in `thumbnail-ctr/sheet.jpg`. The user picked number 5, "RUN, GRANDPA!", on 31 Dec 2026: `THUMBNAIL-EN.jpg`, `-FR`, `-ES`, `-HI`. Drawn by ChatGPT's image model from our own scenes, the words are set by `thumbnail-ctr/compose.py`.
 
 **Search data (30 Dec 2026):** "what if your grandpa" about 510,000 a month, up 200% in a week. Title score 97; without "for 10 YEARS" 92. Two similar small films had under 200 views. This is demand, not a promise of views.
 
