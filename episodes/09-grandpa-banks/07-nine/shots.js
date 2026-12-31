@@ -1,0 +1,88 @@
+import kit from './kit.js';
+export default c=>{const K=kit(c);const {THREE,V,clamp,lerp,ss,eo,back,mesh,toon,at,box,cyl,ball,tube,C,ST,S,T,L,D,W,sc,face,put,seat,reach,prop,carry,grip,A,sit,run,step,on,two,cm,shot,done,blink,SKY,P,headPos,handPos,post,fin,setMB,motes,cam,look,pic,glow,G,arc,HS,X,W3,town,pupils,busUp,bumper,inChair,overlay,specs,M,bills,crownOn,scrAt,tears}=K;
+const {you,grandma,kid}=C;const SH={open:1.25,bh:1,white:1,mouth:'open',mo:.45,mw:.4},SM={mouth:'smile',bh:.3};
+const gr=(x,z,r,o,y=0)=>{put(grandma,x,y,z,r,o);return grandma};const hero=(x,z,r,o,y=0)=>put(you,x,y,z,r,o);const boy=(x,z,r,o,y=0)=>put(kid,x,y,z,r,o);
+const cowLap=(t,o={})=>{const q=P.cow,r=-.35;q.visible=true;q.position.set(X.home+2.05+Math.sin(r)*.42,.24,-1.55+Math.cos(r)*.42);q.rotation.set(0,r-Math.PI/2+.12,0);q.scale.setScalar(.60);q.go(t,1);q.head.rotation.y+=.75;ST.home.table.visible=false;return q};
+const onHead=p=>{for(const i of[0,1]){const s=i?-1:1;p.arm(i,s*.385,1.20,.13,0,-s*.7,s*.25,.15)}};
+const inBus=(p,a,lx,ly,lz,r,f)=>{const S_=Math.sin(a),C_=Math.cos(a),b=P.bus.position;put(p,b.x-X.street+lx*C_+ly*S_,b.y-lx*S_+ly*C_,b.z+lz,r,f);return p};
+const hold=(t,a,o,k=0)=>{busUp(a);const[bx,by]=bumper(a);gr(bx-.20,1.38,.55,o);grandma.arm(1,-.29,.60,.10,0,.9,0,.4);reach(grandma,0,bx+.06,by-.07,1.10,{c:.0,rx:-1.4});return[bx,by]};
+const noCh=()=>{ST.kitchen.chairs.forEach(q=>q.visible=false);ST.kitchen.pend.visible=ST.kitchen.lamp.visible=false};
+const holeOn=()=>{noCh();ST.kitchen.fridge.visible=false;P.hole.visible=true;P.hole.position.set(X.kitchen+1.62,.0,-2.84)};
+const tableUp=(o)=>{ST.kitchen.pend.visible=ST.kitchen.lamp.visible=false;const m=C.magnus;put(m,-.15,-.10,-.75,.0,o);sit(m,{z:.34,dy:.06});prop(P.bowl2,-.18,.77,.42,0,0,0,1.05);return m};
+const door=(k)=>{ST.home.door.visible=false;const q=P.fdoor;q.visible=true;q.position.set(X.home-2.9,.03,-2.98);q.rotation.set(Math.PI/2*k,0,0);return q};
+const loose=()=>{ST.home.table.visible=false};
+const magnus=()=>C.magnus;const mg=(x,z,r,o,y=0)=>put(C.magnus,x,y,z,r,o);
+// under the tower: d = how far from its foot, everybody at their own height
+const TW=(th,who={})=>{const g=ST.arena;g.lean(th);const y=d=>g.under(th,d),X0=-7.5,Z=-2.66;if(who.m){const m=C.magnus,d=6.2,h=y(d);put(m,X0+d,-(who.kneel||0),Z,who.mr??.15,who.m);reach(m,0,X0+d+.42,h-.10,Z+.10,{c:.0,rx:-1.4});reach(m,1,X0+d-.42,y(d-.42)-.10,Z+.10,{c:.0,rx:-1.4});if(who.kneel)for(const i of[0,1])m.foot(i,(i?-1:1)*.16,who.kneel/m.k,.20)}if(who.y){const p=you,d=4.75;put(p,X0+d,-(who.dip||0),Z+.05,who.yr??.12,who.y);reach(p,0,X0+d+.30,y(d+.30)-.08,Z+.12,{c:.0,rx:-1.4});reach(p,1,X0+d-.30,y(d-.30)-.08,Z+.12,{c:.0,rx:-1.4});if(who.dip)for(const i of[0,1])p.foot(i,(i?-1:1)*.13,who.dip/p.k,.06)}if(who.g){const p=grandma,d=3.75;put(p,X0+d,0,Z+.24,who.gr??.25,who.g);p.arm(1,-.20,.74,.34,0,1.3,0,.95);reach(p,0,X0+d+.22,Math.min(y(d+.22)-.06,1.32),Z-.04,{c:.0,rx:-1.4});const q=P.sp2;q.visible=true;q.position.copy(handPos(p,1));q.position.y+=.10;q.position.x-=.06;q.position.z+=.05;q.rotation.set(-1.05,0,0);q.rotateZ(0);q.rotation.z=.75;q.scale.setScalar(1.55)}};
+const frontRow=(t,n=9,k=1)=>town(n,i=>[-4.6+i*.95,.0,-5.6,0],t*2*k);
+// ---- episode 08
+const {mom,old}=C;const usher=()=>{};
+const MAD={open:1.1,lid:.06,ba:1.1,mouth:'frown',ms:2.0},SAD={lid:.34,ba:-.7,mouth:'flat'};
+const ma=(x,z,r,o,y=0)=>put(mom,x,y,z,r,o);const da=(x,z,r,o,y=0)=>put(C.dad,x,y,z,r,o);
+const rage=(t,p=mom,k=.6)=>{A.up(p,k,t);p.g.position.y+=.022*Math.abs(Math.sin(t*23));p.head.rotation.z+=.04*Math.sin(t*37);if(p===mom&&p.f.mouth==='frown'){p.f.mouth='open';p.f.mw=1;p.f.mo=.28+.42*Math.abs(Math.sin(t*11)*Math.cos(t*4.3))}};
+const hips=p=>{A.hip(p,0);A.hip(p,1)};
+const mouthOf=(p,set)=>{const h=headPos(p);const f=p.g.rotation.y;return[h.x-X[set]+.40*p.k*Math.sin(f),h.y-.12*p.k,h.z+.40*p.k*Math.cos(f)]};
+const mobile=(p,i,k,o={})=>{const m=P.mob;m.show(k);m.visible=true;m.position.copy(handPos(p,i));m.position.y+=(o.y??.10)*p.k;m.position.z+=.03;m.rotation.set(o.rx??-.16,p.g.rotation.y+(o.ry??0)*.3,o.rz||0);m.scale.setScalar(p.k*(o.s||1));return m};
+const inHand=(o,p,i,dy=0,rx=0,ry=0,rz=0,s=1)=>{o.visible=true;o.position.copy(handPos(p,i));o.position.y+=dy;o.rotation.set(rx,ry,rz);o.scale.setScalar(s);return o};
+const inBoth=(o,p,dy=0,dz=0,rx=0,ry=0,s=1)=>{o.visible=true;o.position.copy(handPos(p,0)).lerp(handPos(p,1),.5);o.position.y+=dy;o.position.z+=dz;o.rotation.set(rx,ry,0);o.scale.setScalar(s);return o};
+const stairShoes=(i=2,r=.5)=>{const q=ST.hall.stair(i);prop(P.shoes,q[0],q[1]+.03,q[2]+.22,0,r,0,1.25)};
+const kit0=()=>{ST.kitchen.pend.visible=ST.kitchen.lamp.visible=false};const kitF=()=>{kit0();ST.kitchen.chairs[0].visible=ST.kitchen.chairs[1].visible=false};
+const cardOn=()=>{prop(P.card7,1.72,1.64,-2.115,0,0,-.05,.95);ST.kitchen.note.visible=false};
+// the old man on the bench across the street, looking at the house
+const BX=-6.2;const oldMan=(f={},o={})=>{prop(P.bench,BX,.10,4.0,0,Math.PI,0);const h=.10+.44-.49*old.k+.07;put(old,BX+(o.dx||0),h,3.96,Math.PI+(o.r||0),{lid:.3,mouth:'flat',...f});sit(old,{z:.36,dy:-(h-.10)/old.k});if(!o.free)A.lap(old);const g=P.pigeon;g.visible=true;g.position.set(X.street+BX,.10,2.9);g.children.forEach((b,i)=>{b.position.set(-1.1+i*.55,0,.35*Math.sin(i*2.3));b.rotation.y=i*1.9;b.rotation.x=.35*Math.max(0,Math.sin((o.t||0)*3+i*2))});return old};
+// from behind him: the house shouts
+const house=(t,u,k=1)=>{const s=.02*k*Math.sin(t*46);cm(BX+1.75+s,2.15+s,7.9-.4*u,-6.6+s,2.15,-6,44)};
+const youB=(r,f,free)=>{const h=.10+.44-.49*you.k+.07;put(you,BX-.95,h,3.96,Math.PI+r,f);sit(you,{z:.36,dy:-(h-.10)/you.k});if(!free)A.lap(you);return you};
+// ---- episode 09
+const {gp,gpj,plum,barry}=C;const G_=(x,z,r,o,y=0)=>put(gp,x,y,z,r,o),J_=(x,z,r,o,y=0)=>put(gpj,x,y,z,r,o),pl=(x,z,r,o,y=0)=>put(plum,x,y,z,r,o),ba=(x,z,r,o,y=0)=>put(barry,x,y,z,r,o);
+const headOf=(o,p,y=0,s=1)=>{p.g.updateMatrixWorld(true);o.visible=true;o.position.copy(p.hs.localToWorld(V(0,y,0)));o.quaternion.copy(p.hs.getWorldQuaternion(new THREE.Quaternion()));o.scale.setScalar(p.k*(p.head.scale.x||1)*s);return o};
+const maskOn=(p=gp)=>headOf(P.mask,p,0,1.0);
+const chairAt=(p,x,z,r,o,y=.02)=>{put(p,x,y,z,r,o);sit(p,{z:.36,dy:-.03});return p}; // on a dining chair or a bank seat whose middle is x,z
+const plantOn=(p,x,z,r,o)=>{put(p,x,.10,z,r,o);prop(P.costume,x,0,z,0,0,0,1.12);headOf(P.leafhat,p,.24,1.15);for(const i of[0,1]){const s=i?-1:1;p.arm(i,s*.44,1.02,.10,0,0,0,.2)}return p};
+const jarAt=(i,x,y,z,s=1.3,r=0)=>prop(P['j'+i],x,y,z,0,r,0,s);
+const OUTB=(q,n)=>{ST.bank.tint(q);ST.bank.num(n)};
+const noS=()=>{ST.bank.seats.forEach(c=>c.visible=false)},O9={ap:.006};
+const arm9=(p,f={},o={})=>{const r=-.35;put(p,2.05+Math.sin(r)*.12,.17,-1.55+Math.cos(r)*.12,r,f);sit(p,{z:.40,dy:.0,sp:.10});if(!o.free)A.lap(p);return p}; // Grandpa's armchair at home
+const shh=(p,i=1)=>{const s=i?-1:1;p.arm(i,s*.02,1.10,.43,-.2,0,0,.95,.9,V(s,-.8,.1))};
+const torchOn=(p,i,t)=>{p.arm(i,(i?-1:1)*.10,.98,.44,0,0,0,.95)};
+const step3=(t,a,b)=>clamp((t-a)/(b-a),0,1);
+const LOST={open:1.0,lid:.10,ba:-.9,bh:.25,mouth:'tiny'},WARM={lid:.24,ba:-.25,mouth:'smile'};
+const deck=(z=1.0)=>{};
+const facade=()=>{prop(P.facade,.2,0,-5.0);ST.street.trees[0].visible=ST.street.trees[1].visible=false;ST.street.bench.visible=true};
+const NG={k:'night',S:12,ap:.003},big=(i,u,d)=>{const j=P['j'+i];jarAt(i,0,.98,.4,2.7*back(0,.10,u)+.001,.10*Math.sin(d*2));cm(.05,1.46,2.35-.35*u,0,1.40,.4,38)},MEM={sat:.66,ap:.006};
+const jar=(k,f,n,i)=>shot(T(k)-.12,n,'vault',(t,u,d)=>{ST.vault.box14(1);big(i,u,d)},{k:'lamp',ap:.010});
+const drive=(x,z,t,r=0)=>{const q=prop(P.pcar,x,0,z,0,r,0,1.08);q.flash(t);q.position.y=.02*Math.abs(Math.sin(t*13));return q};
+shot(0,'nine oclock','street',(t,u)=>{facade();J_(-.35,-2.9,.2,{lid:.2,lx:.2,mouth:'flat'});hero(.45,-2.9,-.1,{lid:.15,mouth:'flat'});pl(1.35,-2.7,-.35,{lid:.15,mouth:'flat'});ba(-1.5,-2.9,.4,{lid:.2});cm(.2,1.5,2.6-.3*u,.0,1.45,-3.2,46)},NG);
+shot(T('k1',.46),'plum decides','street',(t,u)=>{facade();const k=ss(.45,.62,u);pl(1.35,-2.7,-.05,{lid:.15,ly:k<.5?.5:0,ba:k<.5?0:.8,mouth:k<.5?'flat':'smile'});plum.arm(0,lerp(.02,.26,k),lerp(.84,.70,k),lerp(.42,.10,k),0,-1,0,.8);on(plum,{w:.05,d:2.0,push:.25,y:-.08},u)},{k:'night',ap:.012});
+shot(T('k1',.84),'the siren','street',(t,u)=>{drive(0,-1.2,t);cm(.9,2.1,1.6-.2*u,-.1,1.5,-1.2,40)},{k:'night',ap:.008});
+shot(T('p1')-.20,'get in','street',(t,u)=>{drive(-1.8,-1.4,t);pl(.35,-.6,.1,{lid:.05,ba:.9,mouth:'smile'});A.hip(plum,1);plum.arm(0,.44,.98,.06,0,0,0,.8);on(plum,{w:.1,d:2.1,push:.15,y:-.08},u)},{k:'night',ap:.010});
+shot(T('k2')-.12,'nine banks','street',(t,u)=>{const x=lerp(-9,9,u);drive(x,-1.2,t);cm(x+1.0,1.6,5.2,x+.2,1.0,-1.2,44)},{k:'night',S:14,ap:.002});
+shot(T('k2',.34),'every door','bank',(t,u)=>{noS();const n=Math.floor(u*3);OUTB([0xffe0c8,0xd8e0ff,0xe8ffd8][Math.min(2,n)],['2','3','6'][Math.min(2,n)]);ST.bank.vd(ss(0,.8,(u*3)%1));ba(-1.55,-2.2,-.9,{lid:.1,...SM});barry.arm(1,-.40,1.10,.16,0,0,0,.6);hero(-3.2,-.9,2.9,{});cm(-1.0,1.6,2.3,-2.5,1.45,-2.6,46)},{k:'lamp',ap:.004});
+shot(T('k2',.68),'still wipes his feet','bank',(t,u)=>{noS();OUTB(0xffd8e4,'5');const s=.10*Math.sin(t*14);J_(5.5,.6,-.7,{lid:.2,...SM});gpj.foot(0,.10,0,.02+s);gpj.foot(1,-.10,0,.02-s);pl(4.35,-.1,-.2,{lid:.2,ba:-.3,lx:.4,mouth:'smile'});hero(3.6,.5,.3,{open:.03,mouth:'smile'});cm(3.6,1.45,4.0-.2*u,4.6,1.05,.2,44)},{k:'lamp',ap:.004});
+jar('k3',0,'six',1);
+shot(T('k3',.36),'the shoelace','garden',(t,u)=>{const f=ss(.45,.75,u);boy(.2,.6,.15,{open:1.2,bh:.6,white:f>.2?1:0,mouth:f>.2?'open':'smile',mo:.4},0);kid.g.rotation.z=-1.25*f;kid.g.position.y=.16*f;for(const i of[0,1])kid.arm(i,(i?-1:1)*.38,lerp(.6,1.05,f),lerp(.1,.35,f),0,0,0,.1);G_(-1.1,-.1,.7,{open:f>.3?1.2:1,bh:.5,mouth:'smile'});cm(.1,1.1,3.5-.2*u,.0,.75,.3,42)},MEM);
+jar('k4',0,'seven',2);
+shot(T('k4',.34),'wanted to fly','garden',(t,u)=>{prop(P.hut,-1.7,0,-.6);const f=ss(.35,.95,u);boy(lerp(-1.6,.0,f),lerp(-.3,.35,f),1.2,{open:1.2,bh:.8,mouth:'open',mo:.6},lerp(1.92,1.15,f*f)+.30*Math.sin(Math.PI*f));for(const i of[0,1])kid.arm(i,(i?-1:1)*.42,.95+.25*Math.sin(t*16),.05,0,0,0,.05);kid.g.rotation.x=.35*f;G_(.75,.75,-.5,{open:1.25,white:1,bh:1,mouth:'open',mo:.4});gp.arm(0,.30,1.15,.25,0,0,0,.1);gp.arm(1,-.30,1.15,.25,0,0,0,.1);cm(.0,1.5,4.9-.2*u,-.40,1.55,0,44)},MEM);
+shot(T('k4',.80),'landed on me','garden',(t,u)=>{put(gp,-.6,.26,.4,0,{open:.04,ba:.3,mouth:'wavy'});gp.g.rotation.set(0,0,-Math.PI/2+.06);boy(-.02,.25,.1,{open:.03,bh:.4,mouth:'open',mo:.55,mw:.9},.42);sit(kid,{z:.40,dy:.0});kid.arm(0,.36,1.2,.1);kid.arm(1,-.36,1.2,.1);cm(.2,1.0,3.4-.2*u,.1,.62,.2,42)},MEM);
+jar('k10',0,'eight',3);
+shot(T('k10',.36),'a shell','beach',(t,u)=>{put(C.kid9,-.35,0,.6,.35,{open:u>.5?.03:1.1,lid:.05,lx:.3,bh:.4,mouth:'smile'});C.kid9.arm(1,-.34,1.14,.16,0,0,0,.8);const q=P.shell;q.visible=true;q.position.copy(handPos(C.kid9,1));q.position.y+=.05;q.scale.setScalar(1);G_(.55,.45,-.45,{lid:.22,...SM});cm(.1,1.25,3.0-.3*u,.1,1.05,.4,40)},{S:12,sat:.8,ap:.004});
+jar('k5',0,'ten',5);
+shot(T('k5',.36),'held my hand','street',(t,u)=>{const x=lerp(-3.4,-1.8,u);G_(x,-3.4,Math.PI/2-.35,{lid:.2,...SM});step(gp,t,5.5,.12);put(C.kid9,x+.62,.10,-3.15,Math.PI/2-.35,{mouth:'smile',bh:.3});step(C.kid9,t,5.5,.12);gp.g.position.y=.10;gp.arm(0,.30,.62,.16,0,-.6,0,.5);C.kid9.arm(1,-.22,.74,-.05,0,.6,0,.5);cm(x+.7,1.35,.3,x+.3,1.0,-3.3,42)},{sat:.72,ap:.004});
+shot(T('k5',.74),'friends were watching','street',(t,u)=>{G_(-1.1,-3.4,.2,{lid:.25,lx:.4,ba:-.4,mouth:'smile'},.10);put(C.kid9,.25,.10,-3.2,.1,{lid:.3,lx:.5,mouth:'flat'});A.hip(C.kid9,0);A.hip(C.kid9,1);pupils(3,i=>[1.5+i*.62,.10,-3.9-.1*i,-.6],t);cm(.45,1.35,.6-.2*u,.55,1.0,-3.4,44)},{sat:.72,ap:.004});
+jar('k11',0,'twelve',7);
+shot(T('k11',.32),'six hours','home',(t,u)=>{put(C.kid9,-.55,0,.2,.5,{open:.04,ba:.3,bh:.4,mouth:'tiny'});C.kid9.arm(0,.03,1.06,.42,0,-1,0,.9);const q=P.whis;q.visible=true;q.position.copy(headPos(C.kid9));q.position.y-=.10;q.position.x+=.15;q.position.z+=.27;q.rotation.set(0,.5,0);q.scale.setScalar(1.1);arm9(gp,{open:.05,ba:1,mouth:'wavy'});for(const i of[0,1]){const s=i?-1:1;gp.arm(i,s*.37,1.22,.08,0,0,s*.4,.2)}gp.head.rotation.z=.05*Math.sin(t*20);ST.home.table.visible=false;cm(.4,1.45,3.0-.2*u,.7,1.1,-.9,44)},MEM);
+shot(T('k11',.68),'i hid it','home',(t,u)=>{ST.home.table.visible=false;arm9(gp,{lid:.25,lx:lerp(.5,-.2,ss(.3,.6,u)),...SM});on(gp,{w:-.2,d:1.9,push:.2,y:-.05},u)},{sat:.72,ap:.010});
+jar('k6',0,'thirteen',8);
+shot(T('k6',.34),'slammed it','home',(t,u,d)=>{const k=ss(0,.12,u);ST.home.door.rotation.y=-1.3*(1-k);const s=.05*Math.exp(-Math.max(0,d-.2)*5)*Math.sin(t*60);G_(-1.3,-.7,-.9,{open:1.3,white:1,bh:1,mouth:'tiny'});const f=ss(.18,.75,u);if(u>.14)prop(P.hndl,-2.45,.05+Math.max(0,1.05-3.6*f*f)+.25*Math.abs(Math.sin(f*9))*(1-f),-2.75+1.3*f,f*9,f*4,0,1.8);cm(-1.6+s,1.35,1.6,-2.1,1.05+s,-2.2,44)},{sat:.72,ap:.005});
+shot(T('k6',.70),'still came for cake','kitchen',(t,u)=>{kitF();prop(P.bcake,.0,.77,.40,0,0,0,1.0);hero(.62,-.45,-.35,{lid:.45,ba:.6,lx:-.4,ly:.3,mouth:'flat'},-.03);A.cross(you);G_(-.68,-.45,.4,{lid:.2,lx:.4,...SM});cm(.0,1.4,2.6-.2*u,.0,1.05,-.1,42)},MEM);
+jar('k12',0,'fourteen',9);
+shot(T('k12',.34),'a song','home',(t,u)=>{ST.home.table.visible=false;hero(-.35,.0,.55,{open:.03,ba:-.3,bh:.4,mouth:'open',mo:.3+.4*Math.abs(Math.sin(t*6)),mw:.8});const s=.07*Math.sin(t*18);you.arm(0,.34,.98,.22,0,0,0,.8);you.arm(1,-.02,.70+s,.40,0,1,0,.7);prop(P.guitar,-.22,.86,.33,0,.55,-1.05,1.15);arm9(gp,{open:u>.6?.04:1.1,ba:.4,mouth:'wavy'});cm(.45,1.45,3.0-.2*u,.75,1.1,-.8,44)},MEM);
+shot(T('k12',.76),'again','home',(t,u)=>{ST.home.table.visible=false;arm9(gp,{open:.04,bh:.5,...SM});const c=.05*Math.abs(Math.sin(t*13));gp.arm(0,.06+c,1.0,.36,0,-1.3,0,.1);gp.arm(1,-.06-c,1.0,.36,0,1.3,0,.1);on(gp,{w:-.2,d:2.0,push:.2,y:-.10},u)},{sat:.72,ap:.010});
+shot(T('k7')-.12,'he comes back','street',(t,u)=>{facade();const y=.74;put(gpj,-.15,.28,-3.55,.2,{lid:.2,ly:.4,...SM});sit(gpj,{z:.40,dy:.05});put(you,.75,.28,-3.55,-.2,{lid:.2,ly:.3,mouth:'open',mo:.2+.2*Math.abs(Math.sin(t*8))});sit(you,{z:.40,dy:.05});for(const p of[gpj,you]){p.arm(0,.13,.72,.40,0,-1.1,0,.6);p.arm(1,-.13,.72,.40,0,1.1,0,.6)}const q=P.j6;q.visible=true;q.position.copy(handPos(you,0)).lerp(handPos(you,1),.5);q.position.y-=.06;q.scale.setScalar(1.05);q.rotation.set(0,-.2,0);cm(.3,1.35,-.5-.3*u,.3,1.05,-3.5,42)},{k:'night',ap:.005});
+shot(T('g1')-.20,'on my back','street',(t,u)=>{facade();put(gpj,-.15,.28,-3.55,.1,{open:.03,bh:.6,mouth:'open',mo:.5,mw:.9});sit(gpj,{z:.40,dy:.05});gpj.arm(0,.40,1.05+.05*Math.sin(t*15),.2,0,0,0,.1);gpj.arm(1,-.40,1.05-.05*Math.sin(t*15),.2,0,0,0,.1);gpj.head.rotation.x=-.12+.05*Math.sin(t*17);on(gpj,{w:.1,d:2.1,push:.1,y:-.06},u)},{k:'night',ap:.010});
+const steps=(t)=>{facade();for(let i=0;i<10;i++)jarAt(i,-1.55+i*.385,.37,-3.98,1.15)};
+shot(T('k8')-.20,'ten jars','street',(t,u)=>{steps();cm(-1.6+2.6*u,1.05,-2.2,-1.1+2.4*u,.62,-4.0,42)},{k:'night',ap:.006});
+shot(T('k8',.62),'one more','street',(t,u)=>{steps();J_(.2,-3.3,.05,{lid:.25,ly:.3,...SM});const k=ss(.1,.55,u);gpj.arm(0,.13,lerp(.60,.80,k),lerp(.20,.42,k),0,-1.2,0,.6);gpj.arm(1,-.13,lerp(.60,.80,k),lerp(.20,.42,k),0,1.2,0,.6);const q=P.j10;q.visible=k>.2;q.position.copy(handPos(gpj,0)).lerp(handPos(gpj,1),.5);q.position.y-=.12;q.rotation.set(0,0,0);q.scale.setScalar(1.25*Math.max(.01,k));on(gpj,{w:.05,d:2.4,push:.2,y:-.22},u)},{k:'night',ap:.008});
+shot(T('k9')-.20,'fifteen','street',(t,u,d)=>{steps();jarAt(10,.2,1.0,-2.6,2.5,.10*Math.sin(d*1.6));cm(.25,1.46,-.70-.35*u,.2,1.40,-2.6,38)},{k:'night',ap:.012});
+shot(T('k9',.66),'thats what he came for','street',(t,u)=>{steps();J_(-.25,-3.3,.35,{...WARM,lx:.4});hero(.60,-3.2,-.45,{open:1.05,lid:.12,lx:-.3,ba:-.8,mouth:'smile'});tears(you,t,.9);cm(.2,1.45,-.7-.3*u,.18,1.15,-3.2,42)},{k:'night',ap:.007});
+return done()};
