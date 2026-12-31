@@ -1,0 +1,67 @@
+[
+[
+"e1",
+"[serious] So that evening, you put the map on the table. And you ask him.",
+0.68
+],
+[
+"y1",
+"[serious] Grandpa. Why do you rob banks?",
+0.88,
+"you"
+],
+[
+"e2",
+"[curious] He looks at the map. He looks at it for a long time.",
+1.08
+],
+[
+"g1",
+"[confused] That's a lot of pins. Whose is this?",
+1.28,
+"gp"
+],
+[
+"y2",
+"[confused] It's yours, Grandpa.",
+0.98,
+"you"
+],
+[
+"g2",
+"[quietly] Is it?",
+1.18,
+"gp"
+],
+[
+"e3",
+"[sad] He isn't joking. You know his joking face. This isn't it.",
+1.18
+],
+[
+"e4",
+"[quietly] And then you remember the other things. The keys in the fridge. Three birthday cards, all the same. [sad] Last week, he called you Biscuit. Biscuit was his dog, when he was nine.",
+0.98
+],
+[
+"e5",
+"[warm] The doctor says it's like a jar with a tiny hole in it. The new things go first. Then the old ones.",
+0.98
+],
+[
+"g3",
+"[worried] Did I take something? I'd hate to have taken something.",
+1.18,
+"gp"
+],
+[
+"e6",
+"[sad] No, you say. You didn't take anything.",
+1.18
+],
+[
+"e7",
+"[whispers] But you can't sleep. Ten years, ten banks. And now, nobody in the world knows why.",
+1.08
+]
+]
