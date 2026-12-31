@@ -1,0 +1,32 @@
+{
+ "gp": {
+  "name": "Bill",
+  "provider": "elevenlabs_v4",
+  "model_id": "eleven_v4",
+  "voice_id": "pqHfZKP75CvOlQylNhV4",
+  "stability": 0.3,
+  "style": 0.4,
+  "tempo": 1.05,
+  "hole": 0.15
+ },
+ "plum": {
+  "name": "Sarah",
+  "provider": "elevenlabs_v4",
+  "model_id": "eleven_v4",
+  "voice_id": "EXAVITQu4vr4xnSDxMaL",
+  "stability": 0.35,
+  "style": 0.3,
+  "tempo": 1.08,
+  "hole": 0.15
+ },
+ "barry": {
+  "name": "Brian",
+  "provider": "elevenlabs_v4",
+  "model_id": "eleven_v4",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "stability": 0.3,
+  "style": 0.45,
+  "tempo": 1.08,
+  "hole": 0.15
+ }
+}

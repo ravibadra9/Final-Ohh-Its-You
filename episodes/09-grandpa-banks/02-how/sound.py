@@ -1,0 +1,7 @@
+pop(T('c1',.86),.14,640);steps(sh('he takes a number')+.2,4,.4,.06)
+for i in range(6):put(fx,tock(1100,.03,90),sh('three hours')+.1+i*.32,.07)
+clang(sh('lets himself in')+.2,.07,460);creak(sh('lets himself in')+.3,1.0,.10,120);water(sh('watered')+.1,sh('the air vent')-.15,.05);clang(sh('the air vent')+.45,.12,640);put(fx,thump(.2,140),sh('the air vent')+.9,.25);creak(sh('the bathroom')+.05,.6,.08,180)
+alarm(sh('he dances')+.05,sh('he fell asleep')-sh('he dances')-.2,.045);snore(sh('he fell asleep')+.3,.12);cloth(sh('he fell asleep')+2.2,.12);buzz(sh('lasers')+.1,2,.035);pop(sh('the switch')+.45*(sh('wipes his feet')-sh('the switch')),.18,360)
+for i in range(6):cloth(sh('wipes his feet')+.1+i*.28,.09)
+rustle(sh('sorry about the door')+.1,.07);note(sh('the red button')+.05,48,.10,1.8);put(fx,thump(.2,150),sh('you press it')+.5*(sh('the money was there')-sh('you press it')),.3);chime(sh('you press it')+.55*(sh('the money was there')-sh('you press it')),(72,76,79),.09,.10)
+for i in range(4):till(sh('four dollars more')+.12+i*.16,.10,i)

@@ -1,0 +1,85 @@
+[
+[
+"d1",
+"[excited] And then, on Tuesday, the doorbell rings.",
+0.58
+],
+[
+"p1",
+"[serious] Detective Plum. I've been looking for one man for ten years.",
+0.78,
+"plum"
+],
+[
+"d2",
+"[amused] Your grandpa says, come in! He gives her tea. He gives her cake. [panicked] He gives her the good chair, and the map's behind it!",
+0.73
+],
+[
+"p2",
+"[suspicious] Nice slipper, sir. Where's the other one?",
+0.78,
+"plum"
+],
+[
+"y1",
+"[panicked] The dog ate it!",
+0.58,
+"you"
+],
+[
+"p3",
+"[curious] You've got a dog?",
+0.73,
+"plum"
+],
+[
+"d3",
+"[deadpan] You haven't got a dog. [panicked] So you bark.",
+0.88
+],
+[
+"y2",
+"[nervous] Woof.",
+0.78,
+"you"
+],
+[
+"d4",
+"[amused] She writes it down. [suspicious] Then she asks your grandpa where he was, on the fourteenth of June.",
+0.98
+],
+[
+"g1",
+"[proud] In a bank.",
+0.88,
+"gp"
+],
+[
+"d5",
+"[whispers] Nobody breathes.",
+0.98
+],
+[
+"g2",
+"[warm] It was lovely. There was nobody there at all.",
+0.98,
+"gp"
+],
+[
+"p4",
+"[laughs] Oh, you're funny, sir!",
+1.18,
+"plum"
+],
+[
+"d6",
+"[relieved] She takes some cake home. But at the door, she stops. [whispers] It's always the fourteenth of June, she says. Every year. Why?",
+0.78
+],
+[
+"d7",
+"[whispers] And you know what the fourteenth of June is. It's your birthday.",
+0.88
+]
+]

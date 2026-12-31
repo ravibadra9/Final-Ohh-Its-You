@@ -1,0 +1,13 @@
+M.ev=[[T('n4',.30),0,0]];M.hide=[[T('n5'),1e9]];
+shot(0,'the vault opens','bank',(t,u,d)=>{noS();ST.bank.vd(ss(0,.45,u));const k=ss(.25,1,u);G_(lerp(-3.0,-1.7,k),lerp(-3.2,.2,k),.45,{});maskOn();step(gp,t,6,.12);gp.arm(0,.16,.80,.30,0,-1,0,.8);cm(lerp(.6,.0,u),1.7,lerp(4.4,3.4,u),-1.6,1.35,-1.4,42)},{k:'lamp',ap:.003});
+shot(T('b1')-.10,'freeze','bank',(t,u,d)=>{noS();ba(.6,.0,-.35,{open:1.25,white:1,bh:.8,ba:.5,mouth:'open',mo:.5,mw:.8});barry.arm(0,.30,.98,.40,-1.4,0,0,.1);barry.arm(1,-.30,.98,.40,-1.4,0,0,.1);barry.g.position.x+=.02*Math.sin(t*40);cm(-.5,.9,2.6-.3*u,.55,1.45,0,44)},{k:'lamp',ap:.006});
+shot(T('g1')-.30,'shh','bank',(t,u,d)=>{noS();ST.bank.vd(1);G_(-1.7,.2,.35,{lid:.2,lx:.2,mouth:'flat'});headOf(P.mask,gp,.80,.9);gp.arm(0,.30,1.36,.12,0,0,0,.6);shh(gp,1);on(gp,{w:.25,d:2.25,push:.25,y:.06},u)},{k:'lamp',ap:.008});
+shot(T('n2')-.12,'pickles','kitchen',(t,u,d)=>{kitF();G_(0,-.55,.05,{open:.05,ba:.9,mouth:'wavy'});const q=.03*Math.sin(t*30);prop(P.jar,.0+q,.84,.0,.0,.2,0,1.5);gp.arm(0,.13,.86,.42,0,-1.2,0,.9);gp.arm(1,-.12,.74,.42,0,1.2,0,.9);gp.head.rotation.z=.10*Math.sin(t*9);cm(.1,1.35,2.6-.2*u,0,1.05,-.4,38)},{ap:.006});
+shot(T('n2',.66),'just opened a bank','bank',(t,u,d)=>{noS();ST.bank.vd(1);G_(-1.9,-1.2,.35,{...SM,lid:.15});A.wave(gp,0,t);A.hip(gp,1);cm(-1.0+.2*u,1.3,2.0,-2.3,1.45,-2.4,46)},{k:'lamp',ap:.003});
+shot(T('n3')-.10,'ten banks','bank',(t,u,d)=>{noS();ST.bank.tm.visible=false;prop(P.map10,1.0,2.05,-1.5,0,0,0,2.5);P.map10.pins.forEach((p,i)=>p.scale.setScalar(1.2*back(.04+i*.05,.12+i*.05,u)+.001));pl(-.75,-.9,.75,{lid:.1,ba:.5,lx:.4,ly:-.3,mouth:'flat'});A.hip(plum,1);A.point(plum,0,.3,1.05);cm(.4,1.65,3.1-.3*u,.4,1.7,-1.5,46)},{k:'lamp',ap:.004});
+shot(T('n3',.42),'the slipper','bank',(t,u,d)=>{noS();prop(P.slip,2.0,1.13,-1.99,0,.6+d*1.1,0,2.2);cm(2.0,1.55,-1.1,2.0,1.25,-1.99,38)},{k:'lamp',ap:.012});
+shot(T('n3',.72),'no idea','bank',(t,u,d)=>{noS();pl(.2,.0,.05,{open:1.1,lid:.2,ba:-.3,bh:.5,mouth:'wavy'});A.shrug(plum,1);on(plum,{w:0,d:2.2,push:.2,y:-.05},u)},{k:'lamp',ap:.008});
+shot(T('n4')-.12,'not one dollar','vault',(t,u,d)=>{G_(-1.1,-.3,2.5,{});maskOn();step(gp,t,0,0);cm(-.3+.5*u,1.7,2.9,-.2+.5*u,1.35,-1.4,46)},{ap:.003});
+shot(T('n4',.62),'the money','vault',(t,u,d)=>{cm(1.7,1.15,.9-.2*u,2.95,.72,-1.05,36)},{ap:.008});
+shot(T('n5')-.12,'what was he doing','vault',(t,u,d)=>{ST.vault.box14(ss(.2,.7,u));const p=ST.vault.pos(14);G_(p[0]-.10,-1.45,Math.PI-.1,{});maskOn();gp.arm(1,-.16,1.34,.32,0,0,0,.7);cm(1.5-.3*u,1.7,1.5,p[0]-.2,1.75,-1.8,40)},{ap:.004});
+shot(T('n5',.48),'he will have forgotten','home',(t,u,d)=>{arm9(gp,{...LOST,open:lerp(1.0,.92,u),lx:lerp(-.2,.35,ss(.2,.6,u)),ly:-.1});on(gp,{w:-.2,d:2.1,push:.5,y:-.04},u)},{k:'lamp',ap:.012});

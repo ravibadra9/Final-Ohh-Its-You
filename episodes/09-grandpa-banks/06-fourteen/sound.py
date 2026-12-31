@@ -1,0 +1,6 @@
+note(sh('box fourteen')+.05,52,.10,2.4);clang(sh('the key')+.5,.07,2200);clang(sh('the key')+1.1,.10,900);creak(sh('it opens')+.05,.6,.09,220);chime(sh('a birthday candle')+.1,(67,71,74,79),.14,.08)
+whoosh(sh('five today')+.9,.5,900,300,.10);put(fx,thump(.4,100),sh('the cake fell')+.5*(sh('hiccups')-sh('the cake fell')),.4)
+for i in range(3):pop(sh('hiccups')+.2+i*.62,.10,700)
+note(sh('putting something in')+.1,60,.10,2.6)
+for i in range(10):put(fx,mar(M(67+[0,2,4,7,9,12,14,16,19,21][i]),.6),sh('ten birthdays')+.1+i*.05*(sh('he felt it first')-sh('ten birthdays')),.10)
+creak(sh('somewhere safe')+.1,.5,.07,240);pop(sh('what it costs')+.4,.07,500)

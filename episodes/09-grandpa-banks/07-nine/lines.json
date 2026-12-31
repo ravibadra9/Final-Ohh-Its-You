@@ -1,0 +1,74 @@
+[
+[
+"k1",
+"[excited] It's nine o'clock. The other nine banks are closed. [mischievous] And Detective Plum looks at her watch, and she switches on the siren.",
+0.68
+],
+[
+"p1",
+"[determined] Get in.",
+0.73,
+"plum"
+],
+[
+"k2",
+"[excited] Nine banks! One night! The guard opens every door! [laughs] And your grandpa still wipes his feet!",
+0.73
+],
+[
+"k3",
+"[happy] Six today. One red shoelace. Tied it alone. [laughs] To the other shoe.",
+0.78
+],
+[
+"k4",
+"[excited] Seven today. A feather. Wanted to fly. Jumped off the shed. [amused] Landed on me.",
+0.78
+],
+[
+"k10",
+"[warm] Eight today. A shell. Asked me if the sea was inside. [tender] I said yes.",
+0.78
+],
+[
+"k5",
+"[warm] Ten today. A bus ticket. Held my hand all the way there. [tender] Not on the way back. Friends were watching.",
+0.78
+],
+[
+"k11",
+"[amused] Twelve today. A whistle. Blew it for six hours. [deadpan] I hid it. Sorry.",
+0.78
+],
+[
+"k6",
+"[deadpan] Thirteen today. A door handle. Slammed it that hard. [warm] Still came down for cake.",
+0.88
+],
+[
+"k12",
+"[amused] Fourteen today. A guitar pick. Played me a song. It was awful. [tender] I asked for it again.",
+0.88
+],
+[
+"k7",
+"[tender] And with every jar, a little bit of him comes back. He starts laughing before you get to the end.",
+0.98
+],
+[
+"g1",
+"[laughs] On my back! You landed on my back!",
+0.78,
+"gp"
+],
+[
+"k8",
+"[quietly] At five to midnight, there are ten jars on the steps of the last bank. And he takes one more out of his coat.",
+1.08
+],
+[
+"k9",
+"[whispers] It's empty. The label says, fifteen today. And then, nothing. That's what he came for.",
+1.08
+]
+]
