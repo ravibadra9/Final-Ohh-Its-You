@@ -1,0 +1,39 @@
+[
+[
+"n1",
+"[excited] What if your grandpa secretly robbed banks for ten years?",
+0.43
+],
+[
+"b1",
+"[shouting] Freeze! Hands up!",
+0.53,
+"barry"
+],
+[
+"g1",
+"[whispers] Shh. Not so loud. I've got a little one asleep at home.",
+0.63,
+"gp"
+],
+[
+"n2",
+"[amused] That's your grandpa. He's seventy-four. He can't open a jar of pickles. [impressed] He's just opened a bank.",
+0.73
+],
+[
+"n3",
+"[excited] Ten years. Ten banks. The police have got a cast of his slipper, two miles of red string, and no idea.",
+0.63
+],
+[
+"n4",
+"[mysterious] But here's the strange part. In ten years, not one dollar has gone missing. Not one.",
+0.68
+],
+[
+"n5",
+"[curious] So what was he doing in there? [whispers] On your birthday, you'll find out. And he'll have forgotten.",
+0.73
+]
+]

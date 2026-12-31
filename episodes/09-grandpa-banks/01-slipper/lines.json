@@ -1,0 +1,50 @@
+[
+[
+"a1",
+"[warm] It starts on a Sunday. You're eating toast, and the news is on.",
+0.58
+],
+[
+"p1",
+"[serious] We'll catch him. We've got the slipper.",
+0.68,
+"plum"
+],
+[
+"a2",
+"[amused] Last summer, the thief left something behind. One slipper. Green. With a hole for the big toe.",
+0.73
+],
+[
+"a3",
+"[suspicious] You look at the television. You look at your grandpa's feet. [deadpan] He's been wearing one slipper since last summer.",
+0.73
+],
+[
+"y1",
+"[nervous] Grandpa? Where's your other slipper?",
+0.73,
+"you"
+],
+[
+"g1",
+"[innocent] In the wash.",
+0.88,
+"gp"
+],
+[
+"a4",
+"[deadpan] For a year.",
+0.78
+],
+[
+"a5",
+"[whispers] So that night, you go into his shed. And behind the paint, there's a map. Ten red pins. Ten banks.",
+0.88
+],
+[
+"a6",
+"[curious] And there's a mask. It's a paper bag, with two holes in it. [surprised] And on the front, there's a horse. You drew that horse. You were five.",
+0.73
+]
+]
