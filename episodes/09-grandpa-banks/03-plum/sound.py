@@ -1,0 +1,6 @@
+dingdong(sh('the doorbell')+.35);creak(sh('detective plum')+.05,.4,.08,200);clang(sh('detective plum')+.5,.05,1500);clang(sh('tea and cake')+.3,.05,1800);note(sh('the map')+.05,46,.13,2.0);put(fx,thump(.3,95),sh('oh no')+.02,.3)
+note(sh('woof')+.05,60,.06,.8)
+for i in range(7):cloth(sh('writes it down')+.1+i*.11,.05)
+put(fx,tock(700,.06,40),sh('nobody breathes')+.1,.10)
+for i in range(3):put(fx,tock(1100,.03,90),sh('nobody breathes')+.35+i*.45,.08)
+steps(sh('cake to go')+.1,4,.38,.06);note(sh('every year')+.1,50,.12,2.4);note(sh('your birthday')+.05,57,.12,2.6)
