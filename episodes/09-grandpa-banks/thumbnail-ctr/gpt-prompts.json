@@ -1,0 +1,51 @@
+{
+ "common": "CHARACTERS: The attached pictures show the characters of my own animated series, keep their identity. GRANDPA: round white head, almost bald with a thin pale-lilac ring of hair, round glasses, big bushy pale-lilac moustache, mustard-yellow cardigan, red bow tie, grey trousers, ONE green slipper and one striped sock. The HERO, a teenager: completely bald round white head, tan bandage on his cheek, ORANGE hoodie. DETECTIVE: woman with dark bob, purple wide hat, purple scarf, beige trench coat. GUARD: ginger moustache, navy uniform and cap. Everybody fully dressed.\nART STYLE: premium glossy cartoon movie-poster quality, thick clean dark navy outlines, rich dramatic lighting, strong depth, big expressive eyes, very saturated colours, dynamic camera angle.\nRULES: funny and family-friendly, no weapons. One huge idea, readable in one second at the size of a stamp, faces very big. 16:9. ABSOLUTELY NO TEXT, no letters, no numbers, no logo, no watermark. Keep the lowest quarter of the picture calm, words are added there later. Original design, do not copy any other channel.",
+ "A": {
+  "refs": [
+   "base/gp.jpg",
+   "base/vault.jpg",
+   "base/you.jpg"
+  ],
+  "prompt": "High-energy action: GRANDPA bursts out of a gigantic round bank vault door, riding an old mobility scooter at crazy speed straight at the camera, delighted wild grin, a huge sack of banknotes behind him, green banknotes flying everywhere, sparks, speed lines. Behind him red alarm lights flash. In the right foreground the HERO, face very big, turns to us shocked, eyes huge, mouth wide open."
+ },
+ "B": {
+  "refs": [
+   "base/gp.jpg",
+   "base/plum.jpg",
+   "base/barry.jpg"
+  ],
+  "prompt": "Funny contrast picture split by a jagged lightning bolt. LEFT half, warm cosy light: ONLY GRANDPA, nobody else, sits in a red armchair, sweet and sleepy, a cup of tea in his hands, his face big. RIGHT half, dramatic red and blue light: the same GRANDPA, nobody else, with cool black sunglasses and a confident grin leans on a mountain of cash and gold bars in front of a giant open vault, banknotes raining. Only one person in each half."
+ },
+ "C": {
+  "refs": [
+   "base/gp.jpg",
+   "base/plum.jpg",
+   "base/barry.jpg"
+  ],
+  "prompt": "Funny night scene in a bank vault: GRANDPA sleeps peacefully on a huge bed made of green banknotes and gold bars, mouth open, snoring, a pink blanket over him, his face very big in the front. Behind him the DETECTIVE and the GUARD stand in the open round vault door, huge surprised eyes, mouths wide open, each with one finger raised to say be quiet. Warm golden light on GRANDPA, blue and red light behind."
+ },
+ "D": {
+  "refs": [
+   "base/mask.jpg",
+   "base/gp.jpg",
+   "base/you.jpg"
+  ],
+  "prompt": "The HERO, face very big on the left, pulls a square brown paper-bag mask with two round eye holes and a childish red crayon drawing of a horse off the head of a bank robber on the right, and discovers his own GRANDPA under it. GRANDPA smiles guiltily, eyebrows up, caught in the act, holding a sack of banknotes. The hero is completely shocked, eyes huge, mouth wide open. Giant open vault and red alarm light behind, banknotes frozen in mid-air."
+ },
+ "E": {
+  "refs": [
+   "base/gp.jpg",
+   "base/plum.jpg",
+   "base/barry.jpg"
+  ],
+  "prompt": "Extreme wide angle chase: GRANDPA in the foreground runs towards the camera in one green slipper, laughing, arms full of green banknotes that fly away behind him, a slipper sailing through the air. Behind him a crowd of police cars with red and blue lights, the DETECTIVE and the GUARD running and shouting with big open mouths. Night city, long light streaks, very dynamic."
+ },
+ "F": {
+  "refs": [
+   "base/plum.jpg",
+   "base/gp.jpg",
+   "base/you.jpg"
+  ],
+  "prompt": "Police line-up scene: a bright wall with horizontal height lines. Three huge muscular tough-looking cartoon men with folded arms stand in a row, and in the middle of them tiny sweet GRANDPA with a cup of tea smiles innocently at us. A dramatic red spotlight shines only on GRANDPA. In the right foreground the HERO, very big, stares at us with a shocked face, one hand on his cheek."
+ }
+}
